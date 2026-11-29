@@ -83,7 +83,7 @@ export const en = {
             },
             {
                 title: "Zero Ads",
-                description: "No ads, no subscriptions. Clean, focused learning — download once, learn forever.",
+                description: "No ads. Clean, focused learning — free to start, with optional Wortaso Max for unlimited learning.",
             },
         ],
     },
@@ -97,11 +97,11 @@ export const en = {
     cta: {
         tagline: "Start Today",
         title: "Download Wortaso — It's Free",
-        subtitle: "No ads. No subscriptions. Just progress.",
+        subtitle: "No ads. Free to start. Just progress.",
         appStore: "Get on App Store",
         googlePlay: "Get on Google Play",
     },
-    footer: { privacy: "Privacy Policy", copyright: "All rights reserved." },
+    footer: { privacy: "Privacy Policy", terms: "Terms of Use", impressum: "Legal Notice", copyright: "All rights reserved." },
     blog: {
         tagline: "Blog",
         title: "Our Publications",

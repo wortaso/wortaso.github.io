@@ -1,0 +1,65 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+
+const metadata = {
+  title: "Legal Notice (Impressum) - Wortaso",
+  description: "Legal notice and provider information for Wortaso",
+};
+---
+
+<BaseLayout {metadata}>
+  <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
+    <h1 class="text-4xl font-bold tracking-tight mb-2">
+      Legal Notice (Impressum)
+    </h1>
+    <p class="text-sm text-muted-foreground italic mb-10">
+      The legally binding version is the{" "}
+      <a href="/de/impressum" class="text-primary hover:underline"
+        >German Impressum</a
+      >.
+    </p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">
+      Information pursuant to § 5 DDG
+    </h2>
+    <p class="mb-4">
+      Amin Rashidbeigi<br />
+      c/o COCENTER<br />
+      Koppoldstr. 1<br />
+      86551 Aichach<br />
+      Germany
+    </p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Contact</h2>
+    <p class="mb-4">
+      Email:{" "}
+      <a href="mailto:wortasoapp@gmail.com" class="text-primary hover:underline"
+        >wortasoapp@gmail.com</a
+      >
+    </p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">
+      Responsible for content pursuant to § 18 (2) MStV
+    </h2>
+    <p class="mb-4">Amin Rashidbeigi, address as above</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Scope</h2>
+    <p class="mb-4">
+      This legal notice applies to the website wortaso.app and to the Wortaso
+      mobile app (Google Play).
+    </p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Consumer dispute resolution</h2>
+    <p class="mb-4">
+      I am neither willing nor obliged to take part in dispute resolution
+      proceedings before a consumer arbitration board.
+    </p>
+
+    <p class="mt-10">
+      How personal data is handled is described in the{" "}
+      <a href="/privacy-policy" class="text-primary hover:underline"
+        >privacy policy</a
+      >.
+    </p>
+  </div>
+</BaseLayout>

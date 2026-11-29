@@ -85,7 +85,7 @@ export const de: Translations = {
             },
             {
                 title: "Null Werbung",
-                description: "Keine Werbung, kein Abo. Klares, fokussiertes Lernen — einmal laden, für immer lernen.",
+                description: "Keine Werbung. Klares, fokussiertes Lernen — kostenlos starten, mit optionalem Wortaso Max für unbegrenztes Lernen.",
             },
         ],
     },
@@ -99,12 +99,14 @@ export const de: Translations = {
     cta: {
         tagline: "Jetzt starten",
         title: "Lade Wortaso herunter — kostenlos",
-        subtitle: "Keine Werbung. Kein Abo. Nur Fortschritt.",
+        subtitle: "Keine Werbung. Kostenlos starten. Nur Fortschritt.",
         appStore: "Im App Store laden",
         googlePlay: "Bei Google Play laden",
     },
     footer: {
         privacy: "Datenschutzerklärung",
+        terms: "Nutzungsbedingungen",
+        impressum: "Impressum",
         copyright: "Alle Rechte vorbehalten.",
     },
     blog: {

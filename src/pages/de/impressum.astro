@@ -1,0 +1,55 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+
+const metadata = {
+  title: "Impressum – Wortaso",
+  description: "Impressum und Anbieterkennzeichnung für Wortaso",
+};
+---
+
+<BaseLayout {metadata}>
+  <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
+    <h1 class="text-4xl font-bold tracking-tight mb-10">Impressum</h1>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Angaben gemäß § 5 DDG</h2>
+    <p class="mb-4">
+      Amin Rashidbeigi<br />
+      c/o COCENTER<br />
+      Koppoldstr. 1<br />
+      86551 Aichach<br />
+      Deutschland
+    </p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Kontakt</h2>
+    <p class="mb-4">
+      E-Mail:{" "}
+      <a href="mailto:wortasoapp@gmail.com" class="text-primary hover:underline"
+        >wortasoapp@gmail.com</a
+      >
+    </p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">
+      Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
+    </h2>
+    <p class="mb-4">Amin Rashidbeigi, Anschrift wie oben</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Geltungsbereich</h2>
+    <p class="mb-4">
+      Dieses Impressum gilt für die Website wortaso.app und für die mobile App
+      Wortaso (Google Play).
+    </p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Verbraucherstreitbeilegung</h2>
+    <p class="mb-4">
+      Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren
+      vor einer Verbraucherschlichtungsstelle teilzunehmen.
+    </p>
+
+    <p class="mt-10">
+      Informationen zum Umgang mit personenbezogenen Daten finden Sie in der{" "}
+      <a href="/de/privacy-policy" class="text-primary hover:underline"
+        >Datenschutzerklärung</a
+      >.
+    </p>
+  </div>
+</BaseLayout>
