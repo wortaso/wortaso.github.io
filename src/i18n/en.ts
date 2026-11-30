@@ -1,5 +1,5 @@
 export const en = {
-    nav: { home: "Home", blog: "Blog", cheatsheet: "Der Die Das Cheat Sheet", download: "Download" },
+    nav: { home: "Home", vocabulary: "Vocabulary", blog: "Blog", cheatsheet: "Der Die Das Cheat Sheet", download: "Download" },
     hero: {
         tagline: "German Vocabulary App",
         title: "Learn German Words\nThat Actually Stick",

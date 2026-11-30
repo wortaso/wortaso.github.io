@@ -1,7 +1,7 @@
 import type { Translations } from "./en";
 
 export const de: Translations = {
-    nav: { home: "Startseite", blog: "Blog", cheatsheet: "Der Die Das Spickzettel", download: "Download" },
+    nav: { home: "Startseite", vocabulary: "Wortschatz", blog: "Blog", cheatsheet: "Der Die Das Spickzettel", download: "Download" },
     hero: {
         tagline: "Deutsche Vokabel-App",
         title: "Deutsche Wörter lernen,\ndie wirklich bleiben",
