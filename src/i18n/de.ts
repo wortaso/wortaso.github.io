@@ -90,10 +90,10 @@ export const de: Translations = {
         ],
     },
     socialProof: {
-        rating: "5,0",
+        rating: "4,8",
         platform: "Google Play",
-        label: "5 Sterne bei Google Play",
-        reviewCount: "5 Bewertungen",
+        label: "4,8 Sterne bei Google Play",
+        reviewCount: "39 Bewertungen",
         ctaText: "Tausende Lernende haben bereits begonnen",
     },
     cta: {

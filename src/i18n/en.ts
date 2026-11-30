@@ -88,10 +88,10 @@ export const en = {
         ],
     },
     socialProof: {
-        rating: "5.0",
+        rating: "4.8",
         platform: "Google Play",
-        label: "Rated 5 stars on Google Play",
-        reviewCount: "5 reviews",
+        label: "Rated 4.8 stars on Google Play",
+        reviewCount: "39 reviews",
         ctaText: "Join thousands of learners",
     },
     cta: {
