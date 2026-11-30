@@ -1,7 +1,7 @@
 ---
-title: "Die deutsche Ge- Vorsilbe: Warum diese Nomen immer neutral sind"
+title: "Was bedeutet ge- vor Nomen? Die Ge-Regel einfach erklärt"
 pubDate: "2026-03-19"
-description: "Lerne den Ge- Trick: Warum so viele Nomen neutral sind – mit klaren Regeln, Beispielen, Ausnahmen und smarten Merktipps."
+description: "Vorsilbe ge-: Bedeutung, warum Ge-Nomen meist neutral sind (das Gebirge, das Gemüse) und welche Ausnahmen es gibt."
 author: "Wortaso"
 category: "Lernen"
 tags: ["Deutsch", "deutscher Artikel", "Grammatik", "Tipps"]

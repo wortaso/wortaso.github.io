@@ -1,7 +1,7 @@
 ---
-title: "Die „-er“-Endung im Deutschen: Ist sie immer maskulin?"
+title: "Ist -er ein Nomen? Nomen mit -er: der, die oder das?"
 pubDate: "2026-03-23"
-description: "Die „-er“-Regel: Ist sie immer maskulin? Lerne klare Regeln, praktische Beispiele und wichtige Ausnahmen für deutsche Nomen mit -er-Endung"
+description: "Die meisten Nomen auf -er sind maskulin: der Lehrer, der Computer. Regel, Ausnahmen und Beispiele einfach erklärt."
 author: "Wortaso"
 category: "Learning"
 tags: ["german", "substantive", "grammatik", "tipps"]

@@ -1,7 +1,7 @@
 ---
-title: "German Diminutives: Why “-chen” and “-lein” Are Always Neuter"
+title: "German Diminutives -chen and -lein: Why They're Always Das"
 pubDate: "2026-03-21"
-description: "Learn how “-chen” and “-lein” work in German grammar, why they are usually “das”, and explore rules, examples, exceptions, and practical tips to master them."
+description: "-chen and -lein make things small in German, and they always make the noun neuter: das Mädchen, das Büchlein. Rule and examples."
 author: "Wortaso"
 category: "Learning"
 tags: ["diminutives", "der die das", "tips", "german grammar"]

@@ -1,7 +1,7 @@
 ---
-title: "Deutsche Diminutive: Warum „-chen“ und „-lein“ immer neutral sind"
+title: "-chen und -lein: Bedeutung und warum es immer „das“ ist"
 pubDate: "2026-03-21"
-description: "Erfahre, wie „-chen“ und „-lein“ in der deutschen Grammatik funktionieren, warum sie meistens „das“ sind, und entdecke Regeln, Beispiele, Ausnahmen und praktische Tipps."
+description: "Verkleinerungsform im Deutschen: Was -chen und -lein bedeuten und warum Wörter wie das Mädchen immer neutral sind."
 author: "Wortaso"
 category: "Lernen"
 tags: ["Diminutive", "der die das", "Tipps", "deutsche Grammatik"]

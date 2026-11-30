@@ -1,7 +1,7 @@
 ---
-title: "German “-er” Ending Rule: Is it always Masculine?"
+title: "Nouns Ending in -er: Der, Die or Das? Rule + Examples"
 pubDate: "2026-03-23"
-description: "The “-er” Rule: Is it always Masculine? Learn clear rules, practical examples, and tricky exceptions to master German nouns ending in -er"
+description: "Most German nouns ending in -er are masculine (der Lehrer, der Computer). Learn the rule, the exceptions and how to remember them."
 author: "Wortaso"
 category: "Learning"
 tags: ["german", "substantivs", "grammar", "tips"]
