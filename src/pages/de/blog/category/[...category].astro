@@ -1,0 +1,22 @@
+---
+// German category pages never existed, but older builds linked to them and
+// Google still knows the URLs. Each one now redirects to the German blog.
+import { getCollection } from "astro:content";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("blog");
+  const categories = new Set<string>();
+  posts.forEach((post) => {
+    if (post.data.category) {
+      categories.add(post.data.category);
+      categories.add(post.data.category.toLowerCase());
+    }
+  });
+  return [
+    { params: { category: undefined } },
+    ...[...categories].map((category) => ({ params: { category } })),
+  ];
+}
+
+return Astro.redirect("/de/blog/", 301);
+---

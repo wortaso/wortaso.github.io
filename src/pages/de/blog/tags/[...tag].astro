@@ -1,0 +1,19 @@
+---
+// German tag pages never existed, but older builds linked to them and Google
+// still knows the URLs. Each one now redirects to the German blog.
+import { getCollection } from "astro:content";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("blog");
+  const tags = new Set<string>();
+  posts.forEach((post) =>
+    post.data.tags?.forEach((tag) => {
+      tags.add(tag);
+      tags.add(tag.toLowerCase());
+    }),
+  );
+  return [{ params: { tag: undefined } }, ...[...tags].map((tag) => ({ params: { tag } }))];
+}
+
+return Astro.redirect("/de/blog/", 301);
+---

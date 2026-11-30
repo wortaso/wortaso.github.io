@@ -8,6 +8,8 @@ const tags = [...new Set(posts.flatMap((post) => post.data.tags ?? []))];
 const metadata = {
   title: "Tags",
   description: "Browse posts by tag",
+  // No German tag/category pages exist; send the DE switcher to the German blog.
+  alternateHref: "/de/blog/",
 };
 ---
 

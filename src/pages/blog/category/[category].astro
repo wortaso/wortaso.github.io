@@ -31,6 +31,8 @@ const { category, posts } = Astro.props;
 const metadata = {
   title: `Category: ${category}`,
   description: `Articles in the ${category} category.`,
+  // No German tag/category pages exist; send the DE switcher to the German blog.
+  alternateHref: "/de/blog/",
 };
 ---
 

@@ -18,7 +18,10 @@ export default defineConfig({
       },
       filter: (page) =>
         !page.includes("/de/404") &&
-        !page.includes("/widgets"),
+        !page.includes("/widgets") &&
+        // Redirect-only pages (old German tag/category URLs)
+        !page.includes("/de/blog/tags/") &&
+        !page.includes("/de/blog/category/"),
     }),
     icon(),
     mdx(),
