@@ -75,11 +75,12 @@ const privacyPath = getLocalizedPath("/privacy-policy/", lang);
 
 <script is:inline>
   (function () {
+    // The site uses Astro's ClientRouter, which swaps in a fresh banner on every
+    // navigation without re-running this script. So (re)bind on each page load.
+    if (window.__cookieConsentInit) return;
+    window.__cookieConsentInit = true;
+
     var GA_ID = "G-7BD4G1PX96";
-    var banner = document.getElementById("cookie-consent-banner");
-    var panel = document.getElementById("cookie-preferences-panel");
-    var adjustBtn = document.getElementById("cookie-adjust");
-    var consent = localStorage.getItem("ga_consent");
 
     function loadGA() {
       if (window.__ga_loaded) return;
@@ -98,47 +99,62 @@ const privacyPath = getLocalizedPath("/privacy-policy/", lang);
       window.gtag("config", GA_ID, { anonymize_ip: true });
     }
 
-    function hideBanner() {
-      if (banner) banner.style.display = "none";
-    }
+    function init() {
+      var banner = document.getElementById("cookie-consent-banner");
+      if (!banner || banner.dataset.bound) return;
+      banner.dataset.bound = "true";
 
-    // If already decided, hide banner immediately
-    if (consent === "accepted" || consent === "declined") {
-      hideBanner();
-      if (consent === "accepted") loadGA();
-      return;
-    }
+      var panel = document.getElementById("cookie-preferences-panel");
+      var adjustBtn = document.getElementById("cookie-adjust");
+      var consent = localStorage.getItem("ga_consent");
 
-    // Accept All
-    document.getElementById("cookie-accept-all").addEventListener("click", function () {
-      localStorage.setItem("ga_consent", "accepted");
-      hideBanner();
-      loadGA();
-    });
-
-    // Toggle preferences panel
-    adjustBtn.addEventListener("click", function () {
-      var isOpen = !panel.classList.contains("hidden");
-      if (isOpen) {
-        panel.classList.add("hidden");
-        adjustBtn.setAttribute("aria-expanded", "false");
-      } else {
-        panel.classList.remove("hidden");
-        adjustBtn.setAttribute("aria-expanded", "true");
-        document.getElementById("cookie-analytics-checkbox").focus();
+      function hideBanner() {
+        banner.style.display = "none";
       }
-    });
 
-    // Save preferences
-    document.getElementById("cookie-save-preferences").addEventListener("click", function () {
-      var analyticsChecked = document.getElementById("cookie-analytics-checkbox").checked;
-      if (analyticsChecked) {
+      // If already decided, hide banner immediately
+      if (consent === "accepted" || consent === "declined") {
+        hideBanner();
+        if (consent === "accepted") loadGA();
+        return;
+      }
+
+      // Accept All
+      document.getElementById("cookie-accept-all").addEventListener("click", function () {
         localStorage.setItem("ga_consent", "accepted");
+        hideBanner();
         loadGA();
-      } else {
-        localStorage.setItem("ga_consent", "declined");
-      }
-      hideBanner();
-    });
+      });
+
+      // Toggle preferences panel
+      adjustBtn.addEventListener("click", function () {
+        var isOpen = !panel.classList.contains("hidden");
+        if (isOpen) {
+          panel.classList.add("hidden");
+          adjustBtn.setAttribute("aria-expanded", "false");
+        } else {
+          panel.classList.remove("hidden");
+          adjustBtn.setAttribute("aria-expanded", "true");
+          document.getElementById("cookie-analytics-checkbox").focus();
+        }
+      });
+
+      // Save preferences
+      document.getElementById("cookie-save-preferences").addEventListener("click", function () {
+        var analyticsChecked = document.getElementById("cookie-analytics-checkbox").checked;
+        if (analyticsChecked) {
+          localStorage.setItem("ga_consent", "accepted");
+          loadGA();
+        } else {
+          localStorage.setItem("ga_consent", "declined");
+        }
+        hideBanner();
+      });
+    }
+
+    init();
+    // after-swap runs before the new page paints (no banner flash); page-load is a fallback.
+    document.addEventListener("astro:after-swap", init);
+    document.addEventListener("astro:page-load", init);
   })();
 </script>
