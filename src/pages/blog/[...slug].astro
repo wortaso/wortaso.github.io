@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Schema from "@/components/seo/Schema.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
 
 import { getCollection, render } from "astro:content";
 
@@ -72,11 +73,15 @@ const metadata = {
         )
       }
 
+      <DownloadBox lang="en" campaign="blog" variant="compact" />
+
       <div
         class="prose prose-lg dark:prose-invert mx-auto prose-headings:text-foreground prose-a:text-primary hover:prose-a:underline prose-p:text-muted-foreground prose-strong:text-foreground prose-li:text-muted-foreground prose-code:text-primary"
       >
         <Content />
       </div>
+
+      <DownloadBox lang="en" campaign="blog" />
     </div>
   </section>
 </BaseLayout>

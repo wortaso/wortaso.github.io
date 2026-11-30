@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Schema from "@/components/seo/Schema.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
 import { getCollection, render } from "astro:content";
 import { useTranslations } from "@/i18n";
 
@@ -16,6 +17,9 @@ const t = useTranslations("de");
 const { post } = Astro.props;
 const { Content, remarkPluginFrontmatter } = await render(post);
 const { title, description, pubDate, author, image, translation } = post.data;
+
+// English posts are still built under /de/ (removed in T4), so follow the post language.
+const boxLang = post.data.lang === "de" ? "de" : "en";
 
 const alternateHref = translation ? `/blog/${translation}` : undefined;
 
@@ -79,11 +83,15 @@ const metadata = {
         )
       }
 
+      <DownloadBox lang={boxLang} campaign="blog" variant="compact" />
+
       <div
         class="prose prose-lg dark:prose-invert mx-auto prose-headings:text-foreground prose-a:text-primary hover:prose-a:underline prose-p:text-muted-foreground prose-strong:text-foreground prose-li:text-muted-foreground prose-code:text-primary"
       >
         <Content />
       </div>
+
+      <DownloadBox lang={boxLang} campaign="blog" />
     </div>
   </section>
 </BaseLayout>
