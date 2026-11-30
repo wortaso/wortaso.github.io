@@ -22,7 +22,11 @@ export default defineConfig({
         !page.includes("/widgets") &&
         // Redirect-only pages (old German tag/category URLs)
         !page.includes("/de/blog/tags/") &&
-        !page.includes("/de/blog/category/"),
+        !page.includes("/de/blog/category/") &&
+        // noindex pages: tags, categories and blog pagination
+        !page.includes("/blog/tags/") &&
+        !page.includes("/blog/category/") &&
+        !/\/blog\/\d+\/$/.test(page),
     }),
     icon(),
     mdx(),

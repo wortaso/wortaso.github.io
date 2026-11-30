@@ -21,6 +21,8 @@ const blog = page.data;
 const metadata = {
   title: "Blog",
   description: "Latest news and updates from our team.",
+  // Keep /blog/2/ and later pages out of the index.
+  noindex: page.currentPage > 1,
 };
 ---
 
