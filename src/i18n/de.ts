@@ -5,7 +5,7 @@ export const de: Translations = {
     hero: {
         tagline: "Deutsche Vokabel-App",
         title: "Deutsche Wörter lernen,\ndie wirklich bleiben",
-        subtitle: "12.000+ deutsche Wörter mit farbcodierten Artikeln, intelligentem SRS, Prüfungsvorbereitungslisten und null Werbung — von einem Lernenden, für Lernende.",
+        subtitle: "12.000+ deutsche Wörter mit farbcodierten Artikeln, intelligentem SRS, Prüfungsvorbereitungslisten für DTZ, Einbürgerungstest und Führerschein — von einem Lernenden, für Lernende.",
         appStore: "App Store",
         googlePlay: "Google Play",
     },
@@ -84,7 +84,7 @@ export const de: Translations = {
                 description: "Speichere deine schwierigsten Wörter in einer eigenen Liste und kehre jederzeit zurück.",
             },
             {
-                title: "Null Werbung",
+                title: "Kostenlos, ohne Werbung",
                 description: "Keine Werbung. Klares, fokussiertes Lernen — kostenlos starten, mit optionalem Wortaso Max für unbegrenztes Lernen.",
             },
         ],
@@ -99,7 +99,7 @@ export const de: Translations = {
     cta: {
         tagline: "Jetzt starten",
         title: "Lade Wortaso herunter — kostenlos",
-        subtitle: "Keine Werbung. Kostenlos starten. Nur Fortschritt.",
+        subtitle: "Kostenlos starten. Keine Werbung. Nur Fortschritt.",
         appStore: "Im App Store laden",
         googlePlay: "Bei Google Play laden",
     },

@@ -3,7 +3,7 @@ export const en = {
     hero: {
         tagline: "German Vocabulary App",
         title: "Learn German Words\nThat Actually Stick",
-        subtitle: "12,000+ German words with color-coded articles, smart SRS, exam prep lists, and zero ads — built by a learner, for learners.",
+        subtitle: "12,000+ German words with color-coded articles, smart SRS, exam prep lists for DTZ, Einbürgerungstest and Führerschein — built by a learner, for learners.",
         appStore: "App Store",
         googlePlay: "Google Play",
     },
@@ -82,7 +82,7 @@ export const en = {
                 description: "Save your hardest words to a special list and come back to them anytime.",
             },
             {
-                title: "Zero Ads",
+                title: "Free, No Ads",
                 description: "No ads. Clean, focused learning — free to start, with optional Wortaso Max for unlimited learning.",
             },
         ],
@@ -97,7 +97,7 @@ export const en = {
     cta: {
         tagline: "Start Today",
         title: "Download Wortaso — It's Free",
-        subtitle: "No ads. Free to start. Just progress.",
+        subtitle: "Free to start. No ads. Just progress.",
         appStore: "Get on App Store",
         googlePlay: "Get on Google Play",
     },
