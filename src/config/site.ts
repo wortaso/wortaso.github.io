@@ -14,6 +14,6 @@ export const siteConfig = {
   },
   navLinks: [
     { text: "Home", href: "/" },
-    { text: "Blog", href: "/blog" },
+    { text: "Blog", href: "/blog/" },
   ],
 };

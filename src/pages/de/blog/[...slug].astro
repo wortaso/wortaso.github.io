@@ -19,7 +19,7 @@ const { post } = Astro.props;
 const { Content, remarkPluginFrontmatter } = await render(post);
 const { title, description, pubDate, author, image, translation } = post.data;
 
-const alternateHref = translation ? `/blog/${translation}` : undefined;
+const alternateHref = translation ? `/blog/${translation}/` : undefined;
 
 const formattedDate = pubDate.toLocaleDateString("de-DE", {
   year: "numeric",
@@ -55,7 +55,7 @@ const metadata = {
     <div class="relative mx-auto max-w-3xl">
       <div class="mb-6">
         <a
-          href="/de/blog"
+          href="/de/blog/"
           class="text-sm text-muted-foreground hover:text-foreground transition-colors"
         >
           ← {t.blog.backToBlog}

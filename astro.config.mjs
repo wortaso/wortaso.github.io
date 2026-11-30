@@ -7,6 +7,7 @@ import remarkReadingTime from "remark-reading-time";
 
 export default defineConfig({
   site: "https://wortaso.app/",
+  trailingSlash: "always",
   integrations: [
     sitemap({
       i18n: {

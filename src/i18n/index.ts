@@ -18,12 +18,12 @@ export function useTranslations(lang: Lang) {
 
 export function getLocalizedPath(path: string, lang: Lang): string {
     if (lang === defaultLang) return path;
-    return `/de${path === "/" ? "" : path}`;
+    return `/de${path}`;
 }
 
 export function getAlternatePath(url: URL): string {
     const lang = getLangFromUrl(url);
     const base = url.pathname.replace(/^\/de/, "") || "/";
     if (lang === "de") return base;
-    return `/de${url.pathname === "/" ? "" : url.pathname}`;
+    return `/de${url.pathname}`;
 }

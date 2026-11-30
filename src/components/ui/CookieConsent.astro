@@ -3,7 +3,7 @@ import { getLangFromUrl, useTranslations, getLocalizedPath } from "@/i18n";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
-const privacyPath = getLocalizedPath("/privacy-policy", lang);
+const privacyPath = getLocalizedPath("/privacy-policy/", lang);
 ---
 
 <div

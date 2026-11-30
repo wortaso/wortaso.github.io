@@ -14,7 +14,8 @@ const readingTime = remarkPluginFrontmatter?.minutesRead
   ? `${Math.ceil(remarkPluginFrontmatter.minutesRead)} ${lang === "de" ? "Min. Lesezeit" : "min read"}`
   : "";
 
-const postHref = lang === "de" ? `/de/blog/${post.id}` : `/blog/${post.id}`;
+// Link by the post's own language: tag/category pages list posts of both languages.
+const postHref = post.data.lang === "de" ? `/de/blog/${post.id}/` : `/blog/${post.id}/`;
 const dateLocale = lang === "de" ? "de-DE" : "en-US";
 ---
 
