@@ -1,0 +1,481 @@
+{
+ "slug": "train-travel",
+ "en": "Train station and travel",
+ "de": "Am Bahnhof und auf Reisen",
+ "intro": "tickets, platforms, delays, public transport and trips",
+ "count": 52,
+ "words": [
+  {
+   "id": 122,
+   "word": "Platz",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 122,
+   "en": "place, space, square"
+  },
+  {
+   "id": 190,
+   "word": "Auto",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 190,
+   "en": "car"
+  },
+  {
+   "id": 390,
+   "word": "Bahn",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 390,
+   "en": "train, railway, path"
+  },
+  {
+   "id": 501,
+   "word": "Zimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 501,
+   "en": "room"
+  },
+  {
+   "id": 572,
+   "word": "Hotel",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 572,
+   "en": "hotel"
+  },
+  {
+   "id": 575,
+   "word": "Zug",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 575,
+   "en": "train"
+  },
+  {
+   "id": 653,
+   "word": "Karte",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 653,
+   "en": "map, card, ticket"
+  },
+  {
+   "id": 831,
+   "word": "Flughafen",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 831,
+   "en": "airport"
+  },
+  {
+   "id": 905,
+   "word": "Bus",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 905,
+   "en": "bus"
+  },
+  {
+   "id": 1006,
+   "word": "Bahnhof",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1006,
+   "en": "train station"
+  },
+  {
+   "id": 1523,
+   "word": "Fahrrad",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1523,
+   "en": "bicycle"
+  },
+  {
+   "id": 1588,
+   "word": "Flugzeug",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1588,
+   "en": "airplane"
+  },
+  {
+   "id": 2698,
+   "word": "Koffer",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2698,
+   "en": "suitcase"
+  },
+  {
+   "id": 2910,
+   "word": "Taxi",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2910,
+   "en": "taxi"
+  },
+  {
+   "id": 3837,
+   "word": "Haltestelle",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3837,
+   "en": "bus stop"
+  },
+  {
+   "id": "x5",
+   "word": "Pass",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 50005,
+   "en": "passport",
+   "notInApp": true
+  },
+  {
+   "id": "x19",
+   "word": "U-Bahn",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50019,
+   "en": "subway, underground",
+   "notInApp": true
+  },
+  {
+   "id": "x20",
+   "word": "Straßenbahn",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50020,
+   "en": "tram",
+   "notInApp": true
+  },
+  {
+   "id": 244,
+   "word": "Richtung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 244,
+   "en": "direction"
+  },
+  {
+   "id": 587,
+   "word": "Reise",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 587,
+   "en": "journey, trip"
+  },
+  {
+   "id": 640,
+   "word": "Grenze",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 640,
+   "en": "border, limit"
+  },
+  {
+   "id": 689,
+   "word": "Urlaub",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 689,
+   "en": "vacation"
+  },
+  {
+   "id": 759,
+   "word": "Kontrolle",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 759,
+   "en": "control, check"
+  },
+  {
+   "id": 922,
+   "word": "Fahrt",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 922,
+   "en": "journey, ride, trip"
+  },
+  {
+   "id": 1491,
+   "word": "Flug",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1491,
+   "en": "flight"
+  },
+  {
+   "id": 2307,
+   "word": "Ticket",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 2307,
+   "en": "ticket"
+  },
+  {
+   "id": 2473,
+   "word": "Ankunft",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2473,
+   "en": "Arrival"
+  },
+  {
+   "id": 2643,
+   "word": "Hauptbahnhof",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2643,
+   "en": "main station"
+  },
+  {
+   "id": 3321,
+   "word": "Abfahrt",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3321,
+   "en": "departure"
+  },
+  {
+   "id": 3332,
+   "word": "Ausflug",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3332,
+   "en": "excursion"
+  },
+  {
+   "id": 3353,
+   "word": "Gepäck",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 3353,
+   "en": "luggage, baggage"
+  },
+  {
+   "id": 3615,
+   "word": "Rucksack",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3615,
+   "en": "backpack"
+  },
+  {
+   "id": 3949,
+   "word": "Verspätung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3949,
+   "en": "delay"
+  },
+  {
+   "id": 4827,
+   "word": "Automat",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4827,
+   "en": "vending machine, automaton"
+  },
+  {
+   "id": 4849,
+   "word": "Gleis",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 4849,
+   "en": "track, platform (train)"
+  },
+  {
+   "id": 4956,
+   "word": "Schalter",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4956,
+   "en": "switch, counter (e.g., at a bank)"
+  },
+  {
+   "id": 6802,
+   "word": "Bahnsteig",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 6802,
+   "en": "platform (train)"
+  },
+  {
+   "id": 7117,
+   "word": "Fahrplan",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 7117,
+   "en": "timetable, schedule"
+  },
+  {
+   "id": 8232,
+   "word": "Sitzplatz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 8232,
+   "en": "seat"
+  },
+  {
+   "id": 8396,
+   "word": "Abflug",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 8396,
+   "en": "departure"
+  },
+  {
+   "id": 10184,
+   "word": "Fahrkarte",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 10184,
+   "en": "ticket (for travel)"
+  },
+  {
+   "id": 10551,
+   "word": "Reservierung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 10551,
+   "en": "reservation"
+  },
+  {
+   "id": 13522,
+   "word": "Stadtplan",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 13522,
+   "en": "city map"
+  },
+  {
+   "id": 18413,
+   "word": "Fahrschein",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 18413,
+   "en": "ticket, fare ticket"
+  },
+  {
+   "id": "x84",
+   "word": "Wagen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50084,
+   "en": "car; train carriage",
+   "notInApp": true
+  },
+  {
+   "id": 973,
+   "word": "Strecke",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 973,
+   "en": "distance"
+  },
+  {
+   "id": 3499,
+   "word": "Unterkunft",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3499,
+   "en": "accommodation"
+  },
+  {
+   "id": 9223,
+   "word": "Umstieg",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 9223,
+   "en": "transfer, change (e.g., trains)"
+  },
+  {
+   "id": 10808,
+   "word": "Durchsage",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 10808,
+   "en": "announcement"
+  },
+  {
+   "id": 11622,
+   "word": "Schaffner",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 11622,
+   "en": "conductor (train, bus)"
+  },
+  {
+   "id": 844,
+   "word": "Anschluss",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 844,
+   "en": "connection, annexation"
+  },
+  {
+   "id": 4292,
+   "word": "Ausfall",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 4292,
+   "en": "failure, outage"
+  }
+ ]
+}

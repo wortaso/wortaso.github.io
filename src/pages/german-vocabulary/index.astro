@@ -1,0 +1,45 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
+import { publishedTopics } from "@/data/topics";
+
+const metadata = {
+  switcherHref: "/de/",
+  title: "German Vocabulary by Topic: Free Word Lists with Articles",
+  description:
+    "Free German word lists by topic: supermarket, doctor, gym, apartment, work, authorities and more. Every word with der/die/das, level and English translation.",
+};
+---
+
+<BaseLayout metadata={metadata}>
+  <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
+    <h1 class="text-3xl font-bold leading-tight tracking-tight mb-6 sm:text-4xl">
+      German Vocabulary by Topic
+    </h1>
+    <p class="text-lg text-muted-foreground mb-10">
+      Learn the German words you need in real situations: at the supermarket, at the doctor,
+      at work or on the phone with your landlord. Every list shows der, die or das, the level
+      (A1 to C1) and the English meaning.
+    </p>
+
+    <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        publishedTopics.map((topic) => (
+          <li>
+            <a
+              href={`/german-vocabulary/${topic.slug}/`}
+              class="block h-full rounded-xl border border-border bg-card px-4 py-3.5 transition-colors hover:border-primary hover:bg-muted/50"
+            >
+              <strong class="block text-foreground">{topic.en}</strong>
+              <span class="block text-sm text-muted-foreground">
+                {topic.de} · {topic.count} words
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <DownloadBox lang="en" campaign="topic-index" />
+  </div>
+</BaseLayout>

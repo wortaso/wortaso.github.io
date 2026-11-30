@@ -1,0 +1,298 @@
+{
+ "slug": "weather",
+ "en": "Weather and seasons",
+ "de": "Das Wetter",
+ "intro": "talking about the weather, seasons and temperature",
+ "count": 32,
+ "words": [
+  {
+   "id": 355,
+   "word": "Sommer",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 355,
+   "en": "summer"
+  },
+  {
+   "id": 656,
+   "word": "Sonne",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 656,
+   "en": "sun"
+  },
+  {
+   "id": 677,
+   "word": "Winter",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 677,
+   "en": "winter"
+  },
+  {
+   "id": 821,
+   "word": "Wetter",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 821,
+   "en": "weather"
+  },
+  {
+   "id": 1112,
+   "word": "Regen",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1112,
+   "en": "rain"
+  },
+  {
+   "id": 1205,
+   "word": "Eis",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1205,
+   "en": "ice, ice cream"
+  },
+  {
+   "id": 1638,
+   "word": "Schnee",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1638,
+   "en": "snow"
+  },
+  {
+   "id": 2402,
+   "word": "Frühling",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2402,
+   "en": "spring"
+  },
+  {
+   "id": 2447,
+   "word": "Jacke",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2447,
+   "en": "jacket"
+  },
+  {
+   "id": 12338,
+   "word": "Regenschirm",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 12338,
+   "en": "umbrella"
+  },
+  {
+   "id": 418,
+   "word": "Luft",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 418,
+   "en": "air"
+  },
+  {
+   "id": 495,
+   "word": "Grad",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 495,
+   "en": "degree"
+  },
+  {
+   "id": 702,
+   "word": "Himmel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 702,
+   "en": "sky, heaven"
+  },
+  {
+   "id": 858,
+   "word": "Herbst",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 858,
+   "en": "autumn, fall"
+  },
+  {
+   "id": 974,
+   "word": "Wind",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 974,
+   "en": "wind"
+  },
+  {
+   "id": 1316,
+   "word": "Temperatur",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1316,
+   "en": "temperature"
+  },
+  {
+   "id": 1676,
+   "word": "Klima",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1676,
+   "en": "climate"
+  },
+  {
+   "id": 2088,
+   "word": "Hitze",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2088,
+   "en": "heat"
+  },
+  {
+   "id": 2813,
+   "word": "Wolke",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2813,
+   "en": "cloud"
+  },
+  {
+   "id": 3543,
+   "word": "Mantel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3543,
+   "en": "coat"
+  },
+  {
+   "id": 3890,
+   "word": "Blitz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3890,
+   "en": "lightning, flash"
+  },
+  {
+   "id": 3905,
+   "word": "Jahreszeit",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3905,
+   "en": "season (of the year)"
+  },
+  {
+   "id": 4847,
+   "word": "Gewitter",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 4847,
+   "en": "thunderstorm"
+  },
+  {
+   "id": 4879,
+   "word": "Schirm",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4879,
+   "en": "umbrella, screen"
+  },
+  {
+   "id": 7575,
+   "word": "Donner",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 7575,
+   "en": "thunder"
+  },
+  {
+   "id": 13143,
+   "word": "Wetterbericht",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 13143,
+   "en": "weather report"
+  },
+  {
+   "id": "x89",
+   "word": "Sonnenbrille",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50089,
+   "en": "sunglasses",
+   "notInApp": true
+  },
+  {
+   "id": 1433,
+   "word": "Sturm",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1433,
+   "en": "storm"
+  },
+  {
+   "id": 3062,
+   "word": "Nebel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3062,
+   "en": "fog, mist"
+  },
+  {
+   "id": 3247,
+   "word": "Kälte",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3247,
+   "en": "coldness"
+  },
+  {
+   "id": 9755,
+   "word": "Hagel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 9755,
+   "en": "hail"
+  },
+  {
+   "id": 5277,
+   "word": "Feuchtigkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 5277,
+   "en": "humidity, moisture"
+  }
+ ]
+}

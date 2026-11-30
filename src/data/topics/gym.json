@@ -1,0 +1,558 @@
+{
+ "slug": "gym",
+ "en": "Gym and sports",
+ "de": "Im Fitnessstudio",
+ "intro": "training at the gym: equipment, exercises, the body and your membership",
+ "count": 60,
+ "words": [
+  {
+   "id": 114,
+   "word": "Spiel",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 114,
+   "en": "game, play"
+  },
+  {
+   "id": 500,
+   "word": "Sport",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 500,
+   "en": "sport"
+  },
+  {
+   "id": 847,
+   "word": "Arm",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 847,
+   "en": "arm"
+  },
+  {
+   "id": 1109,
+   "word": "Pause",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1109,
+   "en": "break, pause"
+  },
+  {
+   "id": 1232,
+   "word": "Bein",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1232,
+   "en": "leg"
+  },
+  {
+   "id": 1791,
+   "word": "Flasche",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1791,
+   "en": "bottle"
+  },
+  {
+   "id": 2525,
+   "word": "Übung",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2525,
+   "en": "exercise, practice"
+  },
+  {
+   "id": 2535,
+   "word": "Dusche",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2535,
+   "en": "shower"
+  },
+  {
+   "id": 5723,
+   "word": "Handtuch",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 5723,
+   "en": "towel"
+  },
+  {
+   "id": "x18",
+   "word": "Fußball",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 50018,
+   "en": "football, soccer",
+   "notInApp": true
+  },
+  {
+   "id": 281,
+   "word": "Ziel",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 281,
+   "en": "goal, destination, target"
+  },
+  {
+   "id": 402,
+   "word": "Herz",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 402,
+   "en": "heart"
+  },
+  {
+   "id": 542,
+   "word": "Mannschaft",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 542,
+   "en": "team, crew"
+  },
+  {
+   "id": 547,
+   "word": "Satz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 547,
+   "en": "sentence, set, jump"
+  },
+  {
+   "id": 726,
+   "word": "Trainer",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 726,
+   "en": "coach, trainer"
+  },
+  {
+   "id": 761,
+   "word": "Rücken",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 761,
+   "en": "back (body part)"
+  },
+  {
+   "id": 987,
+   "word": "Gesundheit",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 987,
+   "en": "health"
+  },
+  {
+   "id": 1062,
+   "word": "Kurs",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1062,
+   "en": "course (e.g., language course), rate (e.g., exchange rate)"
+  },
+  {
+   "id": 1115,
+   "word": "Training",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1115,
+   "en": "training"
+  },
+  {
+   "id": 1187,
+   "word": "Gerät",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1187,
+   "en": "device, appliance, tool"
+  },
+  {
+   "id": 1917,
+   "word": "Bauch",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1917,
+   "en": "belly, stomach"
+  },
+  {
+   "id": 2009,
+   "word": "Knie",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 2009,
+   "en": "knee"
+  },
+  {
+   "id": 2302,
+   "word": "Schulter",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2302,
+   "en": "shoulder"
+  },
+  {
+   "id": 3874,
+   "word": "Wiederholung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3874,
+   "en": "repetition"
+  },
+  {
+   "id": 4284,
+   "word": "Yoga",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 4284,
+   "en": "yoga"
+  },
+  {
+   "id": 4373,
+   "word": "Diät",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4373,
+   "en": "diet"
+  },
+  {
+   "id": 5045,
+   "word": "Schwimmbad",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 5045,
+   "en": "swimming pool"
+  },
+  {
+   "id": 7484,
+   "word": "Matte",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 7484,
+   "en": "mat"
+  },
+  {
+   "id": 10267,
+   "word": "Trainerin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 10267,
+   "en": "female trainer, coach"
+  },
+  {
+   "id": 12749,
+   "word": "Turnschuh",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 12749,
+   "en": "sneaker"
+  },
+  {
+   "id": 16262,
+   "word": "Umkleide",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 16262,
+   "en": "changing room, locker room"
+  },
+  {
+   "id": 19106,
+   "word": "Sportschuh",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 19106,
+   "en": "sports shoe, sneaker"
+  },
+  {
+   "id": "x36",
+   "word": "Umkleidekabine",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50036,
+   "en": "changing room, fitting room",
+   "notInApp": true
+  },
+  {
+   "id": "x37",
+   "word": "Fitnessstudio",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 50037,
+   "en": "gym",
+   "notInApp": true
+  },
+  {
+   "id": "x41",
+   "word": "Brust",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50041,
+   "en": "chest, breast",
+   "notInApp": true
+  },
+  {
+   "id": 497,
+   "word": "Kraft",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 497,
+   "en": "strength, power, force"
+  },
+  {
+   "id": 565,
+   "word": "Beitrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 565,
+   "en": "contribution"
+  },
+  {
+   "id": 577,
+   "word": "Bewegung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 577,
+   "en": "movement"
+  },
+  {
+   "id": 633,
+   "word": "Vertrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 633,
+   "en": "contract"
+  },
+  {
+   "id": 966,
+   "word": "Lauf",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 966,
+   "en": "course"
+  },
+  {
+   "id": 1257,
+   "word": "Gewicht",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 1257,
+   "en": "weight"
+  },
+  {
+   "id": 1824,
+   "word": "Ernährung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1824,
+   "en": "nutrition, diet"
+  },
+  {
+   "id": 2143,
+   "word": "Verletzung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2143,
+   "en": "injury"
+  },
+  {
+   "id": 2586,
+   "word": "Fortschritt",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2586,
+   "en": "progress"
+  },
+  {
+   "id": 3249,
+   "word": "Kündigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3249,
+   "en": "termination, notice"
+  },
+  {
+   "id": 3300,
+   "word": "Muskel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3300,
+   "en": "muscle"
+  },
+  {
+   "id": 3945,
+   "word": "Trikot",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 3945,
+   "en": "jersey, kit"
+  },
+  {
+   "id": 4264,
+   "word": "Puls",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 4264,
+   "en": "pulse"
+  },
+  {
+   "id": 5375,
+   "word": "Kalorie",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 5375,
+   "en": "calorie"
+  },
+  {
+   "id": 5959,
+   "word": "Protein",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 5959,
+   "en": "protein"
+  },
+  {
+   "id": 6604,
+   "word": "Ausdauer",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 6604,
+   "en": "endurance, stamina, perseverance"
+  },
+  {
+   "id": 8403,
+   "word": "Atmung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 8403,
+   "en": "breathing, respiration"
+  },
+  {
+   "id": 16192,
+   "word": "Muskelkater",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 16192,
+   "en": "muscle soreness"
+  },
+  {
+   "id": 16689,
+   "word": "Laufband",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 16689,
+   "en": "treadmill"
+  },
+  {
+   "id": "x38",
+   "word": "Hantel",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50038,
+   "en": "dumbbell",
+   "notInApp": true
+  },
+  {
+   "id": "x39",
+   "word": "Spind",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 50039,
+   "en": "locker",
+   "notInApp": true
+  },
+  {
+   "id": "x40",
+   "word": "Schließfach",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 50040,
+   "en": "locker, safe-deposit box",
+   "notInApp": true
+  },
+  {
+   "id": "x42",
+   "word": "Schweiß",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 50042,
+   "en": "sweat",
+   "notInApp": true
+  },
+  {
+   "id": "x43",
+   "word": "Aufwärmen",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 50043,
+   "en": "warm-up",
+   "notInApp": true
+  },
+  {
+   "id": 2892,
+   "word": "Mitgliedschaft",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 2892,
+   "en": "membership"
+  }
+ ]
+}

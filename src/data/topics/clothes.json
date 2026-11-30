@@ -1,0 +1,382 @@
+{
+ "slug": "clothes",
+ "en": "Clothes and shopping",
+ "de": "Kleidung kaufen",
+ "intro": "clothes, sizes, trying things on and returning them",
+ "count": 41,
+ "words": [
+  {
+   "id": 296,
+   "word": "Preis",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 296,
+   "en": "price, prize"
+  },
+  {
+   "id": 883,
+   "word": "Farbe",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 883,
+   "en": "color"
+  },
+  {
+   "id": 962,
+   "word": "Geschäft",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 962,
+   "en": "shop, business"
+  },
+  {
+   "id": 1144,
+   "word": "Schuh",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1144,
+   "en": "shoe"
+  },
+  {
+   "id": 1243,
+   "word": "Rock",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1243,
+   "en": "skirt"
+  },
+  {
+   "id": 1407,
+   "word": "Tasche",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1407,
+   "en": "bag"
+  },
+  {
+   "id": 1671,
+   "word": "Hose",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1671,
+   "en": "trousers, pants"
+  },
+  {
+   "id": 1861,
+   "word": "Hut",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1861,
+   "en": "hat"
+  },
+  {
+   "id": 2203,
+   "word": "Kleid",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2203,
+   "en": "dress"
+  },
+  {
+   "id": 2447,
+   "word": "Jacke",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2447,
+   "en": "jacket"
+  },
+  {
+   "id": 3438,
+   "word": "Socke",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3438,
+   "en": "sock"
+  },
+  {
+   "id": 3593,
+   "word": "Hemd",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 3593,
+   "en": "shirt"
+  },
+  {
+   "id": 4778,
+   "word": "Mütze",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 4778,
+   "en": "cap"
+  },
+  {
+   "id": 5961,
+   "word": "Pullover",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 5961,
+   "en": "sweater, pullover"
+  },
+  {
+   "id": 8041,
+   "word": "Bluse",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 8041,
+   "en": "blouse"
+  },
+  {
+   "id": 8787,
+   "word": "Verkäuferin",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 8787,
+   "en": "saleswoman"
+  },
+  {
+   "id": "x4",
+   "word": "Größe",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50004,
+   "en": "size",
+   "notInApp": true
+  },
+  {
+   "id": 520,
+   "word": "Kunde",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 520,
+   "en": "customer"
+  },
+  {
+   "id": 527,
+   "word": "Angebot",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 527,
+   "en": "offer"
+  },
+  {
+   "id": 1595,
+   "word": "Kleidung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1595,
+   "en": "clothing, clothes"
+  },
+  {
+   "id": 1640,
+   "word": "Stoff",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1640,
+   "en": "fabric, material, subject matter"
+  },
+  {
+   "id": 1865,
+   "word": "Mode",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1865,
+   "en": "fashion"
+  },
+  {
+   "id": 2286,
+   "word": "Kasse",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2286,
+   "en": "cash register"
+  },
+  {
+   "id": 2969,
+   "word": "Verkäufer",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2969,
+   "en": "salesperson"
+  },
+  {
+   "id": 3181,
+   "word": "Jeans",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3181,
+   "en": "jeans"
+  },
+  {
+   "id": 3430,
+   "word": "Rabatt",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3430,
+   "en": "discount"
+  },
+  {
+   "id": 3543,
+   "word": "Mantel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3543,
+   "en": "coat"
+  },
+  {
+   "id": 3755,
+   "word": "Anzug",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3755,
+   "en": "suit"
+  },
+  {
+   "id": 4212,
+   "word": "Stiefel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4212,
+   "en": "boot"
+  },
+  {
+   "id": 4319,
+   "word": "Gürtel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4319,
+   "en": "belt"
+  },
+  {
+   "id": 5637,
+   "word": "Handschuh",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5637,
+   "en": "glove"
+  },
+  {
+   "id": 5771,
+   "word": "Unterwäsche",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5771,
+   "en": "underwear"
+  },
+  {
+   "id": 6059,
+   "word": "Schal",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 6059,
+   "en": "scarf"
+  },
+  {
+   "id": 8438,
+   "word": "Kaufhaus",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 8438,
+   "en": "department store"
+  },
+  {
+   "id": 9490,
+   "word": "Quittung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 9490,
+   "en": "receipt"
+  },
+  {
+   "id": 9803,
+   "word": "Schaufenster",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 9803,
+   "en": "shop window"
+  },
+  {
+   "id": "x25",
+   "word": "Kassenbon",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50025,
+   "en": "receipt",
+   "notInApp": true
+  },
+  {
+   "id": "x35",
+   "word": "Laden",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50035,
+   "en": "shop, store",
+   "notInApp": true
+  },
+  {
+   "id": "x36",
+   "word": "Umkleidekabine",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50036,
+   "en": "changing room, fitting room",
+   "notInApp": true
+  },
+  {
+   "id": 4853,
+   "word": "Kabine",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4853,
+   "en": "cabin, cubicle, changing room"
+  },
+  {
+   "id": 20008,
+   "word": "Umtausch",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 20008,
+   "en": "exchange"
+  }
+ ]
+}

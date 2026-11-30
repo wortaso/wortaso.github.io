@@ -1,0 +1,1122 @@
+{
+ "slug": "car-driving",
+ "en": "Car and driving",
+ "de": "Auto und Verkehr",
+ "intro": "driving in Germany: the car, the road, traffic and the driving test",
+ "listFile": "fuehrerschein.json",
+ "count": 123,
+ "words": [
+  {
+   "id": 148,
+   "word": "Polizei",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 148,
+   "en": "police"
+  },
+  {
+   "id": 190,
+   "word": "Auto",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 190,
+   "en": "car"
+  },
+  {
+   "id": 461,
+   "word": "Licht",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 461,
+   "en": "light"
+  },
+  {
+   "id": 983,
+   "word": "Fahrer",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 983,
+   "en": "driver"
+  },
+  {
+   "id": 3837,
+   "word": "Haltestelle",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3837,
+   "en": "bus stop"
+  },
+  {
+   "id": 3960,
+   "word": "Ampel",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3960,
+   "en": "traffic light"
+  },
+  {
+   "id": 15782,
+   "word": "Schulbus",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 15782,
+   "en": "school bus"
+  },
+  {
+   "id": "x0",
+   "word": "Straße",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50000,
+   "en": "street, road",
+   "notInApp": true
+  },
+  {
+   "id": 841,
+   "word": "Verkehr",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 841,
+   "en": "traffic"
+  },
+  {
+   "id": 869,
+   "word": "Spiegel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 869,
+   "en": "mirror"
+  },
+  {
+   "id": 952,
+   "word": "Unfall",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 952,
+   "en": "accident"
+  },
+  {
+   "id": 1111,
+   "word": "Prüfung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1111,
+   "en": "exam"
+  },
+  {
+   "id": 1331,
+   "word": "Fahrzeug",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1331,
+   "en": "vehicle"
+  },
+  {
+   "id": 1490,
+   "word": "Feuerwehr",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1490,
+   "en": "fire department"
+  },
+  {
+   "id": 1558,
+   "word": "Motor",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1558,
+   "en": "engine, motor"
+  },
+  {
+   "id": 1705,
+   "word": "Autobahn",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1705,
+   "en": "highway"
+  },
+  {
+   "id": 1770,
+   "word": "Rad",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1770,
+   "en": "wheel"
+  },
+  {
+   "id": 2253,
+   "word": "Parkplatz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2253,
+   "en": "parking space"
+  },
+  {
+   "id": 2368,
+   "word": "Medikament",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 2368,
+   "en": "medication, medicine"
+  },
+  {
+   "id": 2375,
+   "word": "Schild",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 2375,
+   "en": "sign"
+  },
+  {
+   "id": 2425,
+   "word": "Werkstatt",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2425,
+   "en": "workshop"
+  },
+  {
+   "id": 2518,
+   "word": "Tunnel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2518,
+   "en": "tunnel"
+  },
+  {
+   "id": 2532,
+   "word": "Diesel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2532,
+   "en": "diesel (fuel)"
+  },
+  {
+   "id": 2691,
+   "word": "Führerschein",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2691,
+   "en": "driving license"
+  },
+  {
+   "id": 2981,
+   "word": "Benzin",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 2981,
+   "en": "gasoline, petrol"
+  },
+  {
+   "id": 3293,
+   "word": "Kurve",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3293,
+   "en": "curve"
+  },
+  {
+   "id": 3517,
+   "word": "Baustelle",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3517,
+   "en": "construction site"
+  },
+  {
+   "id": 4140,
+   "word": "Stau",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4140,
+   "en": "traffic jam"
+  },
+  {
+   "id": 4164,
+   "word": "Batterie",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4164,
+   "en": "battery"
+  },
+  {
+   "id": 4710,
+   "word": "Tankstelle",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4710,
+   "en": "gas station, petrol station"
+  },
+  {
+   "id": 5556,
+   "word": "Klimaanlage",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5556,
+   "en": "air conditioning"
+  },
+  {
+   "id": 6527,
+   "word": "Kofferraum",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 6527,
+   "en": "car boot, trunk"
+  },
+  {
+   "id": 6761,
+   "word": "Parkhaus",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 6761,
+   "en": "parking garage"
+  },
+  {
+   "id": 8840,
+   "word": "Fahrschule",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 8840,
+   "en": "driving school"
+  },
+  {
+   "id": 10080,
+   "word": "Personalausweis",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 10080,
+   "en": "identity card"
+  },
+  {
+   "id": 11737,
+   "word": "Gurt",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 11737,
+   "en": "belt, strap"
+  },
+  {
+   "id": 13212,
+   "word": "Fahrerin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 13212,
+   "en": "female driver"
+  },
+  {
+   "id": 13528,
+   "word": "Tempolimit",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 13528,
+   "en": "speed limit"
+  },
+  {
+   "id": 13996,
+   "word": "Blinker",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 13996,
+   "en": "turn signal"
+  },
+  {
+   "id": 15192,
+   "word": "Zebrastreifen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 15192,
+   "en": "zebra crossing"
+  },
+  {
+   "id": 15974,
+   "word": "Mofa",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 15974,
+   "en": "moped"
+  },
+  {
+   "id": 16623,
+   "word": "Fahrlehrer",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 16623,
+   "en": "driving instructor"
+  },
+  {
+   "id": 17826,
+   "word": "Verkehrszeichen",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 17826,
+   "en": "traffic sign"
+  },
+  {
+   "id": 18162,
+   "word": "Gaspedal",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 18162,
+   "en": "accelerator pedal"
+  },
+  {
+   "id": "x84",
+   "word": "Wagen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50084,
+   "en": "car; train carriage",
+   "notInApp": true
+  },
+  {
+   "id": "x92",
+   "word": "Reifen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50092,
+   "en": "tyre",
+   "notInApp": true
+  },
+  {
+   "id": "x94",
+   "word": "Fußgänger",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50094,
+   "en": "pedestrian",
+   "notInApp": true
+  },
+  {
+   "id": 766,
+   "word": "Zustand",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 766,
+   "en": "state, condition"
+  },
+  {
+   "id": 1071,
+   "word": "Aufmerksamkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1071,
+   "en": "attention"
+  },
+  {
+   "id": 1125,
+   "word": "Abstand",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1125,
+   "en": "distance, gap"
+  },
+  {
+   "id": 1249,
+   "word": "Anhänger",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1249,
+   "en": "follower, supporter, trailer"
+  },
+  {
+   "id": 1377,
+   "word": "Spur",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1377,
+   "en": "trace"
+  },
+  {
+   "id": 1432,
+   "word": "Strafe",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1432,
+   "en": "punishment, penalty"
+  },
+  {
+   "id": 1528,
+   "word": "Geschwindigkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1528,
+   "en": "speed"
+  },
+  {
+   "id": 1907,
+   "word": "Versicherung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1907,
+   "en": "insurance"
+  },
+  {
+   "id": 2367,
+   "word": "Mangel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2367,
+   "en": "lack, shortage"
+  },
+  {
+   "id": 2707,
+   "word": "Radfahrer",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2707,
+   "en": "cyclist"
+  },
+  {
+   "id": 2745,
+   "word": "Konzentration",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2745,
+   "en": "concentration"
+  },
+  {
+   "id": 3062,
+   "word": "Nebel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3062,
+   "en": "fog, mist"
+  },
+  {
+   "id": 3162,
+   "word": "Dunkelheit",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3162,
+   "en": "darkness"
+  },
+  {
+   "id": 3518,
+   "word": "Beleuchtung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3518,
+   "en": "lighting, illumination"
+  },
+  {
+   "id": 3788,
+   "word": "Kreuzung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3788,
+   "en": "intersection"
+  },
+  {
+   "id": 4878,
+   "word": "Reparatur",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4878,
+   "en": "repair"
+  },
+  {
+   "id": 5656,
+   "word": "Notruf",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 5656,
+   "en": "emergency call"
+  },
+  {
+   "id": 5987,
+   "word": "Ablenkung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 5987,
+   "en": "distraction, diversion"
+  },
+  {
+   "id": 6299,
+   "word": "Bremse",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 6299,
+   "en": "brake"
+  },
+  {
+   "id": 6583,
+   "word": "Wartung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 6583,
+   "en": "maintenance"
+  },
+  {
+   "id": 6947,
+   "word": "Müdigkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 6947,
+   "en": "tiredness, fatigue"
+  },
+  {
+   "id": 7381,
+   "word": "Scheinwerfer",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 7381,
+   "en": "headlight, spotlight"
+  },
+  {
+   "id": 7615,
+   "word": "Lenkrad",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 7615,
+   "en": "steering wheel"
+  },
+  {
+   "id": 7906,
+   "word": "Wohnmobil",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 7906,
+   "en": "motorhome"
+  },
+  {
+   "id": 7926,
+   "word": "Dämmerung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 7926,
+   "en": "twilight, dusk"
+  },
+  {
+   "id": 7955,
+   "word": "Inspektion",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 7955,
+   "en": "inspection"
+  },
+  {
+   "id": 8131,
+   "word": "Verkehrsteilnehmer",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 8131,
+   "en": "road user, participant in traffic"
+  },
+  {
+   "id": 9387,
+   "word": "Vorfahrt",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 9387,
+   "en": "right of way"
+  },
+  {
+   "id": 9500,
+   "word": "Sackgasse",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 9500,
+   "en": "dead end"
+  },
+  {
+   "id": 10212,
+   "word": "Kreisverkehr",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 10212,
+   "en": "roundabout"
+  },
+  {
+   "id": 10534,
+   "word": "Motorhaube",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 10534,
+   "en": "car bonnet, hood (of a car)"
+  },
+  {
+   "id": 10677,
+   "word": "Kraftstoff",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 10677,
+   "en": "fuel"
+  },
+  {
+   "id": 11225,
+   "word": "Luftdruck",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 11225,
+   "en": "air pressure"
+  },
+  {
+   "id": 11532,
+   "word": "Bescheinigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 11532,
+   "en": "certificate"
+  },
+  {
+   "id": 11718,
+   "word": "Fahrerlaubnis",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 11718,
+   "en": "driving license, driver's permit"
+  },
+  {
+   "id": 12333,
+   "word": "Probezeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 12333,
+   "en": "probation period"
+  },
+  {
+   "id": 13144,
+   "word": "Windschutzscheibe",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 13144,
+   "en": "windshield"
+  },
+  {
+   "id": 13216,
+   "word": "Feuerlöscher",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 13216,
+   "en": "fire extinguisher"
+  },
+  {
+   "id": 13434,
+   "word": "Gegenverkehr",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 13434,
+   "en": "oncoming traffic"
+  },
+  {
+   "id": 14134,
+   "word": "Unfallstelle",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 14134,
+   "en": "accident site"
+  },
+  {
+   "id": 14499,
+   "word": "Strafzettel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 14499,
+   "en": "parking ticket"
+  },
+  {
+   "id": 14631,
+   "word": "Gesamtgewicht",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 14631,
+   "en": "total weight"
+  },
+  {
+   "id": 14892,
+   "word": "Omnibus",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 14892,
+   "en": "bus"
+  },
+  {
+   "id": 14974,
+   "word": "Winterreifen",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 14974,
+   "en": "winter tires"
+  },
+  {
+   "id": 15321,
+   "word": "Notbremse",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 15321,
+   "en": "emergency brake"
+  },
+  {
+   "id": 15567,
+   "word": "Rückspiegel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 15567,
+   "en": "rearview mirror"
+  },
+  {
+   "id": 15652,
+   "word": "Bahnübergang",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 15652,
+   "en": "railway crossing, level crossing"
+  },
+  {
+   "id": 15661,
+   "word": "Berufsverkehr",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 15661,
+   "en": "rush hour traffic"
+  },
+  {
+   "id": 15712,
+   "word": "Hupe",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 15712,
+   "en": "horn (vehicle)"
+  },
+  {
+   "id": 15769,
+   "word": "Raststätte",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 15769,
+   "en": "rest stop, service area"
+  },
+  {
+   "id": 17065,
+   "word": "Airbag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 17065,
+   "en": "airbag"
+  },
+  {
+   "id": 17162,
+   "word": "Handbremse",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 17162,
+   "en": "handbrake"
+  },
+  {
+   "id": 17529,
+   "word": "Scheibenwischer",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 17529,
+   "en": "windshield wiper"
+  },
+  {
+   "id": 18358,
+   "word": "Armaturenbrett",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 18358,
+   "en": "dashboard"
+  },
+  {
+   "id": 19085,
+   "word": "Rettungsgasse",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 19085,
+   "en": "emergency lane (for emergency vehicles)"
+  },
+  {
+   "id": 19327,
+   "word": "Lärmbelästigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 19327,
+   "en": "noise nuisance"
+  },
+  {
+   "id": 19530,
+   "word": "Elektrofahrzeug",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 19530,
+   "en": "electric vehicle"
+  },
+  {
+   "id": 19676,
+   "word": "Sicherheitsabstand",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 19676,
+   "en": "safety distance"
+  },
+  {
+   "id": "x93",
+   "word": "Bußgeld",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 50093,
+   "en": "fine (penalty)",
+   "notInApp": true
+  },
+  {
+   "id": 1695,
+   "word": "Voraussetzung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 1695,
+   "en": "prerequisite"
+  },
+  {
+   "id": 6613,
+   "word": "Einverständnis",
+   "article": "das",
+   "gender": "ne",
+   "level": "B2",
+   "rank": 6613,
+   "en": "agreement, consent"
+  },
+  {
+   "id": 7104,
+   "word": "Beschleunigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 7104,
+   "en": "acceleration"
+  },
+  {
+   "id": 8575,
+   "word": "Höchstgeschwindigkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 8575,
+   "en": "maximum speed"
+  },
+  {
+   "id": 8833,
+   "word": "Einmündung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 8833,
+   "en": "junction, confluence, mouth (of a river)"
+  },
+  {
+   "id": 10255,
+   "word": "Sichtweite",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 10255,
+   "en": "visibility range, line of sight"
+  },
+  {
+   "id": 11461,
+   "word": "Schadstoff",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 11461,
+   "en": "pollutant"
+  },
+  {
+   "id": 11594,
+   "word": "Kupplung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 11594,
+   "en": "clutch (vehicle), coupling"
+  },
+  {
+   "id": 14388,
+   "word": "Drogenkonsum",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 14388,
+   "en": "drug consumption"
+  },
+  {
+   "id": 15302,
+   "word": "Kraftfahrzeug",
+   "article": "das",
+   "gender": "ne",
+   "level": "B2",
+   "rank": 15302,
+   "en": "motor vehicle"
+  },
+  {
+   "id": 17516,
+   "word": "Reaktionszeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 17516,
+   "en": "reaction time"
+  },
+  {
+   "id": 18320,
+   "word": "Vollbremsung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 18320,
+   "en": "emergency stop"
+  },
+  {
+   "id": 19348,
+   "word": "Nutzlast",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 19348,
+   "en": "payload"
+  },
+  {
+   "id": 19771,
+   "word": "Alkoholgehalt",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 19771,
+   "en": "alcohol content"
+  },
+  {
+   "id": 12113,
+   "word": "Katalysator",
+   "article": "der",
+   "gender": "m",
+   "level": "C1",
+   "rank": 12113,
+   "en": "catalyst"
+  },
+  {
+   "id": 14626,
+   "word": "Geltungsbereich",
+   "article": "der",
+   "gender": "m",
+   "level": "C1",
+   "rank": 14626,
+   "en": "scope"
+  },
+  {
+   "id": 16953,
+   "word": "Ordnungswidrigkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "C1",
+   "rank": 16953,
+   "en": "administrative offense, minor infraction"
+  }
+ ]
+}

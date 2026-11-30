@@ -1,0 +1,510 @@
+{
+ "slug": "authorities",
+ "en": "Authorities and paperwork",
+ "de": "Auf dem Amt",
+ "intro": "the Bürgeramt, Ausländerbehörde, Jobcenter, forms and documents",
+ "count": 54,
+ "words": [
+  {
+   "id": 921,
+   "word": "Brief",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 921,
+   "en": "letter"
+  },
+  {
+   "id": 1278,
+   "word": "Adresse",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1278,
+   "en": "address"
+  },
+  {
+   "id": 14308,
+   "word": "Sprachkurs",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 14308,
+   "en": "language course"
+  },
+  {
+   "id": "x5",
+   "word": "Pass",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 50005,
+   "en": "passport",
+   "notInApp": true
+  },
+  {
+   "id": "x7",
+   "word": "Formular",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 50007,
+   "en": "form (document)",
+   "notInApp": true
+  },
+  {
+   "id": 1195,
+   "word": "Termin",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1195,
+   "en": "appointment, deadline"
+  },
+  {
+   "id": 2022,
+   "word": "Rathaus",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 2022,
+   "en": "town hall"
+  },
+  {
+   "id": 2672,
+   "word": "Anmeldung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2672,
+   "en": "registration"
+  },
+  {
+   "id": 3418,
+   "word": "Kopie",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3418,
+   "en": "copy"
+  },
+  {
+   "id": 4028,
+   "word": "Ausweis",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4028,
+   "en": "ID card, identification"
+  },
+  {
+   "id": 4956,
+   "word": "Schalter",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4956,
+   "en": "switch, counter (e.g., at a bank)"
+  },
+  {
+   "id": 10080,
+   "word": "Personalausweis",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 10080,
+   "en": "identity card"
+  },
+  {
+   "id": "x6",
+   "word": "Reisepass",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50006,
+   "en": "passport",
+   "notInApp": true
+  },
+  {
+   "id": "x68",
+   "word": "Dokument",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 50068,
+   "en": "document",
+   "notInApp": true
+  },
+  {
+   "id": "x69",
+   "word": "Bürgeramt",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 50069,
+   "en": "citizens' office",
+   "notInApp": true
+  },
+  {
+   "id": "x77",
+   "word": "Integrationskurs",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50077,
+   "en": "integration course",
+   "notInApp": true
+  },
+  {
+   "id": "x78",
+   "word": "Wartenummer",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50078,
+   "en": "queue number",
+   "notInApp": true
+  },
+  {
+   "id": 692,
+   "word": "Amt",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 692,
+   "en": "office"
+  },
+  {
+   "id": 1128,
+   "word": "Antrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1128,
+   "en": "application, request"
+  },
+  {
+   "id": 1145,
+   "word": "Steuer",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1145,
+   "en": "tax"
+  },
+  {
+   "id": 1620,
+   "word": "Bescheid",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1620,
+   "en": "information"
+  },
+  {
+   "id": 1900,
+   "word": "Rente",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1900,
+   "en": "pension"
+  },
+  {
+   "id": 1907,
+   "word": "Versicherung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1907,
+   "en": "insurance"
+  },
+  {
+   "id": 2442,
+   "word": "Gebühr",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2442,
+   "en": "fee"
+  },
+  {
+   "id": 3045,
+   "word": "Erlaubnis",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3045,
+   "en": "permission"
+  },
+  {
+   "id": 3804,
+   "word": "Unterschrift",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3804,
+   "en": "signature"
+  },
+  {
+   "id": 4671,
+   "word": "Finanzamt",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 4671,
+   "en": "tax office"
+  },
+  {
+   "id": 5773,
+   "word": "Visum",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 5773,
+   "en": "visa"
+  },
+  {
+   "id": 5932,
+   "word": "Jobcenter",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 5932,
+   "en": "job center"
+  },
+  {
+   "id": 7419,
+   "word": "Zertifikat",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 7419,
+   "en": "certificate"
+  },
+  {
+   "id": 7851,
+   "word": "Kindergeld",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 7851,
+   "en": "child benefit, child allowance"
+  },
+  {
+   "id": 8466,
+   "word": "Sachbearbeiter",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 8466,
+   "en": "clerk, administrator, case worker"
+  },
+  {
+   "id": 11325,
+   "word": "Arbeitsamt",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 11325,
+   "en": "employment office"
+  },
+  {
+   "id": 11477,
+   "word": "Standesamt",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 11477,
+   "en": "registry office, civil registry"
+  },
+  {
+   "id": 11532,
+   "word": "Bescheinigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 11532,
+   "en": "certificate"
+  },
+  {
+   "id": 15267,
+   "word": "Geburtsurkunde",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 15267,
+   "en": "birth certificate"
+  },
+  {
+   "id": 17349,
+   "word": "Ausländerbehörde",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 17349,
+   "en": "immigration office, foreigners' authority"
+  },
+  {
+   "id": "x67",
+   "word": "Unterlage",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50067,
+   "en": "document (papers)",
+   "notInApp": true
+  },
+  {
+   "id": "x70",
+   "word": "Abmeldung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50070,
+   "en": "deregistration (of address)",
+   "notInApp": true
+  },
+  {
+   "id": "x71",
+   "word": "Meldebescheinigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50071,
+   "en": "certificate of registration",
+   "notInApp": true
+  },
+  {
+   "id": "x72",
+   "word": "Aufenthaltstitel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 50072,
+   "en": "residence permit",
+   "notInApp": true
+  },
+  {
+   "id": "x73",
+   "word": "Urkunde",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50073,
+   "en": "certificate (official)",
+   "notInApp": true
+  },
+  {
+   "id": "x74",
+   "word": "Steuernummer",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50074,
+   "en": "tax number",
+   "notInApp": true
+  },
+  {
+   "id": "x76",
+   "word": "Sachbearbeiterin",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50076,
+   "en": "clerk, case worker (female)",
+   "notInApp": true
+  },
+  {
+   "id": 1151,
+   "word": "Behörde",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 1151,
+   "en": "authority"
+  },
+  {
+   "id": 2267,
+   "word": "Widerspruch",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 2267,
+   "en": "contradiction, objection"
+  },
+  {
+   "id": 2443,
+   "word": "Genehmigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 2443,
+   "en": "permission"
+  },
+  {
+   "id": 3119,
+   "word": "Nachweis",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 3119,
+   "en": "proof, evidence, verification"
+  },
+  {
+   "id": 3169,
+   "word": "Frist",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 3169,
+   "en": "deadline, period"
+  },
+  {
+   "id": 4807,
+   "word": "Wohnsitz",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 4807,
+   "en": "residence"
+  },
+  {
+   "id": 6658,
+   "word": "Staatsangehörigkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 6658,
+   "en": "nationality, citizenship"
+  },
+  {
+   "id": 15670,
+   "word": "Einbürgerung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 15670,
+   "en": "Naturalization, citizenship"
+  },
+  {
+   "id": 20076,
+   "word": "Aufenthaltserlaubnis",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 20076,
+   "en": "residence permit"
+  },
+  {
+   "id": "x75",
+   "word": "Steueridentifikationsnummer",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 50075,
+   "en": "tax ID number",
+   "notInApp": true
+  }
+ ]
+}

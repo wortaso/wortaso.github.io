@@ -1,0 +1,324 @@
+{
+ "slug": "hotel",
+ "en": "Hotel",
+ "de": "Im Hotel",
+ "intro": "booking a room, checking in and asking for help at reception",
+ "count": 35,
+ "words": [
+  {
+   "id": 161,
+   "word": "Nacht",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 161,
+   "en": "night"
+  },
+  {
+   "id": 296,
+   "word": "Preis",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 296,
+   "en": "price, prize"
+  },
+  {
+   "id": 368,
+   "word": "Bad",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 368,
+   "en": "bath, bathroom"
+  },
+  {
+   "id": 501,
+   "word": "Zimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 501,
+   "en": "room"
+  },
+  {
+   "id": 528,
+   "word": "Bett",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 528,
+   "en": "bed"
+  },
+  {
+   "id": 572,
+   "word": "Hotel",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 572,
+   "en": "hotel"
+  },
+  {
+   "id": 653,
+   "word": "Karte",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 653,
+   "en": "map, card, ticket"
+  },
+  {
+   "id": 1453,
+   "word": "Frühstück",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1453,
+   "en": "breakfast"
+  },
+  {
+   "id": 1771,
+   "word": "Schlüssel",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1771,
+   "en": "key"
+  },
+  {
+   "id": 1967,
+   "word": "Decke",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1967,
+   "en": "blanket"
+  },
+  {
+   "id": 2535,
+   "word": "Dusche",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2535,
+   "en": "shower"
+  },
+  {
+   "id": 2698,
+   "word": "Koffer",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2698,
+   "en": "suitcase"
+  },
+  {
+   "id": 4120,
+   "word": "Kissen",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 4120,
+   "en": "pillow"
+  },
+  {
+   "id": 5723,
+   "word": "Handtuch",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 5723,
+   "en": "towel"
+  },
+  {
+   "id": 887,
+   "word": "Gast",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 887,
+   "en": "guest"
+  },
+  {
+   "id": 1167,
+   "word": "Rechnung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1167,
+   "en": "bill, invoice"
+  },
+  {
+   "id": 1169,
+   "word": "Service",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1169,
+   "en": "service"
+  },
+  {
+   "id": 3353,
+   "word": "Gepäck",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 3353,
+   "en": "luggage, baggage"
+  },
+  {
+   "id": 3717,
+   "word": "Heizung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3717,
+   "en": "heating"
+  },
+  {
+   "id": 4028,
+   "word": "Ausweis",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4028,
+   "en": "ID card, identification"
+  },
+  {
+   "id": 4499,
+   "word": "Rezeption",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4499,
+   "en": "reception"
+  },
+  {
+   "id": 4822,
+   "word": "Aufzug",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4822,
+   "en": "elevator, lift"
+  },
+  {
+   "id": 5179,
+   "word": "Etage",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5179,
+   "en": "floor, story (of a building)"
+  },
+  {
+   "id": 5556,
+   "word": "Klimaanlage",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5556,
+   "en": "air conditioning"
+  },
+  {
+   "id": 9240,
+   "word": "Übernachtung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 9240,
+   "en": "overnight stay"
+  },
+  {
+   "id": 10551,
+   "word": "Reservierung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 10551,
+   "en": "reservation"
+  },
+  {
+   "id": 17129,
+   "word": "Einzelzimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 17129,
+   "en": "single room"
+  },
+  {
+   "id": 17379,
+   "word": "Doppelzimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 17379,
+   "en": "double room"
+  },
+  {
+   "id": 1916,
+   "word": "Aussicht",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1916,
+   "en": "view, prospect"
+  },
+  {
+   "id": 2358,
+   "word": "Empfang",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2358,
+   "en": "reception, receipt"
+  },
+  {
+   "id": 2428,
+   "word": "Aufenthalt",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2428,
+   "en": "stay"
+  },
+  {
+   "id": 2678,
+   "word": "Beschwerde",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2678,
+   "en": "complaint"
+  },
+  {
+   "id": 3499,
+   "word": "Unterkunft",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3499,
+   "en": "accommodation"
+  },
+  {
+   "id": 4128,
+   "word": "Pension",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4128,
+   "en": "guesthouse"
+  },
+  {
+   "id": 11158,
+   "word": "Buchung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 11158,
+   "en": "booking, reservation"
+  }
+ ]
+}

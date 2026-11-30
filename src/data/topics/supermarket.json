@@ -1,0 +1,856 @@
+{
+ "slug": "supermarket",
+ "en": "Supermarket",
+ "de": "Im Supermarkt",
+ "intro": "shopping for food: products, packaging, the checkout and paying",
+ "count": 93,
+ "words": [
+  {
+   "id": 182,
+   "word": "Wasser",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 182,
+   "en": "water"
+  },
+  {
+   "id": 296,
+   "word": "Preis",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 296,
+   "en": "price, prize"
+  },
+  {
+   "id": 349,
+   "word": "Stück",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 349,
+   "en": "piece, bit, item"
+  },
+  {
+   "id": 653,
+   "word": "Karte",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 653,
+   "en": "map, card, ticket"
+  },
+  {
+   "id": 666,
+   "word": "Kaffee",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 666,
+   "en": "coffee"
+  },
+  {
+   "id": 694,
+   "word": "Bier",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 694,
+   "en": "beer"
+  },
+  {
+   "id": 1036,
+   "word": "Fleisch",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1036,
+   "en": "meat"
+  },
+  {
+   "id": 1091,
+   "word": "Wein",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1091,
+   "en": "wine"
+  },
+  {
+   "id": 1359,
+   "word": "Ei",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1359,
+   "en": "egg"
+  },
+  {
+   "id": 1407,
+   "word": "Tasche",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1407,
+   "en": "bag"
+  },
+  {
+   "id": 1428,
+   "word": "Milch",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1428,
+   "en": "milk"
+  },
+  {
+   "id": 1448,
+   "word": "Brot",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1448,
+   "en": "bread"
+  },
+  {
+   "id": 1535,
+   "word": "Kuchen",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1535,
+   "en": "cake"
+  },
+  {
+   "id": 1643,
+   "word": "Tee",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1643,
+   "en": "tea"
+  },
+  {
+   "id": 1745,
+   "word": "Zucker",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1745,
+   "en": "sugar"
+  },
+  {
+   "id": 1765,
+   "word": "Liter",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1765,
+   "en": "liter"
+  },
+  {
+   "id": 1791,
+   "word": "Flasche",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1791,
+   "en": "bottle"
+  },
+  {
+   "id": 2041,
+   "word": "Fisch",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2041,
+   "en": "fish"
+  },
+  {
+   "id": 2084,
+   "word": "Gemüse",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2084,
+   "en": "vegetable(s)"
+  },
+  {
+   "id": 2093,
+   "word": "Käse",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2093,
+   "en": "cheese"
+  },
+  {
+   "id": 2100,
+   "word": "Salz",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2100,
+   "en": "salt"
+  },
+  {
+   "id": 2501,
+   "word": "Obst",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2501,
+   "en": "fruit"
+  },
+  {
+   "id": 2594,
+   "word": "Kilo",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2594,
+   "en": "kilogram, kilo"
+  },
+  {
+   "id": 2657,
+   "word": "Schokolade",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2657,
+   "en": "chocolate"
+  },
+  {
+   "id": 2730,
+   "word": "Butter",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2730,
+   "en": "butter"
+  },
+  {
+   "id": 2801,
+   "word": "Supermarkt",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2801,
+   "en": "supermarket"
+  },
+  {
+   "id": 2958,
+   "word": "Reis",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2958,
+   "en": "rice"
+  },
+  {
+   "id": 3050,
+   "word": "Gramm",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 3050,
+   "en": "gram"
+  },
+  {
+   "id": 3055,
+   "word": "Kartoffel",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3055,
+   "en": "potato"
+  },
+  {
+   "id": 3193,
+   "word": "Salat",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 3193,
+   "en": "salad, lettuce"
+  },
+  {
+   "id": 3210,
+   "word": "Wurst",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3210,
+   "en": "sausage"
+  },
+  {
+   "id": 3241,
+   "word": "Getränk",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 3241,
+   "en": "drink, beverage"
+  },
+  {
+   "id": 3574,
+   "word": "Apfel",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 3574,
+   "en": "apple"
+  },
+  {
+   "id": 3677,
+   "word": "Saft",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 3677,
+   "en": "juice"
+  },
+  {
+   "id": 3699,
+   "word": "Brötchen",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 3699,
+   "en": "roll (bread roll)"
+  },
+  {
+   "id": 4143,
+   "word": "Tomate",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 4143,
+   "en": "tomato"
+  },
+  {
+   "id": 4205,
+   "word": "Nudel",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 4205,
+   "en": "noodle"
+  },
+  {
+   "id": 4627,
+   "word": "Regal",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 4627,
+   "en": "shelf, bookcase"
+  },
+  {
+   "id": 5901,
+   "word": "Banane",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 5901,
+   "en": "banana"
+  },
+  {
+   "id": 6323,
+   "word": "Joghurt",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 6323,
+   "en": "yogurt"
+  },
+  {
+   "id": 7114,
+   "word": "Erdbeere",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 7114,
+   "en": "strawberry"
+  },
+  {
+   "id": 7798,
+   "word": "Zitrone",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 7798,
+   "en": "lemon"
+  },
+  {
+   "id": 9602,
+   "word": "Hähnchen",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 9602,
+   "en": "chicken (food)"
+  },
+  {
+   "id": 11771,
+   "word": "Möhre",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 11771,
+   "en": "carrot"
+  },
+  {
+   "id": "x1",
+   "word": "Glas",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 50001,
+   "en": "glass, jar",
+   "notInApp": true
+  },
+  {
+   "id": "x15",
+   "word": "Orange",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50015,
+   "en": "orange (fruit)",
+   "notInApp": true
+  },
+  {
+   "id": "x16",
+   "word": "Gurke",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50016,
+   "en": "cucumber",
+   "notInApp": true
+  },
+  {
+   "id": 520,
+   "word": "Kunde",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 520,
+   "en": "customer"
+  },
+  {
+   "id": 527,
+   "word": "Angebot",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 527,
+   "en": "offer"
+  },
+  {
+   "id": 1654,
+   "word": "Öl",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1654,
+   "en": "oil"
+  },
+  {
+   "id": 2286,
+   "word": "Kasse",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2286,
+   "en": "cash register"
+  },
+  {
+   "id": 3091,
+   "word": "Bargeld",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 3091,
+   "en": "cash"
+  },
+  {
+   "id": 3370,
+   "word": "Münze",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3370,
+   "en": "coin"
+  },
+  {
+   "id": 3430,
+   "word": "Rabatt",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3430,
+   "en": "discount"
+  },
+  {
+   "id": 3479,
+   "word": "Honig",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3479,
+   "en": "honey"
+  },
+  {
+   "id": 3774,
+   "word": "Einkauf",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3774,
+   "en": "shopping"
+  },
+  {
+   "id": 4374,
+   "word": "Dose",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4374,
+   "en": "can, tin"
+  },
+  {
+   "id": 4694,
+   "word": "Packung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4694,
+   "en": "package, pack"
+  },
+  {
+   "id": 4699,
+   "word": "Sahne",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4699,
+   "en": "cream"
+  },
+  {
+   "id": 4814,
+   "word": "Öffnungszeit",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4814,
+   "en": "opening hour"
+  },
+  {
+   "id": 4889,
+   "word": "Tüte",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4889,
+   "en": "bag"
+  },
+  {
+   "id": 5027,
+   "word": "Mehl",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 5027,
+   "en": "flour"
+  },
+  {
+   "id": 5147,
+   "word": "Zwiebel",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5147,
+   "en": "onion"
+  },
+  {
+   "id": 5213,
+   "word": "Pfeffer",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5213,
+   "en": "pepper"
+  },
+  {
+   "id": 5377,
+   "word": "Keks",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5377,
+   "en": "biscuit, cookie"
+  },
+  {
+   "id": 5647,
+   "word": "Knoblauch",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5647,
+   "en": "garlic"
+  },
+  {
+   "id": 7153,
+   "word": "Paprika",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 7153,
+   "en": "bell pepper"
+  },
+  {
+   "id": 7280,
+   "word": "Traube",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 7280,
+   "en": "grape, bunch of grapes"
+  },
+  {
+   "id": 7620,
+   "word": "Marmelade",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 7620,
+   "en": "jam, marmalade"
+  },
+  {
+   "id": 7637,
+   "word": "Quark",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 7637,
+   "en": "quark (dairy product)"
+  },
+  {
+   "id": 7715,
+   "word": "Essig",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 7715,
+   "en": "vinegar"
+  },
+  {
+   "id": 8194,
+   "word": "Kassierer",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 8194,
+   "en": "cashier (male)"
+  },
+  {
+   "id": 8736,
+   "word": "Pfand",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 8736,
+   "en": "deposit (for bottles)"
+  },
+  {
+   "id": 9490,
+   "word": "Quittung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 9490,
+   "en": "receipt"
+  },
+  {
+   "id": 9503,
+   "word": "Schweinefleisch",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 9503,
+   "en": "pork"
+  },
+  {
+   "id": 9610,
+   "word": "Karotte",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 9610,
+   "en": "carrot"
+  },
+  {
+   "id": 9909,
+   "word": "Kassiererin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 9909,
+   "en": "cashier (female)"
+  },
+  {
+   "id": 9944,
+   "word": "Rindfleisch",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 9944,
+   "en": "beef"
+  },
+  {
+   "id": 10321,
+   "word": "Einkaufswagen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 10321,
+   "en": "shopping cart"
+  },
+  {
+   "id": 11030,
+   "word": "Hackfleisch",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 11030,
+   "en": "minced meat, ground meat"
+  },
+  {
+   "id": 13745,
+   "word": "Toilettenpapier",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 13745,
+   "en": "toilet paper"
+  },
+  {
+   "id": 14757,
+   "word": "Waschmittel",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 14757,
+   "en": "detergent"
+  },
+  {
+   "id": 19159,
+   "word": "Wechselgeld",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 19159,
+   "en": "Change (money)"
+  },
+  {
+   "id": "x23",
+   "word": "Einkaufsliste",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50023,
+   "en": "shopping list",
+   "notInApp": true
+  },
+  {
+   "id": "x24",
+   "word": "Einkaufskorb",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50024,
+   "en": "shopping basket",
+   "notInApp": true
+  },
+  {
+   "id": "x25",
+   "word": "Kassenbon",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50025,
+   "en": "receipt",
+   "notInApp": true
+  },
+  {
+   "id": "x26",
+   "word": "Schinken",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50026,
+   "en": "ham",
+   "notInApp": true
+  },
+  {
+   "id": "x27",
+   "word": "Süßigkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50027,
+   "en": "sweet, candy",
+   "notInApp": true
+  },
+  {
+   "id": 1277,
+   "word": "Abteilung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1277,
+   "en": "department"
+  },
+  {
+   "id": 3636,
+   "word": "Beleg",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3636,
+   "en": "receipt, proof"
+  },
+  {
+   "id": 17973,
+   "word": "Konserve",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 17973,
+   "en": "canned food"
+  },
+  {
+   "id": "x97",
+   "word": "Kühlregal",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 50097,
+   "en": "refrigerated shelf",
+   "notInApp": true
+  },
+  {
+   "id": "x98",
+   "word": "Tiefkühlkost",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50098,
+   "en": "frozen food",
+   "notInApp": true
+  }
+ ]
+}

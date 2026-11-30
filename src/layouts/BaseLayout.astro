@@ -13,6 +13,8 @@ interface Props {
     ignoreTitleTemplate?: boolean;
     noindex?: boolean;
     alternateHref?: string;
+    // Language switcher target for pages without a translation (no hreflang).
+    switcherHref?: string;
   };
 }
 
@@ -33,6 +35,7 @@ const { title, description, ogImage, canonical, metadata, alternateHref } = Astr
 
 const pageLang = getLangFromUrl(Astro.url);
 const finalAlternateHref = metadata?.alternateHref || alternateHref;
+const finalSwitcherHref = metadata?.switcherHref;
 
 const finalTitle = metadata?.title || title;
 const finalDescription = metadata?.description || description;
@@ -131,7 +134,7 @@ const isProd = import.meta.env.PROD;
         </div>
       </div>
 
-      <Navbar alternateHref={finalAlternateHref} />
+      <Navbar alternateHref={finalAlternateHref} switcherHref={finalSwitcherHref} />
       <main id="main-content" class="relative z-10 grow pt-[72px]">
         <slot />
       </main>

@@ -1,0 +1,128 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
+import { publishedTopics, TOPIC_TIPS, type Topic } from "@/data/topics";
+
+export function getStaticPaths() {
+  return publishedTopics.map((topic) => ({
+    params: { slug: topic.slug },
+    props: { topic },
+  }));
+}
+
+const { topic } = Astro.props as { topic: Topic };
+const { slug, en, de, intro, count, words } = topic;
+
+const name = en.charAt(0).toLowerCase() + en.slice(1);
+const title = `German Vocabulary: ${en} (${de}), ${count} Words with Articles`;
+const tip = TOPIC_TIPS[slug];
+
+const tally = { der: 0, die: 0, das: 0 };
+words.forEach((w) => tally[w.article]++);
+
+const articleClass = { m: "art-der", f: "art-die", pl: "art-die", ne: "art-das" };
+
+const metadata = {
+  switcherHref: "/de/",
+  title,
+  description: `${count} German words for ${name}: ${intro}. With der/die/das, level A1 to C1 and English translations. Free list, practice it in the Wortaso app.`,
+};
+---
+
+<BaseLayout metadata={metadata}>
+  <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
+    <p class="mb-4 text-sm text-muted-foreground">
+      <a href="/german-vocabulary/" class="hover:text-foreground hover:underline"
+        >German vocabulary by topic</a
+      >
+      <span aria-hidden="true"> › </span>{en}
+    </p>
+
+    <h1 class="text-3xl font-bold leading-tight tracking-tight mb-6 sm:text-4xl">
+      {title}
+    </h1>
+
+    <p class="text-lg text-muted-foreground mb-4">
+      These are the {count} most useful German nouns for <strong class="text-foreground"
+        >{name}</strong
+      >: {intro}. Each word shows its article in color (<span class="art art-der">der</span>
+      {tally.der}, <span class="art art-die">die</span>
+      {tally.die}, <span class="art art-das">das</span>
+      {tally.das}), its level and its English meaning. The easiest words come first.
+    </p>
+
+    {
+      tip && (
+        <p class="mb-4 rounded-xl border border-border bg-muted/50 px-5 py-4 text-base text-muted-foreground">
+          <strong class="text-foreground">Tip for life in Germany:</strong> {tip}
+        </p>
+      )
+    }
+
+    <DownloadBox lang="en" campaign={`topic-${slug}`} />
+
+    <div class="topic-table overflow-x-auto rounded-xl border border-border">
+      <table class="w-full border-collapse text-left">
+        <thead>
+          <tr class="border-b border-border bg-muted/50 text-sm text-muted-foreground">
+            <th scope="col" class="px-3 py-3 font-semibold sm:px-4">Word<span class="sm:hidden"> / English</span></th>
+            <th scope="col" class="hidden px-3 py-3 font-semibold sm:table-cell sm:px-4">English</th>
+            <th scope="col" class="px-3 py-3 font-semibold sm:px-4">Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            words.map((w) => (
+              <tr class="border-b border-border last:border-b-0 align-top">
+                <td class="px-3 py-2.5 sm:px-4 break-words" lang="de">
+                  <span class={`art ${articleClass[w.gender]}`}>{w.article}</span>{" "}
+                  <strong class="text-foreground">{w.word}</strong>
+                  {w.gender === "pl" && <small class="text-muted-foreground"> (pl.)</small>}
+                  <span class="block text-sm text-muted-foreground sm:hidden" lang="en">{w.en}</span>
+                </td>
+                <td class="hidden px-3 py-2.5 sm:table-cell sm:px-4 text-muted-foreground">{w.en}</td>
+                <td class="px-3 py-2.5 sm:px-4">
+                  <span class="rounded-md bg-muted px-1.5 py-0.5 text-xs font-medium text-muted-foreground">
+                    {w.level}
+                  </span>
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <DownloadBox lang="en" campaign={`topic-${slug}`} />
+
+    <p class="text-sm text-muted-foreground">
+      <a href="/german-vocabulary/" class="text-primary hover:underline"
+        >← More German vocabulary by topic</a
+      >
+    </p>
+  </div>
+</BaseLayout>
+
+<style>
+  .art {
+    font-weight: 700;
+  }
+  .art-der {
+    color: #2f6fde;
+  }
+  .art-die {
+    color: #d6457a;
+  }
+  .art-das {
+    color: #b38806;
+  }
+  :global(:root[data-theme="dark"]) .art-der {
+    color: #6f9dff;
+  }
+  :global(:root[data-theme="dark"]) .art-die {
+    color: #f07aa6;
+  }
+  :global(:root[data-theme="dark"]) .art-das {
+    color: #e0b72e;
+  }
+</style>

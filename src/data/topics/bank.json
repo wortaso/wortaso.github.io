@@ -1,0 +1,401 @@
+{
+ "slug": "bank",
+ "en": "Bank and money",
+ "de": "Bei der Bank",
+ "intro": "opening an account, transfers, cards and everyday money words",
+ "count": 43,
+ "words": [
+  {
+   "id": 81,
+   "word": "Geld",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 81,
+   "en": "money"
+  },
+  {
+   "id": 134,
+   "word": "Euro",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 134,
+   "en": "Euro"
+  },
+  {
+   "id": 564,
+   "word": "Bank",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 564,
+   "en": "bench"
+  },
+  {
+   "id": 653,
+   "word": "Karte",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 653,
+   "en": "map, card, ticket"
+  },
+  {
+   "id": 1918,
+   "word": "Cent",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1918,
+   "en": "cent"
+  },
+  {
+   "id": 1167,
+   "word": "Rechnung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1167,
+   "en": "bill, invoice"
+  },
+  {
+   "id": 1195,
+   "word": "Termin",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1195,
+   "en": "appointment, deadline"
+  },
+  {
+   "id": 1678,
+   "word": "Konto",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1678,
+   "en": "account"
+  },
+  {
+   "id": 3091,
+   "word": "Bargeld",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 3091,
+   "en": "cash"
+  },
+  {
+   "id": 3370,
+   "word": "Münze",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3370,
+   "en": "coin"
+  },
+  {
+   "id": 4028,
+   "word": "Ausweis",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4028,
+   "en": "ID card, identification"
+  },
+  {
+   "id": 4485,
+   "word": "Kreditkarte",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4485,
+   "en": "credit card"
+  },
+  {
+   "id": 4827,
+   "word": "Automat",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4827,
+   "en": "vending machine, automaton"
+  },
+  {
+   "id": 4956,
+   "word": "Schalter",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4956,
+   "en": "switch, counter (e.g., at a bank)"
+  },
+  {
+   "id": 11555,
+   "word": "Geldautomat",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 11555,
+   "en": "ATM, cash machine"
+  },
+  {
+   "id": 16903,
+   "word": "Kontonummer",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 16903,
+   "en": "account number"
+  },
+  {
+   "id": "x80",
+   "word": "Geheimzahl",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50080,
+   "en": "PIN",
+   "notInApp": true
+  },
+  {
+   "id": 633,
+   "word": "Vertrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 633,
+   "en": "contract"
+  },
+  {
+   "id": 918,
+   "word": "Ausgabe",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 918,
+   "en": "expense, edition, output"
+  },
+  {
+   "id": 1145,
+   "word": "Steuer",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1145,
+   "en": "tax"
+  },
+  {
+   "id": 1642,
+   "word": "Summe",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1642,
+   "en": "sum, total"
+  },
+  {
+   "id": 1893,
+   "word": "Gehalt",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 1893,
+   "en": "salary"
+  },
+  {
+   "id": 1907,
+   "word": "Versicherung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1907,
+   "en": "insurance"
+  },
+  {
+   "id": 1968,
+   "word": "Einkommen",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 1968,
+   "en": "income"
+  },
+  {
+   "id": 2116,
+   "word": "Berater",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2116,
+   "en": "consultant, advisor"
+  },
+  {
+   "id": 2117,
+   "word": "Betrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2117,
+   "en": "amount, sum"
+  },
+  {
+   "id": 2442,
+   "word": "Gebühr",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2442,
+   "en": "fee"
+  },
+  {
+   "id": 2596,
+   "word": "Kredit",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2596,
+   "en": "credit, loan"
+  },
+  {
+   "id": 3262,
+   "word": "Sparkasse",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3262,
+   "en": "savings bank"
+  },
+  {
+   "id": 3436,
+   "word": "Schein",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3436,
+   "en": "shine, light, bill (money), certificate"
+  },
+  {
+   "id": 3804,
+   "word": "Unterschrift",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3804,
+   "en": "signature"
+  },
+  {
+   "id": 3875,
+   "word": "Währung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3875,
+   "en": "currency"
+  },
+  {
+   "id": 3974,
+   "word": "Filiale",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3974,
+   "en": "branch (of a company, store)"
+  },
+  {
+   "id": 7548,
+   "word": "Überweisung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 7548,
+   "en": "bank transfer, referral (medical)"
+  },
+  {
+   "id": 10498,
+   "word": "Girokonto",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 10498,
+   "en": "current account"
+  },
+  {
+   "id": 11177,
+   "word": "Ersparnis",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 11177,
+   "en": "saving"
+  },
+  {
+   "id": 20183,
+   "word": "Kontoauszug",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 20183,
+   "en": "bank statement"
+  },
+  {
+   "id": "x79",
+   "word": "Dauerauftrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 50079,
+   "en": "standing order",
+   "notInApp": true
+  },
+  {
+   "id": "x81",
+   "word": "Schulden",
+   "article": "die",
+   "gender": "pl",
+   "level": "B1",
+   "rank": 50081,
+   "en": "debts",
+   "notInApp": true
+  },
+  {
+   "id": "x82",
+   "word": "Sparbuch",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 50082,
+   "en": "savings book",
+   "notInApp": true
+  },
+  {
+   "id": "x83",
+   "word": "Beraterin",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50083,
+   "en": "advisor (female)",
+   "notInApp": true
+  },
+  {
+   "id": 2315,
+   "word": "Zins",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 2315,
+   "en": "interest (financial)"
+  },
+  {
+   "id": 19611,
+   "word": "Lastschrift",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 19611,
+   "en": "direct debit"
+  }
+ ]
+}

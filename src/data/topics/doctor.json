@@ -1,0 +1,608 @@
+{
+ "slug": "doctor",
+ "en": "At the doctor",
+ "de": "Beim Arzt",
+ "intro": "making an appointment, describing symptoms and understanding the doctor",
+ "count": 66,
+ "words": [
+  {
+   "id": 195,
+   "word": "Kopf",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 195,
+   "en": "head"
+  },
+  {
+   "id": 217,
+   "word": "Auge",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 217,
+   "en": "eye"
+  },
+  {
+   "id": 636,
+   "word": "Arzt",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 636,
+   "en": "doctor"
+  },
+  {
+   "id": 834,
+   "word": "Krankenhaus",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 834,
+   "en": "hospital"
+  },
+  {
+   "id": 1561,
+   "word": "Ohr",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1561,
+   "en": "ear"
+  },
+  {
+   "id": 2145,
+   "word": "Zahn",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2145,
+   "en": "tooth"
+  },
+  {
+   "id": "x17",
+   "word": "Husten",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 50017,
+   "en": "cough",
+   "notInApp": true
+  },
+  {
+   "id": "x21",
+   "word": "Ärztin",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50021,
+   "en": "doctor (female)",
+   "notInApp": true
+  },
+  {
+   "id": 402,
+   "word": "Herz",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 402,
+   "en": "heart"
+  },
+  {
+   "id": 446,
+   "word": "Körper",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 446,
+   "en": "body"
+  },
+  {
+   "id": 705,
+   "word": "Patient",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 705,
+   "en": "patient"
+  },
+  {
+   "id": 756,
+   "word": "Haut",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 756,
+   "en": "skin"
+  },
+  {
+   "id": 987,
+   "word": "Gesundheit",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 987,
+   "en": "health"
+  },
+  {
+   "id": 1195,
+   "word": "Termin",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1195,
+   "en": "appointment, deadline"
+  },
+  {
+   "id": 1214,
+   "word": "Krankheit",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1214,
+   "en": "illness, disease"
+  },
+  {
+   "id": 1592,
+   "word": "Hals",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1592,
+   "en": "neck, throat"
+  },
+  {
+   "id": 1977,
+   "word": "Rezept",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1977,
+   "en": "recipe"
+  },
+  {
+   "id": 2368,
+   "word": "Medikament",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 2368,
+   "en": "medication, medicine"
+  },
+  {
+   "id": 2496,
+   "word": "Magen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2496,
+   "en": "stomach"
+  },
+  {
+   "id": 3167,
+   "word": "Fieber",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 3167,
+   "en": "fever"
+  },
+  {
+   "id": 3661,
+   "word": "Kopfschmerz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3661,
+   "en": "headache"
+  },
+  {
+   "id": 4499,
+   "word": "Rezeption",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4499,
+   "en": "reception"
+  },
+  {
+   "id": 4504,
+   "word": "Tablette",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4504,
+   "en": "tablet, pill"
+  },
+  {
+   "id": 4579,
+   "word": "Zahnarzt",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4579,
+   "en": "dentist"
+  },
+  {
+   "id": 5925,
+   "word": "Grippe",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5925,
+   "en": "flu, influenza"
+  },
+  {
+   "id": 6403,
+   "word": "Erkältung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 6403,
+   "en": "cold (illness)"
+  },
+  {
+   "id": 7843,
+   "word": "Hausarzt",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 7843,
+   "en": "family doctor, general practitioner"
+  },
+  {
+   "id": 8275,
+   "word": "Bauchschmerz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 8275,
+   "en": "stomach ache"
+  },
+  {
+   "id": 9109,
+   "word": "Allergie",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 9109,
+   "en": "allergy"
+  },
+  {
+   "id": 10248,
+   "word": "Schnupfen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 10248,
+   "en": "cold (illness), sniffles"
+  },
+  {
+   "id": 11245,
+   "word": "Patientin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 11245,
+   "en": "female patient"
+  },
+  {
+   "id": 12211,
+   "word": "Wartezimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 12211,
+   "en": "waiting room"
+  },
+  {
+   "id": 14182,
+   "word": "Arztpraxis",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 14182,
+   "en": "doctor's office"
+  },
+  {
+   "id": 19853,
+   "word": "Halsschmerz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 19853,
+   "en": "sore throat"
+  },
+  {
+   "id": "x44",
+   "word": "Zahnschmerz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50044,
+   "en": "toothache",
+   "notInApp": true
+  },
+  {
+   "id": 814,
+   "word": "Praxis",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 814,
+   "en": "practice, doctor's office"
+  },
+  {
+   "id": 851,
+   "word": "Behandlung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 851,
+   "en": "treatment, handling"
+  },
+  {
+   "id": 878,
+   "word": "Blut",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 878,
+   "en": "blood"
+  },
+  {
+   "id": 1247,
+   "word": "Untersuchung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1247,
+   "en": "investigation, examination"
+  },
+  {
+   "id": 1374,
+   "word": "Schmerz",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1374,
+   "en": "pain"
+  },
+  {
+   "id": 2143,
+   "word": "Verletzung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2143,
+   "en": "injury"
+  },
+  {
+   "id": 2713,
+   "word": "Symptom",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 2713,
+   "en": "symptom"
+  },
+  {
+   "id": 2913,
+   "word": "Tropfen",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2913,
+   "en": "drop"
+  },
+  {
+   "id": 3301,
+   "word": "Notfall",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3301,
+   "en": "emergency"
+  },
+  {
+   "id": 3810,
+   "word": "Wunde",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3810,
+   "en": "wound"
+  },
+  {
+   "id": 4053,
+   "word": "Infektion",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4053,
+   "en": "infection"
+  },
+  {
+   "id": 4203,
+   "word": "Krankenkasse",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4203,
+   "en": "health insurance fund"
+  },
+  {
+   "id": 4398,
+   "word": "Krankenversicherung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4398,
+   "en": "health insurance"
+  },
+  {
+   "id": 4618,
+   "word": "Nebenwirkung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4618,
+   "en": "side effect"
+  },
+  {
+   "id": 5025,
+   "word": "Lunge",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 5025,
+   "en": "lung"
+  },
+  {
+   "id": 5528,
+   "word": "Blutdruck",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 5528,
+   "en": "blood pressure"
+  },
+  {
+   "id": 5642,
+   "word": "Impfung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 5642,
+   "en": "vaccination, immunization"
+  },
+  {
+   "id": 7457,
+   "word": "Facharzt",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 7457,
+   "en": "specialist doctor"
+  },
+  {
+   "id": 7517,
+   "word": "Spritze",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 7517,
+   "en": "syringe"
+  },
+  {
+   "id": 7548,
+   "word": "Überweisung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 7548,
+   "en": "bank transfer, referral (medical)"
+  },
+  {
+   "id": 7975,
+   "word": "Notaufnahme",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 7975,
+   "en": "emergency room"
+  },
+  {
+   "id": 8440,
+   "word": "Krankenwagen",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 8440,
+   "en": "ambulance"
+  },
+  {
+   "id": 8801,
+   "word": "Übelkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 8801,
+   "en": "nausea"
+  },
+  {
+   "id": 10714,
+   "word": "Salbe",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 10714,
+   "en": "ointment, salve"
+  },
+  {
+   "id": 11098,
+   "word": "Sprechstunde",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 11098,
+   "en": "office hours"
+  },
+  {
+   "id": 14365,
+   "word": "Attest",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 14365,
+   "en": "certificate, medical certificate"
+  },
+  {
+   "id": "x45",
+   "word": "Krankschreibung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50045,
+   "en": "sick note (from the doctor)",
+   "notInApp": true
+  },
+  {
+   "id": "x47",
+   "word": "Versichertenkarte",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50047,
+   "en": "health insurance card",
+   "notInApp": true
+  },
+  {
+   "id": 2876,
+   "word": "Diagnose",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 2876,
+   "en": "diagnosis"
+  },
+  {
+   "id": 7164,
+   "word": "Schwindel",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 7164,
+   "en": "dizziness, fraud"
+  },
+  {
+   "id": 7929,
+   "word": "Entzündung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 7929,
+   "en": "inflammation"
+  }
+ ]
+}

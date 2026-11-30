@@ -6,9 +6,10 @@ import { getLangFromUrl, useTranslations, getLocalizedPath } from "@/i18n";
 
 interface Props {
   alternateHref?: string;
+  switcherHref?: string;
 }
 
-const { alternateHref } = Astro.props;
+const { alternateHref, switcherHref } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
@@ -61,7 +62,7 @@ const navLinks = [
       >
         {t.nav.download}
       </a>
-      <LanguageSwitcher alternateHref={alternateHref} />
+      <LanguageSwitcher alternateHref={alternateHref ?? switcherHref} />
       <ThemeToggle />
     </div>
 
@@ -133,7 +134,7 @@ const navLinks = [
         ))
       }
       <div class="px-3 py-2">
-        <LanguageSwitcher alternateHref={alternateHref} />
+        <LanguageSwitcher alternateHref={alternateHref ?? switcherHref} />
       </div>
     </div>
   </div>

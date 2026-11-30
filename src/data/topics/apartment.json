@@ -1,0 +1,1718 @@
+{
+ "slug": "apartment",
+ "en": "Apartment and renting",
+ "de": "Wohnung und Miete",
+ "intro": "finding a flat, the rental contract, rooms and furniture",
+ "listFile": "renting_housing.json",
+ "count": 189,
+ "words": [
+  {
+   "id": 358,
+   "word": "Wohnung",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 358,
+   "en": "apartment"
+  },
+  {
+   "id": 368,
+   "word": "Bad",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 368,
+   "en": "bath, bathroom"
+  },
+  {
+   "id": 501,
+   "word": "Zimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 501,
+   "en": "room"
+  },
+  {
+   "id": 528,
+   "word": "Bett",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 528,
+   "en": "bed"
+  },
+  {
+   "id": 591,
+   "word": "Tür",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 591,
+   "en": "door"
+  },
+  {
+   "id": 612,
+   "word": "Fenster",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 612,
+   "en": "window"
+  },
+  {
+   "id": 687,
+   "word": "Tisch",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 687,
+   "en": "table"
+  },
+  {
+   "id": 885,
+   "word": "Garten",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 885,
+   "en": "garden"
+  },
+  {
+   "id": 912,
+   "word": "Park",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 912,
+   "en": "park"
+  },
+  {
+   "id": 1006,
+   "word": "Bahnhof",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1006,
+   "en": "train station"
+  },
+  {
+   "id": 1015,
+   "word": "Küche",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1015,
+   "en": "kitchen"
+  },
+  {
+   "id": 1163,
+   "word": "Nachbar",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1163,
+   "en": "neighbor"
+  },
+  {
+   "id": 1771,
+   "word": "Schlüssel",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1771,
+   "en": "key"
+  },
+  {
+   "id": 1967,
+   "word": "Decke",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1967,
+   "en": "blanket"
+  },
+  {
+   "id": 2305,
+   "word": "Stuhl",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2305,
+   "en": "chair"
+  },
+  {
+   "id": 2667,
+   "word": "Wohnzimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2667,
+   "en": "living room"
+  },
+  {
+   "id": 2710,
+   "word": "Schlafzimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2710,
+   "en": "bedroom"
+  },
+  {
+   "id": 2801,
+   "word": "Supermarkt",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2801,
+   "en": "supermarket"
+  },
+  {
+   "id": 2961,
+   "word": "Schrank",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2961,
+   "en": "cupboard, wardrobe"
+  },
+  {
+   "id": 3020,
+   "word": "Toilette",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3020,
+   "en": "toilet, restroom"
+  },
+  {
+   "id": 3475,
+   "word": "Garage",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3475,
+   "en": "garage"
+  },
+  {
+   "id": 3837,
+   "word": "Haltestelle",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3837,
+   "en": "bus stop"
+  },
+  {
+   "id": 3847,
+   "word": "Lampe",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3847,
+   "en": "lamp"
+  },
+  {
+   "id": 4454,
+   "word": "Badezimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 4454,
+   "en": "bathroom"
+  },
+  {
+   "id": 6928,
+   "word": "Haustier",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 6928,
+   "en": "pet"
+  },
+  {
+   "id": "x59",
+   "word": "Nachbarin",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50059,
+   "en": "neighbour (female)",
+   "notInApp": true
+  },
+  {
+   "id": 422,
+   "word": "Boden",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 422,
+   "en": "floor, ground"
+  },
+  {
+   "id": 869,
+   "word": "Spiegel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 869,
+   "en": "mirror"
+  },
+  {
+   "id": 1002,
+   "word": "Wand",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1002,
+   "en": "wall"
+  },
+  {
+   "id": 1798,
+   "word": "Müll",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1798,
+   "en": "trash"
+  },
+  {
+   "id": 2016,
+   "word": "Miete",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2016,
+   "en": "rent"
+  },
+  {
+   "id": 2060,
+   "word": "Stock",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2060,
+   "en": "stick"
+  },
+  {
+   "id": 2598,
+   "word": "Kühlschrank",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2598,
+   "en": "refrigerator"
+  },
+  {
+   "id": 2672,
+   "word": "Anmeldung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2672,
+   "en": "registration"
+  },
+  {
+   "id": 2676,
+   "word": "Balkon",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2676,
+   "en": "balcony"
+  },
+  {
+   "id": 2714,
+   "word": "Treppe",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2714,
+   "en": "stairs"
+  },
+  {
+   "id": 2908,
+   "word": "Sofa",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 2908,
+   "en": "sofa"
+  },
+  {
+   "id": 3058,
+   "word": "Lärm",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3058,
+   "en": "noise"
+  },
+  {
+   "id": 3133,
+   "word": "Teppich",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3133,
+   "en": "carpet, rug"
+  },
+  {
+   "id": 3369,
+   "word": "Möbel",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 3369,
+   "en": "furniture"
+  },
+  {
+   "id": 3532,
+   "word": "Flur",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3532,
+   "en": "hallway"
+  },
+  {
+   "id": 3717,
+   "word": "Heizung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3717,
+   "en": "heating"
+  },
+  {
+   "id": 4114,
+   "word": "Erdgeschoss",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 4114,
+   "en": "ground floor"
+  },
+  {
+   "id": 4431,
+   "word": "Terrasse",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4431,
+   "en": "terrace, patio"
+  },
+  {
+   "id": 4678,
+   "word": "Herd",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4678,
+   "en": "stove"
+  },
+  {
+   "id": 4792,
+   "word": "Spielplatz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4792,
+   "en": "playground"
+  },
+  {
+   "id": 4822,
+   "word": "Aufzug",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4822,
+   "en": "elevator, lift"
+  },
+  {
+   "id": 5143,
+   "word": "Vorhang",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5143,
+   "en": "curtain"
+  },
+  {
+   "id": 5179,
+   "word": "Etage",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5179,
+   "en": "floor, story (of a building)"
+  },
+  {
+   "id": 5620,
+   "word": "Briefkasten",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5620,
+   "en": "mailbox"
+  },
+  {
+   "id": 5627,
+   "word": "Einkaufszentrum",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 5627,
+   "en": "shopping center"
+  },
+  {
+   "id": 5680,
+   "word": "Waschmaschine",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5680,
+   "en": "washing machine"
+  },
+  {
+   "id": 6522,
+   "word": "Hausmeister",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 6522,
+   "en": "caretaker, janitor"
+  },
+  {
+   "id": 7578,
+   "word": "Einfamilienhaus",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 7578,
+   "en": "detached house"
+  },
+  {
+   "id": 8198,
+   "word": "Kinderzimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 8198,
+   "en": "children's room"
+  },
+  {
+   "id": 8416,
+   "word": "Dachboden",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 8416,
+   "en": "attic, loft"
+  },
+  {
+   "id": 8572,
+   "word": "Hochhaus",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 8572,
+   "en": "high-rise building, skyscraper"
+  },
+  {
+   "id": 8736,
+   "word": "Pfand",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 8736,
+   "en": "deposit (for bottles)"
+  },
+  {
+   "id": 8983,
+   "word": "Ferienwohnung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 8983,
+   "en": "holiday apartment"
+  },
+  {
+   "id": 9706,
+   "word": "Arbeitszimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 9706,
+   "en": "study, home office"
+  },
+  {
+   "id": 10060,
+   "word": "Klingel",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 10060,
+   "en": "bell"
+  },
+  {
+   "id": 11236,
+   "word": "Mülltonne",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 11236,
+   "en": "garbage can, dumpster"
+  },
+  {
+   "id": 11984,
+   "word": "Spülmaschine",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 11984,
+   "en": "dishwasher"
+  },
+  {
+   "id": 13923,
+   "word": "Tapete",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 13923,
+   "en": "wallpaper"
+  },
+  {
+   "id": 15155,
+   "word": "Stromkosten",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 15155,
+   "en": "electricity costs"
+  },
+  {
+   "id": 15576,
+   "word": "Schulweg",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 15576,
+   "en": "way to school"
+  },
+  {
+   "id": 18460,
+   "word": "Internetanschluss",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 18460,
+   "en": "internet connection"
+  },
+  {
+   "id": 19654,
+   "word": "Reihenhaus",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 19654,
+   "en": "terraced house"
+  },
+  {
+   "id": "x60",
+   "word": "Keller",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50060,
+   "en": "basement, cellar",
+   "notInApp": true
+  },
+  {
+   "id": "x61",
+   "word": "Anzeige",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50061,
+   "en": "ad, listing",
+   "notInApp": true
+  },
+  {
+   "id": 288,
+   "word": "Lage",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 288,
+   "en": "situation"
+  },
+  {
+   "id": 401,
+   "word": "Gemeinde",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 401,
+   "en": "community, municipality"
+  },
+  {
+   "id": 742,
+   "word": "Schaden",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 742,
+   "en": "damage"
+  },
+  {
+   "id": 766,
+   "word": "Zustand",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 766,
+   "en": "state, condition"
+  },
+  {
+   "id": 950,
+   "word": "Strom",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 950,
+   "en": "current, electricity, river"
+  },
+  {
+   "id": 959,
+   "word": "Frieden",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 959,
+   "en": "peace"
+  },
+  {
+   "id": 1125,
+   "word": "Abstand",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1125,
+   "en": "distance, gap"
+  },
+  {
+   "id": 1170,
+   "word": "Standard",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1170,
+   "en": "standard"
+  },
+  {
+   "id": 1204,
+   "word": "Einrichtung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1204,
+   "en": "facility, institution, furnishing"
+  },
+  {
+   "id": 1262,
+   "word": "Niveau",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 1262,
+   "en": "level"
+  },
+  {
+   "id": 1415,
+   "word": "Anwalt",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1415,
+   "en": "lawyer"
+  },
+  {
+   "id": 1916,
+   "word": "Aussicht",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1916,
+   "en": "view, prospect"
+  },
+  {
+   "id": 2002,
+   "word": "Gebrauch",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2002,
+   "en": "use, usage"
+  },
+  {
+   "id": 2367,
+   "word": "Mangel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2367,
+   "en": "lack, shortage"
+  },
+  {
+   "id": 2519,
+   "word": "Verlängerung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2519,
+   "en": "extension, prolongation, overtime"
+  },
+  {
+   "id": 2609,
+   "word": "Umzug",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2609,
+   "en": "move (relocation)"
+  },
+  {
+   "id": 2790,
+   "word": "Mieter",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2790,
+   "en": "tenant"
+  },
+  {
+   "id": 3007,
+   "word": "Nachbarschaft",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3007,
+   "en": "neighborhood, vicinity"
+  },
+  {
+   "id": 3249,
+   "word": "Kündigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3249,
+   "en": "termination, notice"
+  },
+  {
+   "id": 3382,
+   "word": "Vermieter",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3382,
+   "en": "landlord"
+  },
+  {
+   "id": 3527,
+   "word": "Einbruch",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3527,
+   "en": "burglary"
+  },
+  {
+   "id": 3939,
+   "word": "Speicher",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3939,
+   "en": "storage, memory, attic"
+  },
+  {
+   "id": 4011,
+   "word": "Wohnraum",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 4011,
+   "en": "living space"
+  },
+  {
+   "id": 4634,
+   "word": "Siedlung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4634,
+   "en": "settlement, housing estate"
+  },
+  {
+   "id": 4781,
+   "word": "Quartier",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 4781,
+   "en": "quarter"
+  },
+  {
+   "id": 4878,
+   "word": "Reparatur",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4878,
+   "en": "repair"
+  },
+  {
+   "id": 5037,
+   "word": "Quadratmeter",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 5037,
+   "en": "square meter"
+  },
+  {
+   "id": 5315,
+   "word": "Stadtverwaltung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 5315,
+   "en": "city administration"
+  },
+  {
+   "id": 5932,
+   "word": "Jobcenter",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 5932,
+   "en": "job center"
+  },
+  {
+   "id": 6297,
+   "word": "Besichtigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 6297,
+   "en": "viewing"
+  },
+  {
+   "id": 6329,
+   "word": "Makler",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 6329,
+   "en": "broker, agent"
+  },
+  {
+   "id": 6520,
+   "word": "Grundriss",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 6520,
+   "en": "floor plan, layout"
+  },
+  {
+   "id": 7266,
+   "word": "Putz",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 7266,
+   "en": "plaster"
+  },
+  {
+   "id": 7753,
+   "word": "Mietvertrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 7753,
+   "en": "rental agreement"
+  },
+  {
+   "id": 8226,
+   "word": "Schimmel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 8226,
+   "en": "mold, white horse"
+  },
+  {
+   "id": 8458,
+   "word": "Parkett",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 8458,
+   "en": "parquet (floor), stalls (theatre)"
+  },
+  {
+   "id": 9107,
+   "word": "Abwasser",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 9107,
+   "en": "wastewater, sewage"
+  },
+  {
+   "id": 9513,
+   "word": "Tiefgarage",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 9513,
+   "en": "underground car park"
+  },
+  {
+   "id": 9999,
+   "word": "Arbeitsvertrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 9999,
+   "en": "employment contract"
+  },
+  {
+   "id": 10700,
+   "word": "Nebenkosten",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 10700,
+   "en": "incidental expenses, utility costs"
+  },
+  {
+   "id": 11125,
+   "word": "Wohnungsmarkt",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 11125,
+   "en": "housing market"
+  },
+  {
+   "id": 11411,
+   "word": "Industriegebiet",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 11411,
+   "en": "industrial area"
+  },
+  {
+   "id": 11419,
+   "word": "Kaufvertrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 11419,
+   "en": "purchase agreement, sales contract"
+  },
+  {
+   "id": 12127,
+   "word": "Mehrfamilienhaus",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 12127,
+   "en": "apartment building, multi-family house"
+  },
+  {
+   "id": 12926,
+   "word": "Stellplatz",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 12926,
+   "en": "parking space"
+  },
+  {
+   "id": 13307,
+   "word": "Sperrmüll",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 13307,
+   "en": "bulky waste, refuse"
+  },
+  {
+   "id": 13548,
+   "word": "Waldrand",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 13548,
+   "en": "edge of the forest"
+  },
+  {
+   "id": 13694,
+   "word": "Müllabfuhr",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 13694,
+   "en": "garbage collection"
+  },
+  {
+   "id": 14273,
+   "word": "Nachtruhe",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 14273,
+   "en": "night rest"
+  },
+  {
+   "id": 14305,
+   "word": "Sozialamt",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 14305,
+   "en": "social welfare office"
+  },
+  {
+   "id": 14447,
+   "word": "Kündigungsfrist",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 14447,
+   "en": "notice period"
+  },
+  {
+   "id": 14687,
+   "word": "Notdienst",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 14687,
+   "en": "emergency service"
+  },
+  {
+   "id": 14977,
+   "word": "Wohnfläche",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 14977,
+   "en": "living space, floor area"
+  },
+  {
+   "id": 15131,
+   "word": "Rundfunkbeitrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 15131,
+   "en": "broadcasting fee"
+  },
+  {
+   "id": 15506,
+   "word": "Heizkosten",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 15506,
+   "en": "heating costs"
+  },
+  {
+   "id": 17110,
+   "word": "Dachterrasse",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 17110,
+   "en": "roof terrace"
+  },
+  {
+   "id": 17938,
+   "word": "Grünanlage",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 17938,
+   "en": "green space"
+  },
+  {
+   "id": 18390,
+   "word": "Diele",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 18390,
+   "en": "hallway"
+  },
+  {
+   "id": 18449,
+   "word": "Himmelsrichtung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 18449,
+   "en": "cardinal direction"
+  },
+  {
+   "id": 20160,
+   "word": "Hausordnung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 20160,
+   "en": "house rules, building regulations"
+  },
+  {
+   "id": "x55",
+   "word": "Kaltmiete",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50055,
+   "en": "rent without utilities",
+   "notInApp": true
+  },
+  {
+   "id": "x56",
+   "word": "Warmmiete",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50056,
+   "en": "rent including utilities",
+   "notInApp": true
+  },
+  {
+   "id": "x57",
+   "word": "Vermieterin",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50057,
+   "en": "landlady",
+   "notInApp": true
+  },
+  {
+   "id": "x58",
+   "word": "Mieterin",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50058,
+   "en": "tenant (female)",
+   "notInApp": true
+  },
+  {
+   "id": 1493,
+   "word": "Infrastruktur",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 1493,
+   "en": "infrastructure"
+  },
+  {
+   "id": 1857,
+   "word": "Finanzierung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 1857,
+   "en": "financing, funding"
+  },
+  {
+   "id": 2164,
+   "word": "Klage",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 2164,
+   "en": "complaint, lament, lawsuit"
+  },
+  {
+   "id": 2267,
+   "word": "Widerspruch",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 2267,
+   "en": "contradiction, objection"
+  },
+  {
+   "id": 2315,
+   "word": "Zins",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 2315,
+   "en": "interest (financial)"
+  },
+  {
+   "id": 3042,
+   "word": "Einzug",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 3042,
+   "en": "entry, moving in"
+  },
+  {
+   "id": 3434,
+   "word": "Sanierung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 3434,
+   "en": "renovation, refurbishment"
+  },
+  {
+   "id": 3634,
+   "word": "Auszug",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 3634,
+   "en": "excerpt, extract, moving out"
+  },
+  {
+   "id": 4039,
+   "word": "Einigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 4039,
+   "en": "agreement, settlement"
+  },
+  {
+   "id": 4056,
+   "word": "Klimaschutz",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 4056,
+   "en": "climate protection"
+  },
+  {
+   "id": 4980,
+   "word": "Anbindung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 4980,
+   "en": "connection, integration"
+  },
+  {
+   "id": 5172,
+   "word": "Darlehen",
+   "article": "das",
+   "gender": "ne",
+   "level": "B2",
+   "rank": 5172,
+   "en": "loan"
+  },
+  {
+   "id": 5277,
+   "word": "Feuchtigkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 5277,
+   "en": "humidity, moisture"
+  },
+  {
+   "id": 5985,
+   "word": "Zylinder",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 5985,
+   "en": "cylinder, top hat"
+  },
+  {
+   "id": 6647,
+   "word": "Referenz",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 6647,
+   "en": "reference"
+  },
+  {
+   "id": 6948,
+   "word": "Notar",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 6948,
+   "en": "notary, public notary"
+  },
+  {
+   "id": 7475,
+   "word": "Kaution",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 7475,
+   "en": "bail, deposit"
+  },
+  {
+   "id": 7770,
+   "word": "Räumung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 7770,
+   "en": "eviction, clearance"
+  },
+  {
+   "id": 8320,
+   "word": "Instandhaltung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 8320,
+   "en": "maintenance"
+  },
+  {
+   "id": 8671,
+   "word": "Betriebskosten",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 8671,
+   "en": "operating costs, running costs"
+  },
+  {
+   "id": 9462,
+   "word": "Kiez",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 9462,
+   "en": "neighborhood, district (esp. in Berlin)"
+  },
+  {
+   "id": 9471,
+   "word": "Mahnung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 9471,
+   "en": "reminder, warning"
+  },
+  {
+   "id": 10667,
+   "word": "Isolierung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 10667,
+   "en": "insulation"
+  },
+  {
+   "id": 10840,
+   "word": "Hypothek",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 10840,
+   "en": "mortgage"
+  },
+  {
+   "id": 11228,
+   "word": "Mietpreisbremse",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 11228,
+   "en": "rent control"
+  },
+  {
+   "id": 11255,
+   "word": "Rechtsschutz",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 11255,
+   "en": "legal protection"
+  },
+  {
+   "id": 11370,
+   "word": "Energieeffizienz",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 11370,
+   "en": "energy efficiency"
+  },
+  {
+   "id": 11782,
+   "word": "Polizeibericht",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 11782,
+   "en": "police report"
+  },
+  {
+   "id": 13039,
+   "word": "Grundsteuer",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 13039,
+   "en": "property tax, land tax"
+  },
+  {
+   "id": 13867,
+   "word": "Leerstand",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 13867,
+   "en": "Vacancy"
+  },
+  {
+   "id": 14175,
+   "word": "Ablöse",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 14175,
+   "en": "compensation, relief, transfer fee"
+  },
+  {
+   "id": 14471,
+   "word": "Rechtsberatung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 14471,
+   "en": "legal advice"
+  },
+  {
+   "id": 14637,
+   "word": "Grundbuch",
+   "article": "das",
+   "gender": "ne",
+   "level": "B2",
+   "rank": 14637,
+   "en": "land register"
+  },
+  {
+   "id": 14840,
+   "word": "Haftpflichtversicherung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 14840,
+   "en": "liability insurance"
+  },
+  {
+   "id": 15633,
+   "word": "Abnutzung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 15633,
+   "en": "wear and tear"
+  },
+  {
+   "id": 16080,
+   "word": "Befristung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 16080,
+   "en": "limitation, fixed-term (contract)"
+  },
+  {
+   "id": 16238,
+   "word": "Sozialwohnung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 16238,
+   "en": "social housing apartment"
+  },
+  {
+   "id": 16605,
+   "word": "Eigenbedarf",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 16605,
+   "en": "personal use, own needs"
+  },
+  {
+   "id": 16863,
+   "word": "Fernwärme",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 16863,
+   "en": "district heating"
+  },
+  {
+   "id": 17089,
+   "word": "Bauträger",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 17089,
+   "en": "property developer"
+  },
+  {
+   "id": 17382,
+   "word": "Dämmung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 17382,
+   "en": "insulation, damping"
+  },
+  {
+   "id": 17795,
+   "word": "Sonneneinstrahlung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 17795,
+   "en": "solar radiation, insolation"
+  },
+  {
+   "id": 17920,
+   "word": "Fluglärm",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 17920,
+   "en": "aircraft noise"
+  },
+  {
+   "id": 18217,
+   "word": "Mietspiegel",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 18217,
+   "en": "rent index"
+  },
+  {
+   "id": 2692,
+   "word": "Gutachten",
+   "article": "das",
+   "gender": "ne",
+   "level": "C1",
+   "rank": 2692,
+   "en": "expert opinion, report"
+  },
+  {
+   "id": 4867,
+   "word": "Modernisierung",
+   "article": "die",
+   "gender": "f",
+   "level": "C1",
+   "rank": 4867,
+   "en": "modernization"
+  },
+  {
+   "id": 7327,
+   "word": "Denkmalschutz",
+   "article": "der",
+   "gender": "m",
+   "level": "C1",
+   "rank": 7327,
+   "en": "monument protection, heritage protection"
+  },
+  {
+   "id": 10843,
+   "word": "Instandsetzung",
+   "article": "die",
+   "gender": "f",
+   "level": "C1",
+   "rank": 10843,
+   "en": "repair, restoration"
+  },
+  {
+   "id": 11817,
+   "word": "Tilgung",
+   "article": "die",
+   "gender": "f",
+   "level": "C1",
+   "rank": 11817,
+   "en": "repayment, amortization, cancellation"
+  },
+  {
+   "id": 13956,
+   "word": "Wohnungsnot",
+   "article": "die",
+   "gender": "f",
+   "level": "C1",
+   "rank": 13956,
+   "en": "housing shortage"
+  },
+  {
+   "id": 14755,
+   "word": "Vollstreckung",
+   "article": "die",
+   "gender": "f",
+   "level": "C1",
+   "rank": 14755,
+   "en": "enforcement"
+  },
+  {
+   "id": 14832,
+   "word": "Gerichtsvollzieher",
+   "article": "der",
+   "gender": "m",
+   "level": "C1",
+   "rank": 14832,
+   "en": "bailiff"
+  },
+  {
+   "id": 16398,
+   "word": "Gentrifizierung",
+   "article": "die",
+   "gender": "f",
+   "level": "C1",
+   "rank": 16398,
+   "en": "gentrification"
+  },
+  {
+   "id": 17743,
+   "word": "Mietrecht",
+   "article": "das",
+   "gender": "ne",
+   "level": "C1",
+   "rank": 17743,
+   "en": "tenancy law"
+  },
+  {
+   "id": 18347,
+   "word": "Zwangsversteigerung",
+   "article": "die",
+   "gender": "f",
+   "level": "C1",
+   "rank": 18347,
+   "en": "forced auction"
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "slug": "pharmacy",
+ "en": "Pharmacy",
+ "de": "In der Apotheke",
+ "intro": "buying medicine and asking the pharmacist for advice",
+ "count": 34,
+ "words": [
+  {
+   "id": 3677,
+   "word": "Saft",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 3677,
+   "en": "juice"
+  },
+  {
+   "id": 1977,
+   "word": "Rezept",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1977,
+   "en": "recipe"
+  },
+  {
+   "id": 2368,
+   "word": "Medikament",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 2368,
+   "en": "medication, medicine"
+  },
+  {
+   "id": 3455,
+   "word": "Apotheke",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3455,
+   "en": "pharmacy"
+  },
+  {
+   "id": 3661,
+   "word": "Kopfschmerz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3661,
+   "en": "headache"
+  },
+  {
+   "id": 4504,
+   "word": "Tablette",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4504,
+   "en": "tablet, pill"
+  },
+  {
+   "id": 4694,
+   "word": "Packung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4694,
+   "en": "package, pack"
+  },
+  {
+   "id": 4716,
+   "word": "Vitamin",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 4716,
+   "en": "vitamin"
+  },
+  {
+   "id": 5160,
+   "word": "Apotheker",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5160,
+   "en": "pharmacist (male)"
+  },
+  {
+   "id": 6096,
+   "word": "Creme",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 6096,
+   "en": "cream"
+  },
+  {
+   "id": 6403,
+   "word": "Erkältung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 6403,
+   "en": "cold (illness)"
+  },
+  {
+   "id": 9109,
+   "word": "Allergie",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 9109,
+   "en": "allergy"
+  },
+  {
+   "id": 10745,
+   "word": "Thermometer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 10745,
+   "en": "thermometer"
+  },
+  {
+   "id": 19853,
+   "word": "Halsschmerz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 19853,
+   "en": "sore throat"
+  },
+  {
+   "id": "x48",
+   "word": "Hustensaft",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50048,
+   "en": "cough syrup",
+   "notInApp": true
+  },
+  {
+   "id": "x49",
+   "word": "Nasenspray",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 50049,
+   "en": "nasal spray",
+   "notInApp": true
+  },
+  {
+   "id": "x51",
+   "word": "Apothekerin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50051,
+   "en": "pharmacist (female)",
+   "notInApp": true
+  },
+  {
+   "id": 916,
+   "word": "Wirkung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 916,
+   "en": "effect, impact"
+  },
+  {
+   "id": 1962,
+   "word": "Beratung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1962,
+   "en": "consultation, advice"
+  },
+  {
+   "id": 2913,
+   "word": "Tropfen",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2913,
+   "en": "drop"
+  },
+  {
+   "id": 4375,
+   "word": "Dosis",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4375,
+   "en": "dose"
+  },
+  {
+   "id": 4618,
+   "word": "Nebenwirkung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4618,
+   "en": "side effect"
+  },
+  {
+   "id": 5838,
+   "word": "Pflaster",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 5838,
+   "en": "plaster, bandage (medical), pavement, cobblestone (street)"
+  },
+  {
+   "id": 7608,
+   "word": "Kapsel",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 7608,
+   "en": "capsule, pod"
+  },
+  {
+   "id": 9352,
+   "word": "Schmerzmittel",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 9352,
+   "en": "painkiller, analgesic"
+  },
+  {
+   "id": 10714,
+   "word": "Salbe",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 10714,
+   "en": "ointment, salve"
+  },
+  {
+   "id": 11637,
+   "word": "Spray",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 11637,
+   "en": "spray"
+  },
+  {
+   "id": 14687,
+   "word": "Notdienst",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 14687,
+   "en": "emergency service"
+  },
+  {
+   "id": "x50",
+   "word": "Fieberthermometer",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 50050,
+   "en": "fever thermometer",
+   "notInApp": true
+  },
+  {
+   "id": "x52",
+   "word": "Verband",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 50052,
+   "en": "bandage",
+   "notInApp": true
+  },
+  {
+   "id": "x53",
+   "word": "Packungsbeilage",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50053,
+   "en": "package insert, leaflet",
+   "notInApp": true
+  },
+  {
+   "id": "x54",
+   "word": "Zuzahlung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50054,
+   "en": "co-payment",
+   "notInApp": true
+  },
+  {
+   "id": 2191,
+   "word": "Einnahme",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 2191,
+   "en": "income, revenue, taking in"
+  },
+  {
+   "id": 6175,
+   "word": "Arzneimittel",
+   "article": "das",
+   "gender": "ne",
+   "level": "B2",
+   "rank": 6175,
+   "en": "medicine"
+  }
+ ]
+}

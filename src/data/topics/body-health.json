@@ -1,0 +1,379 @@
+{
+ "slug": "body-health",
+ "en": "Body parts",
+ "de": "Der Körper",
+ "intro": "the parts of the body, which you need at the doctor and in daily life",
+ "count": 41,
+ "words": [
+  {
+   "id": 194,
+   "word": "Hand",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 194,
+   "en": "hand"
+  },
+  {
+   "id": 195,
+   "word": "Kopf",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 195,
+   "en": "head"
+  },
+  {
+   "id": 217,
+   "word": "Auge",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 217,
+   "en": "eye"
+  },
+  {
+   "id": 393,
+   "word": "Gesicht",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 393,
+   "en": "face"
+  },
+  {
+   "id": 836,
+   "word": "Mund",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 836,
+   "en": "mouth"
+  },
+  {
+   "id": 847,
+   "word": "Arm",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 847,
+   "en": "arm"
+  },
+  {
+   "id": 1035,
+   "word": "Finger",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1035,
+   "en": "finger"
+  },
+  {
+   "id": 1107,
+   "word": "Nase",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1107,
+   "en": "nose"
+  },
+  {
+   "id": 1137,
+   "word": "Haar",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1137,
+   "en": "hair"
+  },
+  {
+   "id": 1232,
+   "word": "Bein",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1232,
+   "en": "leg"
+  },
+  {
+   "id": 1561,
+   "word": "Ohr",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1561,
+   "en": "ear"
+  },
+  {
+   "id": 1714,
+   "word": "Fuß",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1714,
+   "en": "foot"
+  },
+  {
+   "id": 2145,
+   "word": "Zahn",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2145,
+   "en": "tooth"
+  },
+  {
+   "id": 402,
+   "word": "Herz",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 402,
+   "en": "heart"
+  },
+  {
+   "id": 446,
+   "word": "Körper",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 446,
+   "en": "body"
+  },
+  {
+   "id": 756,
+   "word": "Haut",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 756,
+   "en": "skin"
+  },
+  {
+   "id": 761,
+   "word": "Rücken",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 761,
+   "en": "back (body part)"
+  },
+  {
+   "id": 1592,
+   "word": "Hals",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1592,
+   "en": "neck, throat"
+  },
+  {
+   "id": 1917,
+   "word": "Bauch",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1917,
+   "en": "belly, stomach"
+  },
+  {
+   "id": 2009,
+   "word": "Knie",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 2009,
+   "en": "knee"
+  },
+  {
+   "id": 2302,
+   "word": "Schulter",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2302,
+   "en": "shoulder"
+  },
+  {
+   "id": 2333,
+   "word": "Lippe",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2333,
+   "en": "lip"
+  },
+  {
+   "id": 2496,
+   "word": "Magen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2496,
+   "en": "stomach"
+  },
+  {
+   "id": 2632,
+   "word": "Daumen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2632,
+   "en": "thumb"
+  },
+  {
+   "id": 3441,
+   "word": "Stirn",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3441,
+   "en": "forehead"
+  },
+  {
+   "id": 11714,
+   "word": "Ellbogen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 11714,
+   "en": "elbow"
+  },
+  {
+   "id": "x41",
+   "word": "Brust",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50041,
+   "en": "chest, breast",
+   "notInApp": true
+  },
+  {
+   "id": 878,
+   "word": "Blut",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 878,
+   "en": "blood"
+  },
+  {
+   "id": 2288,
+   "word": "Knochen",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2288,
+   "en": "bone"
+  },
+  {
+   "id": 2426,
+   "word": "Zunge",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2426,
+   "en": "tongue"
+  },
+  {
+   "id": 3300,
+   "word": "Muskel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3300,
+   "en": "muscle"
+  },
+  {
+   "id": 3990,
+   "word": "Nacken",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3990,
+   "en": "neck"
+  },
+  {
+   "id": 3991,
+   "word": "Nagel",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3991,
+   "en": "nail"
+  },
+  {
+   "id": 4123,
+   "word": "Leber",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4123,
+   "en": "liver"
+  },
+  {
+   "id": 5025,
+   "word": "Lunge",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 5025,
+   "en": "lung"
+  },
+  {
+   "id": 5239,
+   "word": "Wange",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 5239,
+   "en": "cheek"
+  },
+  {
+   "id": 6272,
+   "word": "Zeh",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 6272,
+   "en": "toe"
+  },
+  {
+   "id": 6322,
+   "word": "Hüfte",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 6322,
+   "en": "hip"
+  },
+  {
+   "id": 7243,
+   "word": "Kinn",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 7243,
+   "en": "chin"
+  },
+  {
+   "id": 1716,
+   "word": "Gehirn",
+   "article": "das",
+   "gender": "ne",
+   "level": "B2",
+   "rank": 1716,
+   "en": "brain"
+  },
+  {
+   "id": 6644,
+   "word": "Niere",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 6644,
+   "en": "kidney"
+  }
+ ]
+}

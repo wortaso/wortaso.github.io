@@ -1,0 +1,538 @@
+{
+ "slug": "work",
+ "en": "Work and office",
+ "de": "Bei der Arbeit",
+ "intro": "your job, colleagues, the office, salary and applying for work",
+ "count": 58,
+ "words": [
+  {
+   "id": 91,
+   "word": "Arbeit",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 91,
+   "en": "work, job"
+  },
+  {
+   "id": 817,
+   "word": "Telefon",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 817,
+   "en": "telephone"
+  },
+  {
+   "id": 880,
+   "word": "Büro",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 880,
+   "en": "office"
+  },
+  {
+   "id": 1031,
+   "word": "Beruf",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1031,
+   "en": "profession, job"
+  },
+  {
+   "id": 1033,
+   "word": "Computer",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1033,
+   "en": "computer"
+  },
+  {
+   "id": 1109,
+   "word": "Pause",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1109,
+   "en": "break, pause"
+  },
+  {
+   "id": "x8",
+   "word": "Aufgabe",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50008,
+   "en": "task, exercise",
+   "notInApp": true
+  },
+  {
+   "id": "x14",
+   "word": "E-Mail",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50014,
+   "en": "email",
+   "notInApp": true
+  },
+  {
+   "id": "x64",
+   "word": "Chefin",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50064,
+   "en": "boss (female)",
+   "notInApp": true
+  },
+  {
+   "id": 246,
+   "word": "Team",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 246,
+   "en": "team"
+  },
+  {
+   "id": 253,
+   "word": "Stelle",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 253,
+   "en": "place, position, job"
+  },
+  {
+   "id": 353,
+   "word": "Job",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 353,
+   "en": "job"
+  },
+  {
+   "id": 443,
+   "word": "Firma",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 443,
+   "en": "company, firm"
+  },
+  {
+   "id": 498,
+   "word": "Projekt",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 498,
+   "en": "project"
+  },
+  {
+   "id": 520,
+   "word": "Kunde",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 520,
+   "en": "customer"
+  },
+  {
+   "id": 553,
+   "word": "Chef",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 553,
+   "en": "boss, chief"
+  },
+  {
+   "id": 681,
+   "word": "Kollege",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 681,
+   "en": "colleague"
+  },
+  {
+   "id": 689,
+   "word": "Urlaub",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 689,
+   "en": "vacation"
+  },
+  {
+   "id": 1195,
+   "word": "Termin",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1195,
+   "en": "appointment, deadline"
+  },
+  {
+   "id": 2673,
+   "word": "Arbeitsplatz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2673,
+   "en": "workplace"
+  },
+  {
+   "id": 2956,
+   "word": "Rechner",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2956,
+   "en": "computer, calculator"
+  },
+  {
+   "id": 4037,
+   "word": "Drucker",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4037,
+   "en": "printer"
+  },
+  {
+   "id": 4360,
+   "word": "Zeugnis",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 4360,
+   "en": "certificate, report card, testimony"
+  },
+  {
+   "id": 4382,
+   "word": "Feierabend",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4382,
+   "en": "end of work, quitting time"
+  },
+  {
+   "id": 5648,
+   "word": "Kollegin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5648,
+   "en": "female colleague"
+  },
+  {
+   "id": 6945,
+   "word": "Mitarbeiterin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 6945,
+   "en": "female employee"
+  },
+  {
+   "id": 8718,
+   "word": "Kundin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 8718,
+   "en": "female customer"
+  },
+  {
+   "id": "x68",
+   "word": "Dokument",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 50068,
+   "en": "document",
+   "notInApp": true
+  },
+  {
+   "id": 153,
+   "word": "Unternehmen",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 153,
+   "en": "company, enterprise"
+  },
+  {
+   "id": 286,
+   "word": "Erfolg",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 286,
+   "en": "success"
+  },
+  {
+   "id": 363,
+   "word": "Mitarbeiter",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 363,
+   "en": "employee"
+  },
+  {
+   "id": 454,
+   "word": "Ausbildung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 454,
+   "en": "education, training"
+  },
+  {
+   "id": 492,
+   "word": "Erfahrung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 492,
+   "en": "experience"
+  },
+  {
+   "id": 633,
+   "word": "Vertrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 633,
+   "en": "contract"
+  },
+  {
+   "id": 1145,
+   "word": "Steuer",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1145,
+   "en": "tax"
+  },
+  {
+   "id": 1277,
+   "word": "Abteilung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1277,
+   "en": "department"
+  },
+  {
+   "id": 1480,
+   "word": "Arbeitgeber",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1480,
+   "en": "employer"
+  },
+  {
+   "id": 1804,
+   "word": "Sitzung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1804,
+   "en": "meeting, session"
+  },
+  {
+   "id": 1893,
+   "word": "Gehalt",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 1893,
+   "en": "salary"
+  },
+  {
+   "id": 2414,
+   "word": "Lohn",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2414,
+   "en": "wage"
+  },
+  {
+   "id": 2798,
+   "word": "Schicht",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2798,
+   "en": "layer, shift (work)"
+  },
+  {
+   "id": 3038,
+   "word": "Bewerbung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3038,
+   "en": "application"
+  },
+  {
+   "id": 3249,
+   "word": "Kündigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3249,
+   "en": "termination, notice"
+  },
+  {
+   "id": 3607,
+   "word": "Praktikum",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 3607,
+   "en": "internship"
+  },
+  {
+   "id": 3790,
+   "word": "Lebenslauf",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 3790,
+   "en": "CV, resume"
+  },
+  {
+   "id": 5230,
+   "word": "Teilzeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 5230,
+   "en": "part-time"
+  },
+  {
+   "id": 5699,
+   "word": "Besprechung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 5699,
+   "en": "meeting, discussion, review"
+  },
+  {
+   "id": 6475,
+   "word": "Überstunde",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 6475,
+   "en": "overtime hour"
+  },
+  {
+   "id": 9999,
+   "word": "Arbeitsvertrag",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 9999,
+   "en": "employment contract"
+  },
+  {
+   "id": 12333,
+   "word": "Probezeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 12333,
+   "en": "probation period"
+  },
+  {
+   "id": "x65",
+   "word": "Vollzeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50065,
+   "en": "full-time",
+   "notInApp": true
+  },
+  {
+   "id": "x66",
+   "word": "Gehaltsabrechnung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50066,
+   "en": "payslip",
+   "notInApp": true
+  },
+  {
+   "id": "x67",
+   "word": "Unterlage",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50067,
+   "en": "document (papers)",
+   "notInApp": true
+  },
+  {
+   "id": 693,
+   "word": "Betrieb",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 693,
+   "en": "operation"
+  },
+  {
+   "id": 2070,
+   "word": "Arbeitnehmer",
+   "article": "der",
+   "gender": "m",
+   "level": "B2",
+   "rank": 2070,
+   "en": "employee"
+  },
+  {
+   "id": 2527,
+   "word": "Akte",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 2527,
+   "en": "file, record"
+  },
+  {
+   "id": 3392,
+   "word": "Arbeitslosigkeit",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 3392,
+   "en": "unemployment"
+  },
+  {
+   "id": 8140,
+   "word": "Vorstellungsgespräch",
+   "article": "das",
+   "gender": "ne",
+   "level": "B2",
+   "rank": 8140,
+   "en": "job interview"
+  }
+ ]
+}

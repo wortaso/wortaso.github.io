@@ -1,0 +1,393 @@
+{
+ "slug": "family",
+ "en": "Family and relationships",
+ "de": "Die Familie",
+ "intro": "family members, relationships and life events",
+ "count": 42,
+ "words": [
+  {
+   "id": 51,
+   "word": "Mann",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 51,
+   "en": "man, husband"
+  },
+  {
+   "id": 69,
+   "word": "Frau",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 69,
+   "en": "woman, wife, Mrs."
+  },
+  {
+   "id": 80,
+   "word": "Kind",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 80,
+   "en": "child"
+  },
+  {
+   "id": 137,
+   "word": "Familie",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 137,
+   "en": "family"
+  },
+  {
+   "id": 216,
+   "word": "Mutter",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 216,
+   "en": "mother"
+  },
+  {
+   "id": 251,
+   "word": "Sohn",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 251,
+   "en": "son"
+  },
+  {
+   "id": 259,
+   "word": "Vater",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 259,
+   "en": "father"
+  },
+  {
+   "id": 276,
+   "word": "Freund",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 276,
+   "en": "friend (male)"
+  },
+  {
+   "id": 357,
+   "word": "Tochter",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 357,
+   "en": "daughter"
+  },
+  {
+   "id": 423,
+   "word": "Bruder",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 423,
+   "en": "brother"
+  },
+  {
+   "id": 459,
+   "word": "Freundin",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 459,
+   "en": "girlfriend, female friend"
+  },
+  {
+   "id": 787,
+   "word": "Geburtstag",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 787,
+   "en": "birthday"
+  },
+  {
+   "id": 794,
+   "word": "Schwester",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 794,
+   "en": "sister"
+  },
+  {
+   "id": 919,
+   "word": "Baby",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 919,
+   "en": "baby"
+  },
+  {
+   "id": 991,
+   "word": "Mama",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 991,
+   "en": "Mom"
+  },
+  {
+   "id": 1163,
+   "word": "Nachbar",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1163,
+   "en": "neighbor"
+  },
+  {
+   "id": 1498,
+   "word": "Oma",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1498,
+   "en": "grandma"
+  },
+  {
+   "id": 1605,
+   "word": "Papa",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1605,
+   "en": "dad, daddy"
+  },
+  {
+   "id": 2295,
+   "word": "Onkel",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2295,
+   "en": "uncle"
+  },
+  {
+   "id": 2603,
+   "word": "Opa",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2603,
+   "en": "grandpa"
+  },
+  {
+   "id": 2755,
+   "word": "Tante",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2755,
+   "en": "aunt"
+  },
+  {
+   "id": "x2",
+   "word": "Eltern",
+   "article": "die",
+   "gender": "pl",
+   "level": "A1",
+   "rank": 50002,
+   "en": "parents",
+   "notInApp": true
+  },
+  {
+   "id": "x11",
+   "word": "Geschwister",
+   "article": "die",
+   "gender": "pl",
+   "level": "A1",
+   "rank": 50011,
+   "en": "siblings",
+   "notInApp": true
+  },
+  {
+   "id": "x12",
+   "word": "Großmutter",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50012,
+   "en": "grandmother",
+   "notInApp": true
+  },
+  {
+   "id": "x13",
+   "word": "Großvater",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 50013,
+   "en": "grandfather",
+   "notInApp": true
+  },
+  {
+   "id": 738,
+   "word": "Partner",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 738,
+   "en": "partner"
+  },
+  {
+   "id": 1531,
+   "word": "Hochzeit",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1531,
+   "en": "wedding"
+  },
+  {
+   "id": 2120,
+   "word": "Ehefrau",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2120,
+   "en": "wife"
+  },
+  {
+   "id": 2356,
+   "word": "Ehemann",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2356,
+   "en": "husband"
+  },
+  {
+   "id": 3405,
+   "word": "Enkel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3405,
+   "en": "grandchild"
+  },
+  {
+   "id": 4834,
+   "word": "Cousin",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4834,
+   "en": "male cousin"
+  },
+  {
+   "id": 5704,
+   "word": "Cousine",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5704,
+   "en": "female cousin"
+  },
+  {
+   "id": 5956,
+   "word": "Neffe",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5956,
+   "en": "nephew"
+  },
+  {
+   "id": 6239,
+   "word": "Nichte",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 6239,
+   "en": "niece"
+  },
+  {
+   "id": 7825,
+   "word": "Enkelin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 7825,
+   "en": "granddaughter"
+  },
+  {
+   "id": 8615,
+   "word": "Schwiegermutter",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 8615,
+   "en": "mother-in-law"
+  },
+  {
+   "id": 9951,
+   "word": "Schwiegervater",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 9951,
+   "en": "father-in-law"
+  },
+  {
+   "id": "x90",
+   "word": "Partnerin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50090,
+   "en": "partner (female)",
+   "notInApp": true
+  },
+  {
+   "id": "x91",
+   "word": "Verwandte",
+   "article": "die",
+   "gender": "pl",
+   "level": "A2",
+   "rank": 50091,
+   "en": "relatives",
+   "notInApp": true
+  },
+  {
+   "id": 578,
+   "word": "Ehe",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 578,
+   "en": "marriage"
+  },
+  {
+   "id": 1454,
+   "word": "Geburt",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 1454,
+   "en": "birth"
+  },
+  {
+   "id": 3679,
+   "word": "Scheidung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 3679,
+   "en": "divorce"
+  }
+ ]
+}

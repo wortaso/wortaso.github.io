@@ -1,0 +1,424 @@
+{
+ "slug": "school-kita",
+ "en": "School and kindergarten",
+ "de": "Schule und Kita",
+ "intro": "talking with teachers and other parents about your child's school or Kita",
+ "count": 45,
+ "words": [
+  {
+   "id": 80,
+   "word": "Kind",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 80,
+   "en": "child"
+  },
+  {
+   "id": 163,
+   "word": "Stunde",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 163,
+   "en": "hour"
+  },
+  {
+   "id": 171,
+   "word": "Schule",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 171,
+   "en": "school"
+  },
+  {
+   "id": 247,
+   "word": "Buch",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 247,
+   "en": "book"
+  },
+  {
+   "id": 479,
+   "word": "Schüler",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 479,
+   "en": "student"
+  },
+  {
+   "id": 557,
+   "word": "Lehrer",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 557,
+   "en": "teacher"
+  },
+  {
+   "id": 1109,
+   "word": "Pause",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1109,
+   "en": "break, pause"
+  },
+  {
+   "id": 2087,
+   "word": "Heft",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2087,
+   "en": "notebook"
+  },
+  {
+   "id": 2208,
+   "word": "Note",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2208,
+   "en": "note, grade"
+  },
+  {
+   "id": 2280,
+   "word": "Entschuldigung",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2280,
+   "en": "apology, excuse"
+  },
+  {
+   "id": 2287,
+   "word": "Kindergarten",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2287,
+   "en": "kindergarten"
+  },
+  {
+   "id": 2451,
+   "word": "Lehrerin",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2451,
+   "en": "female teacher"
+  },
+  {
+   "id": 2946,
+   "word": "Mittagessen",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2946,
+   "en": "lunch"
+  },
+  {
+   "id": 3307,
+   "word": "Stift",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 3307,
+   "en": "pen, pencil"
+  },
+  {
+   "id": 3377,
+   "word": "Schülerin",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3377,
+   "en": "female student"
+  },
+  {
+   "id": 3979,
+   "word": "Hausaufgabe",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3979,
+   "en": "homework"
+  },
+  {
+   "id": 8160,
+   "word": "Bleistift",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 8160,
+   "en": "pencil"
+  },
+  {
+   "id": 9769,
+   "word": "Kugelschreiber",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 9769,
+   "en": "ballpoint pen"
+  },
+  {
+   "id": "x2",
+   "word": "Eltern",
+   "article": "die",
+   "gender": "pl",
+   "level": "A1",
+   "rank": 50002,
+   "en": "parents",
+   "notInApp": true
+  },
+  {
+   "id": "x3",
+   "word": "Klasse",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 50003,
+   "en": "class (school)",
+   "notInApp": true
+  },
+  {
+   "id": "x9",
+   "word": "Ferien",
+   "article": "die",
+   "gender": "pl",
+   "level": "A1",
+   "rank": 50009,
+   "en": "holidays, school vacation",
+   "notInApp": true
+  },
+  {
+   "id": "x10",
+   "word": "Unterricht",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 50010,
+   "en": "lessons, class",
+   "notInApp": true
+  },
+  {
+   "id": 872,
+   "word": "Test",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 872,
+   "en": "test"
+  },
+  {
+   "id": 1111,
+   "word": "Prüfung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1111,
+   "en": "exam"
+  },
+  {
+   "id": 1720,
+   "word": "Gymnasium",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1720,
+   "en": "grammar school, high school (academic track)"
+  },
+  {
+   "id": 1925,
+   "word": "Fach",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1925,
+   "en": "subject (academic), compartment, shelf"
+  },
+  {
+   "id": 2328,
+   "word": "Grundschule",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2328,
+   "en": "primary school"
+  },
+  {
+   "id": 2672,
+   "word": "Anmeldung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2672,
+   "en": "registration"
+  },
+  {
+   "id": 2802,
+   "word": "Tafel",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 2802,
+   "en": "board, blackboard, table (of chocolate)"
+  },
+  {
+   "id": 3332,
+   "word": "Ausflug",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3332,
+   "en": "excursion"
+  },
+  {
+   "id": 4360,
+   "word": "Zeugnis",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 4360,
+   "en": "certificate, report card, testimony"
+  },
+  {
+   "id": 4792,
+   "word": "Spielplatz",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4792,
+   "en": "playground"
+  },
+  {
+   "id": 9057,
+   "word": "Schulhof",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 9057,
+   "en": "schoolyard"
+  },
+  {
+   "id": 17739,
+   "word": "Lineal",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 17739,
+   "en": "ruler"
+  },
+  {
+   "id": "x22",
+   "word": "Klassenzimmer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 50022,
+   "en": "classroom",
+   "notInApp": true
+  },
+  {
+   "id": "x87",
+   "word": "Schultasche",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50087,
+   "en": "school bag",
+   "notInApp": true
+  },
+  {
+   "id": "x88",
+   "word": "Ranzen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 50088,
+   "en": "school backpack",
+   "notInApp": true
+  },
+  {
+   "id": 2130,
+   "word": "Mathematik",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2130,
+   "en": "mathematics"
+  },
+  {
+   "id": 2432,
+   "word": "Betreuung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 2432,
+   "en": "care, supervision"
+  },
+  {
+   "id": 3483,
+   "word": "Kita",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3483,
+   "en": "daycare"
+  },
+  {
+   "id": 5273,
+   "word": "Erzieher",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 5273,
+   "en": "educator, (male) childcare worker"
+  },
+  {
+   "id": 11717,
+   "word": "Erzieherin",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 11717,
+   "en": "female educator, kindergarten teacher"
+  },
+  {
+   "id": "x46",
+   "word": "Krankmeldung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 50046,
+   "en": "notice of sickness",
+   "notInApp": true
+  },
+  {
+   "id": "x85",
+   "word": "Elternabend",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 50085,
+   "en": "parents' evening",
+   "notInApp": true
+  },
+  {
+   "id": "x86",
+   "word": "Elterngespräch",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 50086,
+   "en": "parent-teacher meeting",
+   "notInApp": true
+  }
+ ]
+}

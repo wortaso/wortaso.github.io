@@ -1,0 +1,264 @@
+{
+ "slug": "post-office",
+ "en": "Post office",
+ "de": "Auf der Post",
+ "intro": "sending letters and parcels and picking them up",
+ "count": 28,
+ "words": [
+  {
+   "id": 604,
+   "word": "Post",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 604,
+   "en": "mail, post office"
+  },
+  {
+   "id": 653,
+   "word": "Karte",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 653,
+   "en": "map, card, ticket"
+  },
+  {
+   "id": 921,
+   "word": "Brief",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 921,
+   "en": "letter"
+  },
+  {
+   "id": 1278,
+   "word": "Adresse",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1278,
+   "en": "address"
+  },
+  {
+   "id": 9047,
+   "word": "Postkarte",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 9047,
+   "en": "postcard"
+  },
+  {
+   "id": "x7",
+   "word": "Formular",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 50007,
+   "en": "form (document)",
+   "notInApp": true
+  },
+  {
+   "id": 1866,
+   "word": "Paket",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1866,
+   "en": "package"
+  },
+  {
+   "id": 3005,
+   "word": "Lieferung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3005,
+   "en": "delivery, shipment"
+  },
+  {
+   "id": 4028,
+   "word": "Ausweis",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4028,
+   "en": "ID card, identification"
+  },
+  {
+   "id": 4956,
+   "word": "Schalter",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4956,
+   "en": "switch, counter (e.g., at a bank)"
+  },
+  {
+   "id": 5620,
+   "word": "Briefkasten",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5620,
+   "en": "mailbox"
+  },
+  {
+   "id": 6456,
+   "word": "Umschlag",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 6456,
+   "en": "envelope, cover"
+  },
+  {
+   "id": 7801,
+   "word": "Absender",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 7801,
+   "en": "sender"
+  },
+  {
+   "id": 8282,
+   "word": "Briefmarke",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 8282,
+   "en": "stamp (postage)"
+  },
+  {
+   "id": 9490,
+   "word": "Quittung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 9490,
+   "en": "receipt"
+  },
+  {
+   "id": 11851,
+   "word": "Abholung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 11851,
+   "en": "collection, pick-up"
+  },
+  {
+   "id": 14697,
+   "word": "Postleitzahl",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 14697,
+   "en": "postal code, zip code"
+  },
+  {
+   "id": 15556,
+   "word": "Postamt",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 15556,
+   "en": "post office"
+  },
+  {
+   "id": "x95",
+   "word": "Päckchen",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 50095,
+   "en": "small parcel",
+   "notInApp": true
+  },
+  {
+   "id": 998,
+   "word": "Sendung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 998,
+   "en": "broadcast, shipment"
+  },
+  {
+   "id": 1257,
+   "word": "Gewicht",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 1257,
+   "en": "weight"
+  },
+  {
+   "id": 2987,
+   "word": "Empfänger",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 2987,
+   "en": "recipient"
+  },
+  {
+   "id": 3974,
+   "word": "Filiale",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 3974,
+   "en": "branch (of a company, store)"
+  },
+  {
+   "id": 4130,
+   "word": "Porto",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 4130,
+   "en": "postage"
+  },
+  {
+   "id": 9128,
+   "word": "Benachrichtigung",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 9128,
+   "en": "notification, message"
+  },
+  {
+   "id": 20222,
+   "word": "Packstation",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 20222,
+   "en": "parcel locker"
+  },
+  {
+   "id": "x96",
+   "word": "Einschreiben",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 50096,
+   "en": "registered letter",
+   "notInApp": true
+  },
+  {
+   "id": 8651,
+   "word": "Zustellung",
+   "article": "die",
+   "gender": "f",
+   "level": "B2",
+   "rank": 8651,
+   "en": "delivery"
+  }
+ ]
+}

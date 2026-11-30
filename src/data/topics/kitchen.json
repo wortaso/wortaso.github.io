@@ -1,0 +1,526 @@
+{
+ "slug": "kitchen",
+ "en": "Kitchen and cooking",
+ "de": "In der Küche",
+ "intro": "cooking at home: kitchen tools, dishes and ingredients",
+ "count": 57,
+ "words": [
+  {
+   "id": 1015,
+   "word": "Küche",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1015,
+   "en": "kitchen"
+  },
+  {
+   "id": 1036,
+   "word": "Fleisch",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1036,
+   "en": "meat"
+  },
+  {
+   "id": 1359,
+   "word": "Ei",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1359,
+   "en": "egg"
+  },
+  {
+   "id": 1448,
+   "word": "Brot",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1448,
+   "en": "bread"
+  },
+  {
+   "id": 1453,
+   "word": "Frühstück",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1453,
+   "en": "breakfast"
+  },
+  {
+   "id": 1496,
+   "word": "Messer",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1496,
+   "en": "knife"
+  },
+  {
+   "id": 1535,
+   "word": "Kuchen",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1535,
+   "en": "cake"
+  },
+  {
+   "id": 1745,
+   "word": "Zucker",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1745,
+   "en": "sugar"
+  },
+  {
+   "id": 1791,
+   "word": "Flasche",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1791,
+   "en": "bottle"
+  },
+  {
+   "id": 2084,
+   "word": "Gemüse",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2084,
+   "en": "vegetable(s)"
+  },
+  {
+   "id": 2100,
+   "word": "Salz",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2100,
+   "en": "salt"
+  },
+  {
+   "id": 2730,
+   "word": "Butter",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2730,
+   "en": "butter"
+  },
+  {
+   "id": 2917,
+   "word": "Abendessen",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2917,
+   "en": "dinner"
+  },
+  {
+   "id": 2946,
+   "word": "Mittagessen",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2946,
+   "en": "lunch"
+  },
+  {
+   "id": 2958,
+   "word": "Reis",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2958,
+   "en": "rice"
+  },
+  {
+   "id": 3193,
+   "word": "Salat",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 3193,
+   "en": "salad, lettuce"
+  },
+  {
+   "id": 3265,
+   "word": "Teller",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 3265,
+   "en": "plate"
+  },
+  {
+   "id": 3444,
+   "word": "Tasse",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3444,
+   "en": "cup"
+  },
+  {
+   "id": 3868,
+   "word": "Suppe",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3868,
+   "en": "soup"
+  },
+  {
+   "id": 4205,
+   "word": "Nudel",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 4205,
+   "en": "noodle"
+  },
+  {
+   "id": 4230,
+   "word": "Becher",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 4230,
+   "en": "cup, mug"
+  },
+  {
+   "id": 5294,
+   "word": "Löffel",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 5294,
+   "en": "spoon"
+  },
+  {
+   "id": 6828,
+   "word": "Gabel",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 6828,
+   "en": "fork"
+  },
+  {
+   "id": "x1",
+   "word": "Glas",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 50001,
+   "en": "glass, jar",
+   "notInApp": true
+  },
+  {
+   "id": 701,
+   "word": "Gericht",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 701,
+   "en": "dish (food), court (law)"
+  },
+  {
+   "id": 1654,
+   "word": "Öl",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1654,
+   "en": "oil"
+  },
+  {
+   "id": 1798,
+   "word": "Müll",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 1798,
+   "en": "trash"
+  },
+  {
+   "id": 1977,
+   "word": "Rezept",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 1977,
+   "en": "recipe"
+  },
+  {
+   "id": 2598,
+   "word": "Kühlschrank",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 2598,
+   "en": "refrigerator"
+  },
+  {
+   "id": 3067,
+   "word": "Ofen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3067,
+   "en": "oven, stove, furnace"
+  },
+  {
+   "id": 3445,
+   "word": "Topf",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 3445,
+   "en": "pot"
+  },
+  {
+   "id": 4099,
+   "word": "Brett",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 4099,
+   "en": "board, plank"
+  },
+  {
+   "id": 4303,
+   "word": "Deckel",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4303,
+   "en": "lid, cover"
+  },
+  {
+   "id": 4329,
+   "word": "Mahlzeit",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4329,
+   "en": "meal"
+  },
+  {
+   "id": 4374,
+   "word": "Dose",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4374,
+   "en": "can, tin"
+  },
+  {
+   "id": 4678,
+   "word": "Herd",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4678,
+   "en": "stove"
+  },
+  {
+   "id": 5027,
+   "word": "Mehl",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 5027,
+   "en": "flour"
+  },
+  {
+   "id": 5111,
+   "word": "Lappen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5111,
+   "en": "rag, cloth"
+  },
+  {
+   "id": 5213,
+   "word": "Pfeffer",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 5213,
+   "en": "pepper"
+  },
+  {
+   "id": 5224,
+   "word": "Schüssel",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5224,
+   "en": "bowl"
+  },
+  {
+   "id": 5395,
+   "word": "Pfanne",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5395,
+   "en": "pan"
+  },
+  {
+   "id": 5492,
+   "word": "Schere",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5492,
+   "en": "scissors"
+  },
+  {
+   "id": 6452,
+   "word": "Teig",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 6452,
+   "en": "dough"
+  },
+  {
+   "id": 6514,
+   "word": "Geschirr",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 6514,
+   "en": "dishes"
+  },
+  {
+   "id": 7384,
+   "word": "Schwamm",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 7384,
+   "en": "sponge"
+  },
+  {
+   "id": 8210,
+   "word": "Mikrowelle",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 8210,
+   "en": "microwave"
+  },
+  {
+   "id": 8858,
+   "word": "Gewürz",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 8858,
+   "en": "spice"
+  },
+  {
+   "id": 9559,
+   "word": "Backofen",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 9559,
+   "en": "oven"
+  },
+  {
+   "id": 11690,
+   "word": "Besteck",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 11690,
+   "en": "cutlery, silverware"
+  },
+  {
+   "id": 11984,
+   "word": "Spülmaschine",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 11984,
+   "en": "dishwasher"
+  },
+  {
+   "id": 12958,
+   "word": "Wasserhahn",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 12958,
+   "en": "tap, faucet"
+  },
+  {
+   "id": 14311,
+   "word": "Spüle",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 14311,
+   "en": "sink (kitchen)"
+  },
+  {
+   "id": "x28",
+   "word": "Soße",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50028,
+   "en": "sauce, gravy",
+   "notInApp": true
+  },
+  {
+   "id": 4517,
+   "word": "Zutat",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 4517,
+   "en": "ingredient"
+  },
+  {
+   "id": 11976,
+   "word": "Sieb",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 11976,
+   "en": "sieve"
+  },
+  {
+   "id": "x62",
+   "word": "Gefrierschrank",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 50062,
+   "en": "freezer",
+   "notInApp": true
+  },
+  {
+   "id": "x63",
+   "word": "Schneidebrett",
+   "article": "das",
+   "gender": "ne",
+   "level": "B1",
+   "rank": 50063,
+   "en": "cutting board",
+   "notInApp": true
+  }
+ ]
+}

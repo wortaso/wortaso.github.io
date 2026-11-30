@@ -1,0 +1,511 @@
+{
+ "slug": "restaurant",
+ "en": "Restaurant and café",
+ "de": "Im Restaurant",
+ "intro": "ordering food and drinks, paying the bill and tipping",
+ "count": 55,
+ "words": [
+  {
+   "id": 122,
+   "word": "Platz",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 122,
+   "en": "place, space, square"
+  },
+  {
+   "id": 182,
+   "word": "Wasser",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 182,
+   "en": "water"
+  },
+  {
+   "id": 653,
+   "word": "Karte",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 653,
+   "en": "map, card, ticket"
+  },
+  {
+   "id": 666,
+   "word": "Kaffee",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 666,
+   "en": "coffee"
+  },
+  {
+   "id": 687,
+   "word": "Tisch",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 687,
+   "en": "table"
+  },
+  {
+   "id": 694,
+   "word": "Bier",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 694,
+   "en": "beer"
+  },
+  {
+   "id": 1036,
+   "word": "Fleisch",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1036,
+   "en": "meat"
+  },
+  {
+   "id": 1091,
+   "word": "Wein",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1091,
+   "en": "wine"
+  },
+  {
+   "id": 1205,
+   "word": "Eis",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1205,
+   "en": "ice, ice cream"
+  },
+  {
+   "id": 1373,
+   "word": "Restaurant",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 1373,
+   "en": "restaurant"
+  },
+  {
+   "id": 1535,
+   "word": "Kuchen",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1535,
+   "en": "cake"
+  },
+  {
+   "id": 1632,
+   "word": "Koch",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1632,
+   "en": "cook (person)"
+  },
+  {
+   "id": 1643,
+   "word": "Tee",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 1643,
+   "en": "tea"
+  },
+  {
+   "id": 1791,
+   "word": "Flasche",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 1791,
+   "en": "bottle"
+  },
+  {
+   "id": 2041,
+   "word": "Fisch",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 2041,
+   "en": "fish"
+  },
+  {
+   "id": 2209,
+   "word": "Pizza",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 2209,
+   "en": "pizza"
+  },
+  {
+   "id": 2483,
+   "word": "Café",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 2483,
+   "en": "cafe, coffee shop"
+  },
+  {
+   "id": 3020,
+   "word": "Toilette",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3020,
+   "en": "toilet, restroom"
+  },
+  {
+   "id": 3193,
+   "word": "Salat",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 3193,
+   "en": "salad, lettuce"
+  },
+  {
+   "id": 3241,
+   "word": "Getränk",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 3241,
+   "en": "drink, beverage"
+  },
+  {
+   "id": 3265,
+   "word": "Teller",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 3265,
+   "en": "plate"
+  },
+  {
+   "id": 3677,
+   "word": "Saft",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 3677,
+   "en": "juice"
+  },
+  {
+   "id": 3868,
+   "word": "Suppe",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 3868,
+   "en": "soup"
+  },
+  {
+   "id": 10073,
+   "word": "Nachtisch",
+   "article": "der",
+   "gender": "m",
+   "level": "A1",
+   "rank": 10073,
+   "en": "dessert"
+  },
+  {
+   "id": 13253,
+   "word": "Kellnerin",
+   "article": "die",
+   "gender": "f",
+   "level": "A1",
+   "rank": 13253,
+   "en": "waitress"
+  },
+  {
+   "id": "x1",
+   "word": "Glas",
+   "article": "das",
+   "gender": "ne",
+   "level": "A1",
+   "rank": 50001,
+   "en": "glass, jar",
+   "notInApp": true
+  },
+  {
+   "id": 701,
+   "word": "Gericht",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 701,
+   "en": "dish (food), court (law)"
+  },
+  {
+   "id": 887,
+   "word": "Gast",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 887,
+   "en": "guest"
+  },
+  {
+   "id": 1167,
+   "word": "Rechnung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 1167,
+   "en": "bill, invoice"
+  },
+  {
+   "id": 3281,
+   "word": "Bestellung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 3281,
+   "en": "order (e.g., goods), reservation"
+  },
+  {
+   "id": 4621,
+   "word": "Pommes",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4621,
+   "en": "fries, chips"
+  },
+  {
+   "id": 4623,
+   "word": "Portion",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 4623,
+   "en": "portion, serving"
+  },
+  {
+   "id": 4776,
+   "word": "Menü",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 4776,
+   "en": "menu"
+  },
+  {
+   "id": 4931,
+   "word": "Kellner",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 4931,
+   "en": "waiter"
+  },
+  {
+   "id": 5017,
+   "word": "Kneipe",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5017,
+   "en": "pub"
+  },
+  {
+   "id": 5434,
+   "word": "Bedienung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 5434,
+   "en": "service, operation (of a device), waitress, waiter"
+  },
+  {
+   "id": 7079,
+   "word": "Vegetarier",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 7079,
+   "en": "vegetarian"
+  },
+  {
+   "id": 7179,
+   "word": "Trinkgeld",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 7179,
+   "en": "tip (gratuity)"
+  },
+  {
+   "id": 8190,
+   "word": "Imbiss",
+   "article": "der",
+   "gender": "m",
+   "level": "A2",
+   "rank": 8190,
+   "en": "snack, snack bar"
+  },
+  {
+   "id": 8547,
+   "word": "Dessert",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 8547,
+   "en": "dessert"
+  },
+  {
+   "id": 9109,
+   "word": "Allergie",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 9109,
+   "en": "allergy"
+  },
+  {
+   "id": 10258,
+   "word": "Speisekarte",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 10258,
+   "en": "menu"
+  },
+  {
+   "id": 10525,
+   "word": "Köchin",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 10525,
+   "en": "female cook"
+  },
+  {
+   "id": 10551,
+   "word": "Reservierung",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 10551,
+   "en": "reservation"
+  },
+  {
+   "id": 11690,
+   "word": "Besteck",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 11690,
+   "en": "cutlery, silverware"
+  },
+  {
+   "id": 14969,
+   "word": "Vorspeise",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 14969,
+   "en": "appetizer"
+  },
+  {
+   "id": 19397,
+   "word": "Serviette",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 19397,
+   "en": "napkin"
+  },
+  {
+   "id": "x29",
+   "word": "Hauptgericht",
+   "article": "das",
+   "gender": "ne",
+   "level": "A2",
+   "rank": 50029,
+   "en": "main course",
+   "notInApp": true
+  },
+  {
+   "id": "x30",
+   "word": "Hauptspeise",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50030,
+   "en": "main course",
+   "notInApp": true
+  },
+  {
+   "id": "x31",
+   "word": "Nachspeise",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50031,
+   "en": "dessert",
+   "notInApp": true
+  },
+  {
+   "id": "x32",
+   "word": "Speise",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50032,
+   "en": "dish, food",
+   "notInApp": true
+  },
+  {
+   "id": "x33",
+   "word": "Getränkekarte",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50033,
+   "en": "drinks menu",
+   "notInApp": true
+  },
+  {
+   "id": "x34",
+   "word": "Bar",
+   "article": "die",
+   "gender": "f",
+   "level": "A2",
+   "rank": 50034,
+   "en": "bar",
+   "notInApp": true
+  },
+  {
+   "id": 1363,
+   "word": "Geschmack",
+   "article": "der",
+   "gender": "m",
+   "level": "B1",
+   "rank": 1363,
+   "en": "taste, flavor"
+  },
+  {
+   "id": 7320,
+   "word": "Beilage",
+   "article": "die",
+   "gender": "f",
+   "level": "B1",
+   "rank": 7320,
+   "en": "side dish"
+  }
+ ]
+}
