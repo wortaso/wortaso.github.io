@@ -16,8 +16,7 @@ const t = useTranslations(lang);
 const navLinks = [
   // Hidden in the desktop menu below lg (the logo links home) to make room.
   { text: t.nav.home, href: getLocalizedPath("/", lang), desktopClass: "hidden lg:inline" },
-  // English-only hub, linked from both languages
-  { text: t.nav.vocabulary, href: "/german-vocabulary/" },
+  { text: t.nav.vocabulary, href: lang === "de" ? "/de/wortschatz/" : "/german-vocabulary/" },
   { text: t.nav.blog, href: getLocalizedPath("/blog/", lang) },
   {
     text: t.nav.cheatsheet,

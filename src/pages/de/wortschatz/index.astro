@@ -1,0 +1,44 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
+import { publishedTopics } from "@/data/topics";
+import { TOPICS_DE, deTopicHref } from "@/data/topics/de";
+
+const names = publishedTopics.map((t) => TOPICS_DE[t.slug].short);
+const metadata = {
+  alternateHref: "/german-vocabulary/",
+  title: "Deutscher Wortschatz nach Themen: Wortlisten mit Artikel",
+  description: `Kostenlose deutsche Wortlisten nach Themen: ${names.slice(0, 5).join(", ")} und mehr. Jedes Wort mit der, die oder das, Niveau A1 bis C1 und englischer Übersetzung.`,
+};
+---
+
+<BaseLayout metadata={metadata}>
+  <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
+    <h1 class="text-3xl font-bold leading-tight tracking-tight mb-6 sm:text-4xl">
+      Deutscher Wortschatz nach Themen
+    </h1>
+    <p class="text-lg text-muted-foreground mb-10">
+      Lerne die Wörter, die du im Alltag wirklich brauchst: im Supermarkt, beim Arzt, bei der
+      Arbeit oder am Telefon mit deinem Vermieter. Jede Liste zeigt der, die oder das, das
+      Niveau (A1 bis C1) und die englische Bedeutung.
+    </p>
+
+    <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        publishedTopics.map((topic) => (
+          <li>
+            <a
+              href={deTopicHref(topic.slug)}
+              class="block h-full rounded-xl border border-border bg-card px-4 py-3.5 transition-colors hover:border-primary hover:bg-muted/50"
+            >
+              <strong class="block text-foreground">{TOPICS_DE[topic.slug].short}</strong>
+              <span class="block text-sm text-muted-foreground">{topic.count} Wörter</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <DownloadBox lang="de" campaign="topic-de-index" />
+  </div>
+</BaseLayout>

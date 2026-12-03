@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import DownloadBox from "@/components/DownloadBox.astro";
+import TopicTable from "@/components/TopicTable.astro";
+import { deTopicHref } from "@/data/topics/de";
 import { publishedTopics, TOPIC_TIPS, type Topic } from "@/data/topics";
 
 export function getStaticPaths() {
@@ -20,10 +22,8 @@ const tip = TOPIC_TIPS[slug];
 const tally = { der: 0, die: 0, das: 0 };
 words.forEach((w) => tally[w.article]++);
 
-const articleClass = { m: "art-der", f: "art-die", pl: "art-die", ne: "art-das" };
-
 const metadata = {
-  switcherHref: "/de/",
+  alternateHref: deTopicHref(slug),
   title,
   description: `${count} German words for ${name}: ${intro}. With der/die/das, level A1 to C1 and English translations. Free list, practice it in the Wortaso app.`,
 };
@@ -61,37 +61,7 @@ const metadata = {
 
     <DownloadBox lang="en" campaign={`topic-${slug}`} />
 
-    <div class="topic-table overflow-x-auto rounded-xl border border-border">
-      <table class="w-full border-collapse text-left">
-        <thead>
-          <tr class="border-b border-border bg-muted/50 text-sm text-muted-foreground">
-            <th scope="col" class="px-3 py-3 font-semibold sm:px-4">Word<span class="sm:hidden"> / English</span></th>
-            <th scope="col" class="hidden px-3 py-3 font-semibold sm:table-cell sm:px-4">English</th>
-            <th scope="col" class="px-3 py-3 font-semibold sm:px-4">Level</th>
-          </tr>
-        </thead>
-        <tbody>
-          {
-            words.map((w) => (
-              <tr class="border-b border-border last:border-b-0 align-top">
-                <td class="px-3 py-2.5 sm:px-4 break-words" lang="de">
-                  <span class={`art ${articleClass[w.gender]}`}>{w.article}</span>{" "}
-                  <strong class="text-foreground">{w.word}</strong>
-                  {w.gender === "pl" && <small class="text-muted-foreground"> (pl.)</small>}
-                  <span class="block text-sm text-muted-foreground sm:hidden" lang="en">{w.en}</span>
-                </td>
-                <td class="hidden px-3 py-2.5 sm:table-cell sm:px-4 text-muted-foreground">{w.en}</td>
-                <td class="px-3 py-2.5 sm:px-4">
-                  <span class="rounded-md bg-muted px-1.5 py-0.5 text-xs font-medium text-muted-foreground">
-                    {w.level}
-                  </span>
-                </td>
-              </tr>
-            ))
-          }
-        </tbody>
-      </table>
-    </div>
+    <TopicTable words={words} lang="en" />
 
     <DownloadBox lang="en" campaign={`topic-${slug}`} />
 
@@ -102,27 +72,3 @@ const metadata = {
     </p>
   </div>
 </BaseLayout>
-
-<style>
-  .art {
-    font-weight: 700;
-  }
-  .art-der {
-    color: #2f6fde;
-  }
-  .art-die {
-    color: #d6457a;
-  }
-  .art-das {
-    color: #b38806;
-  }
-  :global(:root[data-theme="dark"]) .art-der {
-    color: #6f9dff;
-  }
-  :global(:root[data-theme="dark"]) .art-die {
-    color: #f07aa6;
-  }
-  :global(:root[data-theme="dark"]) .art-das {
-    color: #e0b72e;
-  }
-</style>

@@ -1,0 +1,73 @@
+---
+// Word table for the topic pages (/german-vocabulary/<slug>/ and /de/wortschatz/<slug>/).
+import type { TopicWord } from "@/data/topics";
+
+interface Props {
+  words: TopicWord[];
+  lang?: "en" | "de";
+}
+const { words, lang = "en" } = Astro.props;
+
+const labels = {
+  en: { word: "Word", meaning: "English", level: "Level", plural: "pl." },
+  de: { word: "Wort", meaning: "Englisch", level: "Niveau", plural: "Pl." },
+}[lang];
+
+const articleClass = { m: "art-der", f: "art-die", pl: "art-die", ne: "art-das" };
+---
+
+<div class="topic-table overflow-x-auto rounded-xl border border-border">
+  <table class="w-full border-collapse text-left">
+    <thead>
+      <tr class="border-b border-border bg-muted/50 text-sm text-muted-foreground">
+        <th scope="col" class="px-3 py-3 font-semibold sm:px-4">{labels.word}<span class="sm:hidden"> / {labels.meaning}</span></th>
+        <th scope="col" class="hidden px-3 py-3 font-semibold sm:table-cell sm:px-4">{labels.meaning}</th>
+        <th scope="col" class="px-3 py-3 font-semibold sm:px-4">{labels.level}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        words.map((w) => (
+          <tr class="border-b border-border last:border-b-0 align-top">
+            <td class="px-3 py-2.5 sm:px-4 break-words" lang="de">
+              <span class={`art ${articleClass[w.gender]}`}>{w.article}</span>{" "}
+              <strong class="text-foreground">{w.word}</strong>
+              {w.gender === "pl" && <small class="text-muted-foreground"> ({labels.plural})</small>}
+              <span class="block text-sm text-muted-foreground sm:hidden" lang="en">{w.en}</span>
+            </td>
+            <td class="hidden px-3 py-2.5 sm:table-cell sm:px-4 text-muted-foreground" lang="en">{w.en}</td>
+            <td class="px-3 py-2.5 sm:px-4">
+              <span class="rounded-md bg-muted px-1.5 py-0.5 text-xs font-medium text-muted-foreground">
+                {w.level}
+              </span>
+            </td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>
+
+<style is:global>
+  .art {
+    font-weight: 700;
+  }
+  .art-der {
+    color: #2f6fde;
+  }
+  .art-die {
+    color: #d6457a;
+  }
+  .art-das {
+    color: #b38806;
+  }
+  :root[data-theme="dark"] .art-der {
+    color: #6f9dff;
+  }
+  :root[data-theme="dark"] .art-die {
+    color: #f07aa6;
+  }
+  :root[data-theme="dark"] .art-das {
+    color: #e0b72e;
+  }
+</style>
