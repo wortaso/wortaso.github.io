@@ -4,7 +4,7 @@ export const en = {
         tagline: "German Vocabulary App",
         title: "Learn German Words\nThat Actually Stick",
         subtitle: "12,000+ German words with color-coded articles, smart SRS, exam prep lists for DTZ, Einbürgerungstest and Führerschein — built by a learner, for learners.",
-        appStore: "App Store",
+        appStore: "iOS: join the waitlist",
         googlePlay: "Google Play",
     },
     screenshots: {
@@ -98,7 +98,7 @@ export const en = {
         tagline: "Start Today",
         title: "Download Wortaso — It's Free",
         subtitle: "Free to start. No ads. Just progress.",
-        appStore: "Get on App Store",
+        appStore: "iPhone: join the waitlist",
         googlePlay: "Get on Google Play",
     },
     footer: { privacy: "Privacy Policy", terms: "Terms of Use", impressum: "Legal Notice", copyright: "All rights reserved." },

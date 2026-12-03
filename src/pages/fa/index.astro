@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import DownloadBox from "@/components/DownloadBox.astro";
+import FaFont from "@/components/FaFont.astro";
 
 const metadata = {
   title: "Wortaso: اپلیکیشن یادگیری لغات آلمانی با معنی فارسی",
@@ -21,6 +22,7 @@ const features = [
 ---
 
 <BaseLayout metadata={metadata}>
+  <FaFont />
   <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
     <h1 class="text-3xl font-bold leading-tight tracking-tight mb-6 sm:text-5xl">
       لغات آلمانی را با معنی فارسی یاد بگیر
@@ -69,7 +71,7 @@ const features = [
       </div>
       <div>
         <h3 class="mb-1 font-semibold text-foreground">روی چه گوشی‌هایی کار می‌کند؟</h3>
-        <p>روی اندروید از Google Play و روی آیفون از App Store آلمان.</p>
+        <p>روی اندروید از Google Play. نسخه آیفون به‌زودی منتشر می‌شود؛ می‌توانی در لیست انتظار ثبت‌نام کنی تا خبرت کنیم.</p>
       </div>
       <div>
         <h3 class="mb-1 font-semibold text-foreground">برای چه سطحی مناسب است؟</h3>

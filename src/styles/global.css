@@ -73,9 +73,9 @@
 :root[data-theme="dark"] .art-die { color: #f07aa6; }
 :root[data-theme="dark"] .art-das { color: #e0b72e; }
 
-/* Persian pages: system Persian fonts, a little more line height. */
+/* Persian pages: self-hosted Vazirmatn (see FaFont.astro), a little more line height. */
 html[lang="fa"] body {
-  font-family: "Vazirmatn", "Vazir", Tahoma, "Segoe UI", system-ui, sans-serif;
+  font-family: "Vazirmatn Variable", Tahoma, "Segoe UI", system-ui, sans-serif;
   line-height: 1.8;
 }
 html[lang="fa"] [lang="de"],

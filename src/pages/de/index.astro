@@ -69,12 +69,11 @@ const featureIcons = [
         <div
           class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start"
         >
-          <!-- App Store — direct link (live in DE) -->
-          <a
-            href="https://apps.apple.com/app/wortaso/id6473643421"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center justify-center gap-2 rounded-xl bg-black text-white px-8 py-4 text-base font-semibold shadow-md hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200 dark:bg-white dark:text-black"
+          <!-- App Store — iOS waitlist -->
+          <button
+            type="button"
+            data-waitlist
+            class="inline-flex items-center justify-center gap-2 rounded-xl bg-black text-white px-8 py-4 text-base font-semibold shadow-md hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200 dark:bg-white dark:text-black cursor-pointer"
           >
             <svg
               class="w-5 h-5 shrink-0"
@@ -86,7 +85,7 @@ const featureIcons = [
               ></path>
             </svg>
             {t.hero.appStore}
-          </a>
+          </button>
 
           <!-- Google Play -->
           <a
@@ -173,6 +172,5 @@ const featureIcons = [
     appStoreLabel={t.cta.appStore}
     googlePlayLabel={t.cta.googlePlay}
     googlePlayUrl="https://play.google.com/store/apps/details?id=com.wortaso.app&hl=de&referrer=utm_source%3Dwebsite%26utm_medium%3Dhomepage%26utm_campaign%3Dhome-cta-de"
-    appStoreUrl="https://apps.apple.com/app/wortaso/id6473643421"
   />
 </BaseLayout>

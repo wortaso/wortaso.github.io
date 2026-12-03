@@ -6,7 +6,7 @@ export const de: Translations = {
         tagline: "Deutsche Vokabel-App",
         title: "Deutsche Wörter lernen,\ndie wirklich bleiben",
         subtitle: "12.000+ deutsche Wörter mit farbcodierten Artikeln, intelligentem SRS, Prüfungsvorbereitungslisten für DTZ, Einbürgerungstest und Führerschein — von einem Lernenden, für Lernende.",
-        appStore: "App Store",
+        appStore: "iOS: Warteliste",
         googlePlay: "Google Play",
     },
     screenshots: {
@@ -100,7 +100,7 @@ export const de: Translations = {
         tagline: "Jetzt starten",
         title: "Lade Wortaso herunter — kostenlos",
         subtitle: "Kostenlos starten. Keine Werbung. Nur Fortschritt.",
-        appStore: "Im App Store laden",
+        appStore: "iPhone: Warteliste",
         googlePlay: "Bei Google Play laden",
     },
     footer: {

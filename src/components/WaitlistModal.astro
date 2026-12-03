@@ -1,0 +1,150 @@
+---
+// iOS waitlist dialog, included once in BaseLayout. Any element with a
+// data-waitlist attribute opens it (App Store buttons on every page).
+import { getPageLang } from "@/i18n";
+
+const lang = getPageLang(Astro.url);
+const copy = {
+  en: {
+    title: "iOS App — Coming Soon",
+    body: "Join the waitlist and we'll notify you when it launches.",
+    label: "Email address",
+    button: "Notify Me",
+    sending: "Sending...",
+    ok: "You're on the list! We'll email you when the iOS app launches.",
+    error: "Something went wrong. Please try again.",
+    network: "Network error. Please try again.",
+    close: "Close",
+  },
+  de: {
+    title: "iOS-App — bald verfügbar",
+    body: "Trag dich in die Warteliste ein, wir sagen dir Bescheid, sobald die App erscheint.",
+    label: "E-Mail-Adresse",
+    button: "Benachrichtige mich",
+    sending: "Wird gesendet...",
+    ok: "Du stehst auf der Liste! Wir schreiben dir, sobald die iOS-App da ist.",
+    error: "Etwas ist schiefgelaufen. Bitte versuch es noch einmal.",
+    network: "Netzwerkfehler. Bitte versuch es noch einmal.",
+    close: "Schließen",
+  },
+  fa: {
+    title: "نسخه آیفون به‌زودی",
+    body: "ایمیلت را بنویس تا وقتی نسخه iOS منتشر شد خبرت کنیم.",
+    label: "آدرس ایمیل",
+    button: "خبرم کن",
+    sending: "در حال ارسال...",
+    ok: "ثبت شد! وقتی نسخه آیفون منتشر شود برایت ایمیل می‌فرستیم.",
+    error: "مشکلی پیش آمد. لطفاً دوباره امتحان کن.",
+    network: "خطای اتصال. لطفاً دوباره امتحان کن.",
+    close: "بستن",
+  },
+}[lang];
+---
+
+<dialog
+  id="waitlist-modal"
+  data-msgs={JSON.stringify(copy)}
+  class="m-auto rounded-2xl shadow-2xl p-0 w-full max-w-md backdrop:bg-black/50 backdrop:backdrop-blur-sm"
+>
+  <div class="bg-background text-foreground rounded-2xl p-8 relative">
+    <button
+      id="waitlist-close"
+      type="button"
+      aria-label={copy.close}
+      class="absolute top-4 end-4 text-muted-foreground hover:text-foreground transition-colors text-xl leading-none"
+      >&times;</button
+    >
+
+    <div class="mb-6 text-center">
+      <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-black dark:bg-white mb-4">
+        <svg class="w-6 h-6 text-white dark:text-black" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></path>
+        </svg>
+      </div>
+      <h2 class="text-2xl font-bold mb-2">{copy.title}</h2>
+      <p class="text-muted-foreground text-sm">{copy.body}</p>
+    </div>
+
+    <form id="waitlist-form" novalidate>
+      <input type="hidden" name="page" value="" />
+      <div class="mb-4">
+        <label for="waitlist-email" class="block text-sm font-medium mb-1">{copy.label}</label>
+        <input
+          type="email"
+          id="waitlist-email"
+          name="email"
+          required
+          dir="ltr"
+          placeholder="you@example.com"
+          class="block w-full rounded-xl border border-border bg-muted/50 px-4 py-3 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-4 focus:ring-primary/20 focus:border-primary transition-all"
+        />
+      </div>
+      <button
+        type="submit"
+        class="w-full inline-flex items-center justify-center rounded-xl bg-black text-white dark:bg-white dark:text-black px-6 py-3 font-semibold shadow-md hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200"
+      >
+        {copy.button}
+      </button>
+    </form>
+
+    <p id="waitlist-msg" class="mt-4 text-center text-sm hidden"></p>
+  </div>
+</dialog>
+
+<script is:inline>
+  // Bound once; the dialog itself is re-rendered on each page (View Transitions),
+  // so look it up on every event.
+  if (!window.__waitlist_bound) {
+    window.__waitlist_bound = true;
+    const $ = (id) => document.getElementById(id);
+
+    document.addEventListener("click", (e) => {
+      const modal = $("waitlist-modal");
+      if (!modal) return;
+      if (e.target.closest && e.target.closest("[data-waitlist]")) {
+        e.preventDefault();
+        const form = $("waitlist-form");
+        form.classList.remove("hidden");
+        form.reset();
+        form.querySelector("[type=submit]").disabled = false;
+        $("waitlist-msg").classList.add("hidden");
+        modal.showModal();
+      } else if (e.target === modal || (e.target.closest && e.target.closest("#waitlist-close"))) {
+        modal.close();
+      }
+    });
+
+    document.addEventListener("submit", async (e) => {
+      if (e.target.id !== "waitlist-form") return;
+      e.preventDefault();
+      const form = e.target;
+      const msgs = JSON.parse($("waitlist-modal").dataset.msgs);
+      const msg = $("waitlist-msg");
+      const submitBtn = form.querySelector("[type=submit]");
+      const show = (text, ok) => {
+        msg.textContent = text;
+        msg.className = `mt-4 text-center text-sm ${ok ? "text-green-600 dark:text-green-400" : "text-red-600 dark:text-red-400"}`;
+      };
+      form.querySelector("[name=page]").value = location.pathname;
+      submitBtn.disabled = true;
+      submitBtn.textContent = msgs.sending;
+      try {
+        const res = await fetch("https://formspree.io/f/xaqpdvko", {
+          method: "POST",
+          body: new FormData(form),
+          headers: { Accept: "application/json" },
+        });
+        if (res.ok) {
+          form.classList.add("hidden");
+          show(msgs.ok, true);
+        } else {
+          show(msgs.error, false);
+        }
+      } catch {
+        show(msgs.network, false);
+      }
+      submitBtn.disabled = false;
+      submitBtn.textContent = msgs.button;
+    });
+  }
+</script>

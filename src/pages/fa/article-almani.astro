@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import DownloadBox from "@/components/DownloadBox.astro";
+import FaFont from "@/components/FaFont.astro";
 
 const title = "آرتیکل در زبان آلمانی: قوانین der، die و das (با جدول)";
 const metadata = {
@@ -33,6 +34,7 @@ const cls = (a: string) => `art art-${a}`;
 ---
 
 <BaseLayout metadata={metadata}>
+  <FaFont />
   <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
     <p class="mb-4 text-sm text-muted-foreground">
       <a href="/fa/" class="hover:text-foreground hover:underline">Wortaso به فارسی</a>
