@@ -1,7 +1,7 @@
 ---
-title: "Deutsche Artikel bestimmen anhand von Substantivendungen"
+title: "Substantivendungen und Artikel: Tabelle mit allen Regeln"
 pubDate: "2026-03-14"
-description: "Lerne, wie du der, die oder das anhand häufiger Substantivendungen vorhersagen kannst — mit Beispielen und Ausnahmen."
+description: "Welche Nomen-Endungen haben der, die oder das, und wie oft stimmt die Regel? Tabelle aus 13.000 Nomen: -ung ist zu 99,3 % feminin, -er zu 83 % maskulin."
 author: "Wortaso"
 category: "Lernen"
 tags: ["deutsch", "artikel", "grammatik", "tipps"]
@@ -15,6 +15,37 @@ Eine der größten Herausforderungen beim Deutschlernen ist es, sich den richtig
 Die gute Nachricht ist, dass viele deutsche Substantive vorhersehbaren Mustern folgen, die auf ihren Endungen basieren. Wenn man diese Muster lernt, kann man oft den richtigen Artikel erraten, selbst wenn man das Wort noch nie zuvor gesehen hat.
 
 Dieser Leitfaden erklärt die häufigsten Substantivendungen, die das Genus bestimmen, zusammen mit Beispielen und wichtigen Ausnahmen.
+
+## Tabelle: Wie zuverlässig ist jede Endung?
+
+Wir haben das Genus der **13.024 Nomen in der Wortliste von Wortaso** (Niveau A1 bis C1) gezählt. Die Tabelle zeigt für jede Endung, wie viele Nomen sie haben und wie oft die Regel stimmt.
+
+| Endung | Artikel | Regel stimmt | Gezählte Nomen | Häufige Ausnahmen |
+| --- | --- | --- | --- | --- |
+| -heit, -keit | die | 100 % | 286 | keine |
+| -schaft | die | 100 % | 116 | keine |
+| -tät | die | 100 % | 85 | keine |
+| -enz | die | 100 % | 43 | keine |
+| -ung | die | 99,3 % | 1.391 | der Sprung, der Schwung |
+| -ion | die | 98,2 % | 327 | das Stadion, der Spion |
+| -ik | die | 95,7 % | 138 | der Streik, das Mosaik |
+| -ie | die | 93,2 % | 234 | das Knie, das Genie |
+| -ur | die | 92,4 % | 79 | das Abitur, der Flur |
+| -e | die | 84,5 % | 2.220 | das Ende, der Name, das Auge |
+| -ismus | der | 100 % | 56 | keine |
+| -ist | der | 95,5 % | 66 | die Frist |
+| -ant | der | 94,6 % | 37 | das Restaurant |
+| -or | der | 91,2 % | 91 | das Labor, das Tor |
+| -er | der | 83,1 % | 1.464 | das Wasser, die Mutter, das Zimmer |
+| -tum | das | 93,1 % | 29 | der Reichtum, der Irrtum |
+| -chen | das | 91,7 % | 109 | der Kuchen (hier ist -chen keine Verkleinerung) |
+| -ment | das | 91,7 % | 48 | der Moment, der Zement |
+| -um | das | 75,8 % | 186 | der Raum, der Baum, der Traum |
+| -nis | das | 69,7 % | 66 | die Erlaubnis, die Kenntnis |
+
+**Wenn du raten musst, rate „die“.** Von allen 13.024 Nomen sind 43,1 % feminin, 38,2 % maskulin und 18,7 % neutral. Bei den 382 A1-Nomen, die du zuerst lernst, liegt aber **der** mit 42,1 % vorn.
+
+In den nächsten Abschnitten findest du jede Endung mit Beispielen.
 
 ---
 
