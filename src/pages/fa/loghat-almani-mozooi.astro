@@ -1,0 +1,72 @@
+---
+// Persian topic hub: links every published Persian topic page and the level lists.
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
+import FaFont from "@/components/FaFont.astro";
+import { publishedTopics } from "@/data/topics";
+import { TOPICS_FA, faTopicHref } from "@/data/topics/fa";
+import { LEVELS, levelHref } from "@/data/levels";
+
+const fmt = (n: number) => n.toLocaleString("fa-IR");
+const metadata = {
+  title: "لغات آلمانی موضوعی با آرتیکل و معنی فارسی",
+  description:
+    "فهرست رایگان لغات آلمانی بر اساس موضوع: سوپرمارکت، مطب دکتر، خانه و اجاره، کار، ادارات، رانندگی و موضوع‌های دیگر. هر لغت با آرتیکل der، die یا das، سطح و معنی فارسی.",
+  switcherHref: "/",
+};
+---
+
+<BaseLayout metadata={metadata}>
+  <FaFont />
+  <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
+    <p class="mb-4 text-sm text-muted-foreground">
+      <a href="/fa/" class="hover:text-foreground hover:underline">Wortaso به فارسی</a>
+      <span aria-hidden="true"> › </span>لغات موضوعی
+    </p>
+
+    <h1 class="text-3xl font-bold leading-tight tracking-tight mb-6 sm:text-4xl">
+      لغات آلمانی موضوعی با آرتیکل و معنی فارسی
+    </h1>
+    <p class="text-lg text-muted-foreground mb-10">
+      لغاتی را یاد بگیر که در زندگی روزمره در آلمان واقعاً لازم داری: در سوپرمارکت، پیش دکتر، سر
+      کار یا وقتی با صاحبخانه‌ات حرف می‌زنی. در هر فهرست کنار هر لغت آرتیکل der، die یا das، سطح
+      (A1 تا C1) و معنی فارسی آمده است.
+    </p>
+
+    <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        publishedTopics.map((topic) => (
+          <li>
+            <a
+              href={faTopicHref(topic.slug)}
+              class="block h-full rounded-xl border border-border bg-card px-4 py-3.5 transition-colors hover:border-primary hover:bg-muted/50"
+            >
+              <strong class="block text-foreground">{TOPICS_FA[topic.slug].short}</strong>
+              <span class="block text-sm text-muted-foreground">
+                <span lang="de" dir="ltr">{topic.de}</span> · {fmt(topic.count)} لغت
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h2 class="mt-12 mb-4 text-2xl font-bold tracking-tight">لغات آلمانی بر اساس سطح</h2>
+    <ul class="mb-4 flex flex-wrap gap-3">
+      {
+        LEVELS.map((l) => (
+          <li>
+            <a
+              href={levelHref.fa(l)}
+              class="block rounded-xl border border-border bg-card px-4 py-2.5 font-semibold text-foreground transition-colors hover:border-primary hover:bg-muted/50"
+            >
+              لغات {l.toUpperCase()}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <DownloadBox lang="fa" campaign="fa-topic-index" />
+  </div>
+</BaseLayout>

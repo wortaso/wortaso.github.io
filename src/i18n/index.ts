@@ -37,6 +37,6 @@ export function getPageLang(url: URL): PageLang {
 }
 
 export const fa = {
-    nav: { home: "خانه", a1: "لغات A1", articles: "آرتیکل‌ها", download: "دانلود" },
+    nav: { home: "خانه", topics: "لغات موضوعی", a1: "لغات A1", a2: "لغات A2", b1: "لغات B1", articles: "آرتیکل‌ها", download: "دانلود" },
     footer: { privacy: "حریم خصوصی", terms: "شرایط استفاده", impressum: "اطلاعات حقوقی", copyright: "تمامی حقوق محفوظ است." },
 };

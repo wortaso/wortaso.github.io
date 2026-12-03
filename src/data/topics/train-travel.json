@@ -12,7 +12,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 122,
-   "en": "place, space, square"
+   "en": "place, space, square",
+   "fa": "مکان"
   },
   {
    "id": 190,
@@ -21,7 +22,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 190,
-   "en": "car"
+   "en": "car",
+   "fa": "ماشین"
   },
   {
    "id": 390,
@@ -30,7 +32,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 390,
-   "en": "train, railway, path"
+   "en": "train, railway, path",
+   "fa": "راه‌آهن"
   },
   {
    "id": 501,
@@ -39,7 +42,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 501,
-   "en": "room"
+   "en": "room",
+   "fa": "اتاق"
   },
   {
    "id": 572,
@@ -48,7 +52,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 572,
-   "en": "hotel"
+   "en": "hotel",
+   "fa": "هتل"
   },
   {
    "id": 575,
@@ -57,7 +62,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 575,
-   "en": "train"
+   "en": "train",
+   "fa": "قطار"
   },
   {
    "id": 653,
@@ -66,7 +72,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 653,
-   "en": "map, card, ticket"
+   "en": "map, card, ticket",
+   "fa": "نقشه"
   },
   {
    "id": 831,
@@ -75,7 +82,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 831,
-   "en": "airport"
+   "en": "airport",
+   "fa": "فرودگاه"
   },
   {
    "id": 905,
@@ -84,7 +92,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 905,
-   "en": "bus"
+   "en": "bus",
+   "fa": "اتوبوس"
   },
   {
    "id": 1006,
@@ -93,7 +102,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1006,
-   "en": "train station"
+   "en": "train station",
+   "fa": "ایستگاه قطار"
   },
   {
    "id": 1523,
@@ -102,7 +112,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1523,
-   "en": "bicycle"
+   "en": "bicycle",
+   "fa": "دوچرخه"
   },
   {
    "id": 1588,
@@ -111,7 +122,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1588,
-   "en": "airplane"
+   "en": "airplane",
+   "fa": "هواپیما"
   },
   {
    "id": 2698,
@@ -120,7 +132,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2698,
-   "en": "suitcase"
+   "en": "suitcase",
+   "fa": "چمدان"
   },
   {
    "id": 2910,
@@ -129,7 +142,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2910,
-   "en": "taxi"
+   "en": "taxi",
+   "fa": "تاکسی"
   },
   {
    "id": 3837,
@@ -138,7 +152,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3837,
-   "en": "bus stop"
+   "en": "bus stop",
+   "fa": "ایستگاه اتوبوس"
   },
   {
    "id": "x5",
@@ -148,7 +163,8 @@
    "level": "A1",
    "rank": 50005,
    "en": "passport",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "پاسپورت"
   },
   {
    "id": "x19",
@@ -158,7 +174,8 @@
    "level": "A1",
    "rank": 50019,
    "en": "subway, underground",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "مترو"
   },
   {
    "id": "x20",
@@ -168,7 +185,8 @@
    "level": "A1",
    "rank": 50020,
    "en": "tram",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "تراموا"
   },
   {
    "id": 244,
@@ -177,7 +195,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 244,
-   "en": "direction"
+   "en": "direction",
+   "fa": "جهت"
   },
   {
    "id": 587,
@@ -186,7 +205,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 587,
-   "en": "journey, trip"
+   "en": "journey, trip",
+   "fa": "سفر"
   },
   {
    "id": 640,
@@ -195,7 +215,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 640,
-   "en": "border, limit"
+   "en": "border, limit",
+   "fa": "مرز"
   },
   {
    "id": 689,
@@ -204,7 +225,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 689,
-   "en": "vacation"
+   "en": "vacation",
+   "fa": "تعطیلات"
   },
   {
    "id": 759,
@@ -213,7 +235,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 759,
-   "en": "control, check"
+   "en": "control, check",
+   "fa": "کنترل"
   },
   {
    "id": 922,
@@ -222,7 +245,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 922,
-   "en": "journey, ride, trip"
+   "en": "journey, ride, trip",
+   "fa": "سفر"
   },
   {
    "id": 1491,
@@ -231,7 +255,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1491,
-   "en": "flight"
+   "en": "flight",
+   "fa": "پرواز"
   },
   {
    "id": 2307,
@@ -240,7 +265,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 2307,
-   "en": "ticket"
+   "en": "ticket",
+   "fa": "بلیط"
   },
   {
    "id": 2473,
@@ -249,7 +275,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2473,
-   "en": "Arrival"
+   "en": "Arrival",
+   "fa": "ورود"
   },
   {
    "id": 2643,
@@ -258,7 +285,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2643,
-   "en": "main station"
+   "en": "main station",
+   "fa": "ایستگاه مرکزی"
   },
   {
    "id": 3321,
@@ -267,7 +295,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3321,
-   "en": "departure"
+   "en": "departure",
+   "fa": "حرکت"
   },
   {
    "id": 3332,
@@ -276,7 +305,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3332,
-   "en": "excursion"
+   "en": "excursion",
+   "fa": "افشاگری"
   },
   {
    "id": 3353,
@@ -285,7 +315,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 3353,
-   "en": "luggage, baggage"
+   "en": "luggage, baggage",
+   "fa": "چمدان"
   },
   {
    "id": 3615,
@@ -294,7 +325,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3615,
-   "en": "backpack"
+   "en": "backpack",
+   "fa": "کوله‌پشتی"
   },
   {
    "id": 3949,
@@ -303,7 +335,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3949,
-   "en": "delay"
+   "en": "delay",
+   "fa": "تأخیر"
   },
   {
    "id": 4827,
@@ -312,7 +345,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4827,
-   "en": "vending machine, automaton"
+   "en": "vending machine, automaton",
+   "fa": "دستگاه فروش خودکار"
   },
   {
    "id": 4849,
@@ -321,7 +355,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 4849,
-   "en": "track, platform (train)"
+   "en": "track, platform (train)",
+   "fa": "مسیر"
   },
   {
    "id": 4956,
@@ -330,7 +365,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4956,
-   "en": "switch, counter (e.g., at a bank)"
+   "en": "switch, counter (e.g., at a bank)",
+   "fa": "سوئیچ"
   },
   {
    "id": 6802,
@@ -339,7 +375,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 6802,
-   "en": "platform (train)"
+   "en": "platform (train)",
+   "fa": "پلتفرم"
   },
   {
    "id": 7117,
@@ -348,7 +385,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 7117,
-   "en": "timetable, schedule"
+   "en": "timetable, schedule",
+   "fa": "برنامه زمانی"
   },
   {
    "id": 8232,
@@ -357,7 +395,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 8232,
-   "en": "seat"
+   "en": "seat",
+   "fa": "نشیمنگاه"
   },
   {
    "id": 8396,
@@ -366,7 +405,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 8396,
-   "en": "departure"
+   "en": "departure",
+   "fa": "حرکت"
   },
   {
    "id": 10184,
@@ -375,7 +415,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 10184,
-   "en": "ticket (for travel)"
+   "en": "ticket (for travel)",
+   "fa": "بلیط"
   },
   {
    "id": 10551,
@@ -384,7 +425,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 10551,
-   "en": "reservation"
+   "en": "reservation",
+   "fa": "رزرو"
   },
   {
    "id": 13522,
@@ -393,7 +435,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 13522,
-   "en": "city map"
+   "en": "city map",
+   "fa": "نقشهٔ شهر"
   },
   {
    "id": 18413,
@@ -402,7 +445,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 18413,
-   "en": "ticket, fare ticket"
+   "en": "ticket, fare ticket",
+   "fa": "بلیط"
   },
   {
    "id": "x84",
@@ -412,7 +456,8 @@
    "level": "A2",
    "rank": 50084,
    "en": "car; train carriage",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "ماشین؛ واگن"
   },
   {
    "id": 973,
@@ -421,7 +466,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 973,
-   "en": "distance"
+   "en": "distance",
+   "fa": "مسیر"
   },
   {
    "id": 3499,
@@ -430,7 +476,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3499,
-   "en": "accommodation"
+   "en": "accommodation",
+   "fa": "اسکان"
   },
   {
    "id": 9223,
@@ -439,7 +486,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 9223,
-   "en": "transfer, change (e.g., trains)"
+   "en": "transfer, change (e.g., trains)",
+   "fa": "تغییر"
   },
   {
    "id": 10808,
@@ -448,7 +496,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 10808,
-   "en": "announcement"
+   "en": "announcement",
+   "fa": "اعلامیه"
   },
   {
    "id": 11622,
@@ -457,7 +506,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 11622,
-   "en": "conductor (train, bus)"
+   "en": "conductor (train, bus)",
+   "fa": "رهبر ارکستر"
   },
   {
    "id": 844,
@@ -466,7 +516,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 844,
-   "en": "connection, annexation"
+   "en": "connection, annexation",
+   "fa": "اتصال"
   },
   {
    "id": 4292,
@@ -475,7 +526,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 4292,
-   "en": "failure, outage"
+   "en": "failure, outage",
+   "fa": "شکست"
   }
  ]
 }

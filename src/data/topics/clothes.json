@@ -12,7 +12,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 296,
-   "en": "price, prize"
+   "en": "price, prize",
+   "fa": "قیمت"
   },
   {
    "id": 883,
@@ -21,7 +22,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 883,
-   "en": "color"
+   "en": "color",
+   "fa": "رنگ"
   },
   {
    "id": 962,
@@ -30,7 +32,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 962,
-   "en": "shop, business"
+   "en": "shop, business",
+   "fa": "فروشگاه"
   },
   {
    "id": 1144,
@@ -39,7 +42,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1144,
-   "en": "shoe"
+   "en": "shoe",
+   "fa": "کفش"
   },
   {
    "id": 1243,
@@ -48,7 +52,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1243,
-   "en": "skirt"
+   "en": "skirt",
+   "fa": "دامن"
   },
   {
    "id": 1407,
@@ -57,7 +62,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1407,
-   "en": "bag"
+   "en": "bag",
+   "fa": "کیف"
   },
   {
    "id": 1671,
@@ -66,7 +72,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1671,
-   "en": "trousers, pants"
+   "en": "trousers, pants",
+   "fa": "شلوار"
   },
   {
    "id": 1861,
@@ -75,7 +82,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1861,
-   "en": "hat"
+   "en": "hat",
+   "fa": "کلاه"
   },
   {
    "id": 2203,
@@ -84,7 +92,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2203,
-   "en": "dress"
+   "en": "dress",
+   "fa": "لباس"
   },
   {
    "id": 2447,
@@ -93,7 +102,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2447,
-   "en": "jacket"
+   "en": "jacket",
+   "fa": "ژاکت"
   },
   {
    "id": 3438,
@@ -102,7 +112,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3438,
-   "en": "sock"
+   "en": "sock",
+   "fa": "جوراب"
   },
   {
    "id": 3593,
@@ -111,7 +122,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 3593,
-   "en": "shirt"
+   "en": "shirt",
+   "fa": "پیراهن"
   },
   {
    "id": 4778,
@@ -120,7 +132,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 4778,
-   "en": "cap"
+   "en": "cap",
+   "fa": "کلاه"
   },
   {
    "id": 5961,
@@ -129,7 +142,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 5961,
-   "en": "sweater, pullover"
+   "en": "sweater, pullover",
+   "fa": "ژاکت بافتنی"
   },
   {
    "id": 8041,
@@ -138,7 +152,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 8041,
-   "en": "blouse"
+   "en": "blouse",
+   "fa": "بلوز"
   },
   {
    "id": 8787,
@@ -147,7 +162,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 8787,
-   "en": "saleswoman"
+   "en": "saleswoman",
+   "fa": "فروشنده"
   },
   {
    "id": "x4",
@@ -157,7 +173,8 @@
    "level": "A1",
    "rank": 50004,
    "en": "size",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "اندازه، سایز"
   },
   {
    "id": 520,
@@ -166,7 +183,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 520,
-   "en": "customer"
+   "en": "customer",
+   "fa": "مشتری"
   },
   {
    "id": 527,
@@ -175,7 +193,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 527,
-   "en": "offer"
+   "en": "offer",
+   "fa": "پیشنهاد"
   },
   {
    "id": 1595,
@@ -184,7 +203,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1595,
-   "en": "clothing, clothes"
+   "en": "clothing, clothes",
+   "fa": "لباس"
   },
   {
    "id": 1640,
@@ -193,7 +213,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1640,
-   "en": "fabric, material, subject matter"
+   "en": "fabric, material, subject matter",
+   "fa": "پارچه"
   },
   {
    "id": 1865,
@@ -202,7 +223,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1865,
-   "en": "fashion"
+   "en": "fashion",
+   "fa": "مد"
   },
   {
    "id": 2286,
@@ -211,7 +233,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2286,
-   "en": "cash register"
+   "en": "cash register",
+   "fa": "تسویه‌حساب"
   },
   {
    "id": 2969,
@@ -220,7 +243,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2969,
-   "en": "salesperson"
+   "en": "salesperson",
+   "fa": "فروشنده"
   },
   {
    "id": 3181,
@@ -229,7 +253,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3181,
-   "en": "jeans"
+   "en": "jeans",
+   "fa": "شلوار جین"
   },
   {
    "id": 3430,
@@ -238,7 +263,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3430,
-   "en": "discount"
+   "en": "discount",
+   "fa": "تخفیف"
   },
   {
    "id": 3543,
@@ -247,7 +273,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3543,
-   "en": "coat"
+   "en": "coat",
+   "fa": "پالتو"
   },
   {
    "id": 3755,
@@ -256,7 +283,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3755,
-   "en": "suit"
+   "en": "suit",
+   "fa": "مناسب، شایسته، لایق، سزاوار"
   },
   {
    "id": 4212,
@@ -265,7 +293,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4212,
-   "en": "boot"
+   "en": "boot",
+   "fa": "بوت‌ها"
   },
   {
    "id": 4319,
@@ -274,7 +303,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4319,
-   "en": "belt"
+   "en": "belt",
+   "fa": "کمربند"
   },
   {
    "id": 5637,
@@ -283,7 +313,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 5637,
-   "en": "glove"
+   "en": "glove",
+   "fa": "دستکش"
   },
   {
    "id": 5771,
@@ -292,7 +323,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5771,
-   "en": "underwear"
+   "en": "underwear",
+   "fa": "لباس زیر"
   },
   {
    "id": 6059,
@@ -301,7 +333,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 6059,
-   "en": "scarf"
+   "en": "scarf",
+   "fa": "شال"
   },
   {
    "id": 8438,
@@ -310,7 +343,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 8438,
-   "en": "department store"
+   "en": "department store",
+   "fa": "خُرده‌فروشی بزرگ"
   },
   {
    "id": 9490,
@@ -319,7 +353,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 9490,
-   "en": "receipt"
+   "en": "receipt",
+   "fa": "رسید"
   },
   {
    "id": 9803,
@@ -328,7 +363,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 9803,
-   "en": "shop window"
+   "en": "shop window",
+   "fa": "ویترین فروشگاه"
   },
   {
    "id": "x25",
@@ -338,7 +374,8 @@
    "level": "A2",
    "rank": 50025,
    "en": "receipt",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "رسید خرید"
   },
   {
    "id": "x35",
@@ -348,7 +385,8 @@
    "level": "A2",
    "rank": 50035,
    "en": "shop, store",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "مغازه"
   },
   {
    "id": "x36",
@@ -358,7 +396,8 @@
    "level": "A2",
    "rank": 50036,
    "en": "changing room, fitting room",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "اتاق پرو، رختکن"
   },
   {
    "id": 4853,
@@ -367,7 +406,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 4853,
-   "en": "cabin, cubicle, changing room"
+   "en": "cabin, cubicle, changing room",
+   "fa": "کابین"
   },
   {
    "id": 20008,
@@ -376,7 +416,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 20008,
-   "en": "exchange"
+   "en": "exchange",
+   "fa": "تبادل"
   }
  ]
 }

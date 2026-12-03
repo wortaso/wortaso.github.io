@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import DownloadBox from "@/components/DownloadBox.astro";
 import { publishedTopics } from "@/data/topics";
+import { LEVELS, levelWords, levelTotals, levelHref } from "@/data/levels";
 import { TOPICS_DE, deTopicHref } from "@/data/topics/de";
 
 const names = publishedTopics.map((t) => TOPICS_DE[t.slug].short);
@@ -33,6 +34,27 @@ const metadata = {
             >
               <strong class="block text-foreground">{TOPICS_DE[topic.slug].short}</strong>
               <span class="block text-sm text-muted-foreground">{topic.count} Wörter</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h2 class="mt-12 mb-4 text-2xl font-bold tracking-tight">Wortschatz nach Niveau</h2>
+    <ul class="grid gap-3 sm:grid-cols-3">
+      {
+        LEVELS.map((l) => (
+          <li>
+            <a
+              href={levelHref.de(l)}
+              class="block h-full rounded-xl border border-border bg-card px-4 py-3.5 transition-colors hover:border-primary hover:bg-muted/50"
+            >
+              <strong class="block text-foreground">Wortschatz {l.toUpperCase()}</strong>
+              <span class="block text-sm text-muted-foreground">
+                {levelWords[l].length < levelTotals[l]
+                  ? `${levelWords[l].length.toLocaleString("de-DE")} häufigste Nomen`
+                  : `${levelWords[l].length.toLocaleString("de-DE")} Nomen`}
+              </span>
             </a>
           </li>
         ))

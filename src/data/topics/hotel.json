@@ -12,7 +12,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 161,
-   "en": "night"
+   "en": "night",
+   "fa": "شب"
   },
   {
    "id": 296,
@@ -21,7 +22,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 296,
-   "en": "price, prize"
+   "en": "price, prize",
+   "fa": "قیمت"
   },
   {
    "id": 368,
@@ -30,7 +32,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 368,
-   "en": "bath, bathroom"
+   "en": "bath, bathroom",
+   "fa": "حمام"
   },
   {
    "id": 501,
@@ -39,7 +42,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 501,
-   "en": "room"
+   "en": "room",
+   "fa": "اتاق"
   },
   {
    "id": 528,
@@ -48,7 +52,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 528,
-   "en": "bed"
+   "en": "bed",
+   "fa": "تختخواب"
   },
   {
    "id": 572,
@@ -57,7 +62,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 572,
-   "en": "hotel"
+   "en": "hotel",
+   "fa": "هتل"
   },
   {
    "id": 653,
@@ -66,7 +72,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 653,
-   "en": "map, card, ticket"
+   "en": "map, card, ticket",
+   "fa": "نقشه"
   },
   {
    "id": 1453,
@@ -75,7 +82,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1453,
-   "en": "breakfast"
+   "en": "breakfast",
+   "fa": "صبحانه"
   },
   {
    "id": 1771,
@@ -84,7 +92,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1771,
-   "en": "key"
+   "en": "key",
+   "fa": "کلید"
   },
   {
    "id": 1967,
@@ -93,7 +102,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1967,
-   "en": "blanket"
+   "en": "blanket",
+   "fa": "پتو"
   },
   {
    "id": 2535,
@@ -102,7 +112,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2535,
-   "en": "shower"
+   "en": "shower",
+   "fa": "دوش"
   },
   {
    "id": 2698,
@@ -111,7 +122,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2698,
-   "en": "suitcase"
+   "en": "suitcase",
+   "fa": "چمدان"
   },
   {
    "id": 4120,
@@ -120,7 +132,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 4120,
-   "en": "pillow"
+   "en": "pillow",
+   "fa": "کوسن"
   },
   {
    "id": 5723,
@@ -129,7 +142,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 5723,
-   "en": "towel"
+   "en": "towel",
+   "fa": "حوله"
   },
   {
    "id": 887,
@@ -138,7 +152,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 887,
-   "en": "guest"
+   "en": "guest",
+   "fa": "مهمان"
   },
   {
    "id": 1167,
@@ -147,7 +162,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1167,
-   "en": "bill, invoice"
+   "en": "bill, invoice",
+   "fa": "فاکتور"
   },
   {
    "id": 1169,
@@ -156,7 +172,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1169,
-   "en": "service"
+   "en": "service",
+   "fa": "خدمات"
   },
   {
    "id": 3353,
@@ -165,7 +182,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 3353,
-   "en": "luggage, baggage"
+   "en": "luggage, baggage",
+   "fa": "چمدان"
   },
   {
    "id": 3717,
@@ -174,7 +192,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3717,
-   "en": "heating"
+   "en": "heating",
+   "fa": "گرمایش"
   },
   {
    "id": 4028,
@@ -183,7 +202,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4028,
-   "en": "ID card, identification"
+   "en": "ID card, identification",
+   "fa": "کارت شناسایی"
   },
   {
    "id": 4499,
@@ -192,7 +212,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4499,
-   "en": "reception"
+   "en": "reception",
+   "fa": "پذیرش"
   },
   {
    "id": 4822,
@@ -201,7 +222,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4822,
-   "en": "elevator, lift"
+   "en": "elevator, lift",
+   "fa": "بالابر"
   },
   {
    "id": 5179,
@@ -210,7 +232,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5179,
-   "en": "floor, story (of a building)"
+   "en": "floor, story (of a building)",
+   "fa": "کف"
   },
   {
    "id": 5556,
@@ -219,7 +242,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5556,
-   "en": "air conditioning"
+   "en": "air conditioning",
+   "fa": "تهویه مطبوع"
   },
   {
    "id": 9240,
@@ -228,7 +252,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 9240,
-   "en": "overnight stay"
+   "en": "overnight stay",
+   "fa": "اقامت شبانه"
   },
   {
    "id": 10551,
@@ -237,7 +262,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 10551,
-   "en": "reservation"
+   "en": "reservation",
+   "fa": "رزرو"
   },
   {
    "id": 17129,
@@ -246,7 +272,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 17129,
-   "en": "single room"
+   "en": "single room",
+   "fa": "اتاق یک‌نفره"
   },
   {
    "id": 17379,
@@ -255,7 +282,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 17379,
-   "en": "double room"
+   "en": "double room",
+   "fa": "اتاق دو نفره"
   },
   {
    "id": 1916,
@@ -264,7 +292,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1916,
-   "en": "view, prospect"
+   "en": "view, prospect",
+   "fa": "مشاهده"
   },
   {
    "id": 2358,
@@ -273,7 +302,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2358,
-   "en": "reception, receipt"
+   "en": "reception, receipt",
+   "fa": "پذیرش"
   },
   {
    "id": 2428,
@@ -282,7 +312,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2428,
-   "en": "stay"
+   "en": "stay",
+   "fa": "بمان"
   },
   {
    "id": 2678,
@@ -291,7 +322,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 2678,
-   "en": "complaint"
+   "en": "complaint",
+   "fa": "شکایت"
   },
   {
    "id": 3499,
@@ -300,7 +332,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3499,
-   "en": "accommodation"
+   "en": "accommodation",
+   "fa": "اسکان"
   },
   {
    "id": 4128,
@@ -309,7 +342,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 4128,
-   "en": "guesthouse"
+   "en": "guesthouse",
+   "fa": "خانه مهمان"
   },
   {
    "id": 11158,
@@ -318,7 +352,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 11158,
-   "en": "booking, reservation"
+   "en": "booking, reservation",
+   "fa": "رزرو"
   }
  ]
 }

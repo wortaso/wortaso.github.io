@@ -1,0 +1,145 @@
+---
+// Persian level list pages: /fa/loghat-almani-<level>/ (A1, A2, B1).
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
+import FaFont from "@/components/FaFont.astro";
+import LevelTable from "@/components/LevelTable.astro";
+import {
+  LEVELS,
+  levelWords,
+  levelTotals,
+  levelHref,
+  articleTally,
+  type Level,
+} from "@/data/levels";
+
+interface Props {
+  level: Level;
+}
+const { level } = Astro.props;
+
+const words = levelWords[level];
+const count = words.length;
+const total = levelTotals[level];
+const partial = count < total;
+const L = level.toUpperCase();
+const tally = articleTally(words);
+const fmt = (n: number) => n.toLocaleString("fa-IR");
+
+const title = partial
+  ? `${fmt(count)} لغت پرکاربرد آلمانی سطح ${L} با آرتیکل و معنی فارسی`
+  : `لغات آلمانی سطح ${L} با آرتیکل و معنی فارسی (${fmt(count)} لغت)`;
+
+const description = partial
+  ? `${fmt(count)} اسم پرکاربرد آلمانی سطح ${L}، هر کدام با آرتیکل der، die یا das، معنی فارسی و انگلیسی. به ترتیب کاربرد، رایگان و قابل چاپ.`
+  : `${fmt(count)} اسم آلمانی سطح ${L}، هر کدام با آرتیکل der، die یا das، معنی فارسی و انگلیسی. به ترتیب کاربرد، رایگان و قابل چاپ.`;
+
+const about: Record<Level, string> = {
+  a1: "A1 اولین سطح چارچوب مشترک اروپایی زبان (CEFR) است. در این سطح باید بتوانی خودت را معرفی کنی، خرید کنی، ساعت و قیمت را بفهمی و جمله‌های ساده روزمره را بگویی. آزمون‌هایی مثل Start Deutsch 1 گوته و telc Deutsch A1 همین سطح را می‌سنجند و برای ویزای پیوست خانواده هم معمولاً مدرک A1 لازم است.",
+  a2: "در سطح A2 از پس کارهای روزمره برمی‌آیی: درباره کار، خانواده و خانه‌ات حرف می‌زنی، وقت می‌گیری و اطلاعیه‌ها و نامه‌های کوتاه را می‌فهمی. آزمون‌های Goethe-Zertifikat A2 و telc Deutsch A2 این سطح را می‌سنجند. در آزمون DTZ که در پایان دوره ادغام (Integrationskurs) برگزار می‌شود، A2 نتیجه پایین‌تر قبولی است.",
+  b1: "B1 سطح استفاده مستقل از زبان است: وقتی کسی واضح درباره کار، مدرسه یا اوقات فراغت حرف می‌زند، نکته‌های اصلی را می‌فهمی، در بیشتر موقعیت‌های سفر از پس کارهایت برمی‌آیی و می‌توانی متن‌های ساده و پیوسته بنویسی. برای گرفتن تابعیت آلمان و در بیشتر موارد برای اقامت دائم (Niederlassungserlaubnis) مدرک B1 لازم است. آزمون DTZ، Goethe-Zertifikat B1 و telc Deutsch B1 این سطح را می‌سنجند.",
+};
+
+const metadata = { title, description, switcherHref: "/" };
+---
+
+<BaseLayout metadata={metadata}>
+  <FaFont />
+  <div class="fa-page mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
+    <p class="no-print mb-4 text-sm text-muted-foreground">
+      <a href="/fa/" class="hover:text-foreground hover:underline">Wortaso به فارسی</a>
+      <span aria-hidden="true"> › </span>لغات {L}
+    </p>
+
+    <h1 class="text-3xl font-bold leading-tight tracking-tight mb-6 sm:text-4xl">{title}</h1>
+
+    <p class="text-lg text-muted-foreground mb-4">
+      {
+        partial
+          ? `این فهرست ${fmt(count)} اسم پرکاربرد از میان ${fmt(total)} اسم سطح ${L} در اپلیکیشن Wortaso است.`
+          : `این فهرست ${fmt(count)} اسم آلمانی سطح ${L} در اپلیکیشن Wortaso است.`
+      }
+      کنار هر لغت آرتیکلش با رنگ آمده و بعد معنی فارسی و انگلیسی آن. لغات به ترتیب کاربرد مرتب
+      شده‌اند، یعنی پرکاربردترین‌ها اول آمده‌اند. در این فهرست {fmt(tally.der)} لغت
+      <span class="art art-der" lang="de">der</span>، {fmt(tally.die)} لغت
+      <span class="art art-die" lang="de">die</span> و {fmt(tally.das)} لغت
+      <span class="art art-das" lang="de">das</span> دارند.
+    </p>
+
+    <p class="no-print mb-4 rounded-xl border border-border bg-muted/50 px-5 py-4 text-base text-muted-foreground">
+      <strong class="text-foreground">نکته:</strong> در آلمانی آرتیکل هر اسم را باید همراه خودش
+      حفظ کنی، یعنی <span lang="de" dir="ltr">der Tag</span> و نه فقط
+      <span lang="de" dir="ltr">Tag</span>. خیلی از آرتیکل‌ها را هم می‌شود از روی پسوند حدس زد؛
+      قانون‌ها را در <a href="/fa/article-almani/" class="text-primary hover:underline"
+        >راهنمای آرتیکل در زبان آلمانی</a
+      > ببین.
+    </p>
+
+    <div class="no-print mb-6 flex flex-wrap items-center gap-2 text-sm">
+      <span class="text-muted-foreground">سطح‌های دیگر:</span>
+      {
+        LEVELS.map((l) =>
+          l === level ? (
+            <span class="rounded-md bg-primary px-2.5 py-1 font-semibold text-white" aria-current="page">
+              {l.toUpperCase()}
+            </span>
+          ) : (
+            <a
+              href={levelHref.fa(l)}
+              class="rounded-md border border-border px-2.5 py-1 font-semibold text-foreground hover:border-primary hover:text-primary"
+            >
+              {l.toUpperCase()}
+            </a>
+          ),
+        )
+      }
+      <button
+        type="button"
+        onclick="window.print()"
+        class="ms-auto rounded-md border border-border px-3 py-1 font-medium text-foreground hover:border-primary hover:text-primary cursor-pointer"
+      >
+        چاپ فهرست
+      </button>
+    </div>
+
+    <DownloadBox lang="fa" campaign={`fa-${level}`} />
+
+    <LevelTable words={words} lang="fa" />
+
+    <p class="hidden print:block mt-4 text-sm">
+      فهرست لغات از wortaso.app. این لغات را با مرور هوشمند در اپلیکیشن رایگان Wortaso (اندروید) تمرین کن.
+    </p>
+
+    <div class="no-print">
+      <h2 class="mt-10 mb-3 text-2xl font-bold tracking-tight">سطح {L} یعنی چه؟</h2>
+      <p class="text-muted-foreground mb-4">{about[level]}</p>
+
+      <h2 class="mt-8 mb-3 text-2xl font-bold tracking-tight">این لغات را چطور حفظ کنیم؟</h2>
+      <ul class="mb-4 list-disc space-y-2 ps-6 text-muted-foreground">
+        <li>هر اسم را همیشه با آرتیکلش بخوان و بنویس. اگر آرتیکل را با رنگ ببینی، راحت‌تر در ذهنت می‌ماند.</li>
+        <li>روزی ۱۰ تا ۱۵ لغت جدید کافی است. مهم‌تر از تعداد، مرور منظم است.</li>
+        <li>هر لغت را درست قبل از اینکه فراموشش کنی دوباره مرور کن (روش مرور با فاصله یا Spaced Repetition). این کار را می‌توانی با فلش‌کارت یا اپلیکیشن انجام دهی.</li>
+        <li>با هر لغت یک جمله کوتاه بساز، مثلاً <span lang="de" dir="ltr">Ich habe heute Zeit.</span></li>
+      </ul>
+
+      <h2 class="mt-8 mb-3 text-2xl font-bold tracking-tight">این فهرست از کجا آمده؟</h2>
+      <p class="text-muted-foreground mb-4">
+        لغات از داده‌های اپلیکیشن Wortaso آمده‌اند که در آن هر اسم یک سطح (CEFR) و یک رتبه کاربرد
+        دارد. این فهرست رسمی انستیتو گوته یا telc نیست و فقط اسم‌ها را شامل می‌شود. اسم‌هایی که فقط
+        جمع دارند با (pl.) مشخص شده‌اند. اگر صفحه را چاپ کنی، فقط فهرست شماره‌دار لغات چاپ می‌شود.
+      </p>
+    </div>
+
+    <DownloadBox lang="fa" campaign={`fa-${level}`} />
+
+    <p class="no-print flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
+      {
+        LEVELS.filter((l) => l !== level).map((l) => (
+          <a href={levelHref.fa(l)} class="text-primary hover:underline">لغات سطح {l.toUpperCase()} ←</a>
+        ))
+      }
+      <a href="/fa/loghat-almani-mozooi/" class="text-primary hover:underline">لغات آلمانی موضوعی ←</a>
+      <a href="/fa/article-almani/" class="text-primary hover:underline">راهنمای آرتیکل در زبان آلمانی ←</a>
+    </p>
+  </div>
+</BaseLayout>

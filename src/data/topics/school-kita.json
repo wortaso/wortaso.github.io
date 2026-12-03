@@ -12,7 +12,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 80,
-   "en": "child"
+   "en": "child",
+   "fa": "کودک"
   },
   {
    "id": 163,
@@ -21,7 +22,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 163,
-   "en": "hour"
+   "en": "hour",
+   "fa": "ساعت"
   },
   {
    "id": 171,
@@ -30,7 +32,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 171,
-   "en": "school"
+   "en": "school",
+   "fa": "مدرسه"
   },
   {
    "id": 247,
@@ -39,7 +42,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 247,
-   "en": "book"
+   "en": "book",
+   "fa": "کتاب"
   },
   {
    "id": 479,
@@ -48,7 +52,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 479,
-   "en": "student"
+   "en": "student",
+   "fa": "دانش‌آموزان"
   },
   {
    "id": 557,
@@ -57,7 +62,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 557,
-   "en": "teacher"
+   "en": "teacher",
+   "fa": "معلم"
   },
   {
    "id": 1109,
@@ -66,7 +72,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1109,
-   "en": "break, pause"
+   "en": "break, pause",
+   "fa": "شکست"
   },
   {
    "id": 2087,
@@ -75,7 +82,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2087,
-   "en": "notebook"
+   "en": "notebook",
+   "fa": "مسئله"
   },
   {
    "id": 2208,
@@ -84,7 +92,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2208,
-   "en": "note, grade"
+   "en": "note, grade",
+   "fa": "نمره"
   },
   {
    "id": 2280,
@@ -93,7 +102,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2280,
-   "en": "apology, excuse"
+   "en": "apology, excuse",
+   "fa": "متأسفم"
   },
   {
    "id": 2287,
@@ -102,7 +112,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2287,
-   "en": "kindergarten"
+   "en": "kindergarten",
+   "fa": "بخش نوزادان"
   },
   {
    "id": 2451,
@@ -111,7 +122,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2451,
-   "en": "female teacher"
+   "en": "female teacher",
+   "fa": "معلم"
   },
   {
    "id": 2946,
@@ -120,7 +132,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2946,
-   "en": "lunch"
+   "en": "lunch",
+   "fa": "ناهار"
   },
   {
    "id": 3307,
@@ -129,7 +142,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 3307,
-   "en": "pen, pencil"
+   "en": "pen, pencil",
+   "fa": "خودکار"
   },
   {
    "id": 3377,
@@ -138,7 +152,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3377,
-   "en": "female student"
+   "en": "female student",
+   "fa": "دختر دانش‌آموز"
   },
   {
    "id": 3979,
@@ -147,7 +162,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3979,
-   "en": "homework"
+   "en": "homework",
+   "fa": "وظیفهٔ خانگی"
   },
   {
    "id": 8160,
@@ -156,7 +172,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 8160,
-   "en": "pencil"
+   "en": "pencil",
+   "fa": "مداد"
   },
   {
    "id": 9769,
@@ -165,7 +182,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 9769,
-   "en": "ballpoint pen"
+   "en": "ballpoint pen",
+   "fa": "خودکار"
   },
   {
    "id": "x2",
@@ -175,7 +193,8 @@
    "level": "A1",
    "rank": 50002,
    "en": "parents",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "والدین"
   },
   {
    "id": "x3",
@@ -185,7 +204,8 @@
    "level": "A1",
    "rank": 50003,
    "en": "class (school)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "کلاس"
   },
   {
    "id": "x9",
@@ -195,7 +215,8 @@
    "level": "A1",
    "rank": 50009,
    "en": "holidays, school vacation",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "تعطیلات"
   },
   {
    "id": "x10",
@@ -205,7 +226,8 @@
    "level": "A1",
    "rank": 50010,
    "en": "lessons, class",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "درس، کلاس درس"
   },
   {
    "id": 872,
@@ -214,7 +236,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 872,
-   "en": "test"
+   "en": "test",
+   "fa": "آزمایش"
   },
   {
    "id": 1111,
@@ -223,7 +246,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1111,
-   "en": "exam"
+   "en": "exam",
+   "fa": "امتحان"
   },
   {
    "id": 1720,
@@ -232,7 +256,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1720,
-   "en": "grammar school, high school (academic track)"
+   "en": "grammar school, high school (academic track)",
+   "fa": "دبیرستان"
   },
   {
    "id": 1925,
@@ -241,7 +266,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1925,
-   "en": "subject (academic), compartment, shelf"
+   "en": "subject (academic), compartment, shelf",
+   "fa": "موضوع"
   },
   {
    "id": 2328,
@@ -250,7 +276,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2328,
-   "en": "primary school"
+   "en": "primary school",
+   "fa": "دبستان"
   },
   {
    "id": 2672,
@@ -259,7 +286,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2672,
-   "en": "registration"
+   "en": "registration",
+   "fa": "ثبت‌نام"
   },
   {
    "id": 2802,
@@ -268,7 +296,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2802,
-   "en": "board, blackboard, table (of chocolate)"
+   "en": "board, blackboard, table (of chocolate)",
+   "fa": "جدول"
   },
   {
    "id": 3332,
@@ -277,7 +306,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3332,
-   "en": "excursion"
+   "en": "excursion",
+   "fa": "افشاگری"
   },
   {
    "id": 4360,
@@ -286,7 +316,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 4360,
-   "en": "certificate, report card, testimony"
+   "en": "certificate, report card, testimony",
+   "fa": "گزارش"
   },
   {
    "id": 4792,
@@ -295,7 +326,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4792,
-   "en": "playground"
+   "en": "playground",
+   "fa": "محوطهٔ بازی"
   },
   {
    "id": 9057,
@@ -304,7 +336,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 9057,
-   "en": "schoolyard"
+   "en": "schoolyard",
+   "fa": "حیاط مدرسه"
   },
   {
    "id": 17739,
@@ -313,7 +346,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 17739,
-   "en": "ruler"
+   "en": "ruler",
+   "fa": "خط‌کش"
   },
   {
    "id": "x22",
@@ -323,7 +357,8 @@
    "level": "A2",
    "rank": 50022,
    "en": "classroom",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "کلاس درس (اتاق)"
   },
   {
    "id": "x87",
@@ -333,7 +368,8 @@
    "level": "A2",
    "rank": 50087,
    "en": "school bag",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "کیف مدرسه"
   },
   {
    "id": "x88",
@@ -343,7 +379,8 @@
    "level": "A2",
    "rank": 50088,
    "en": "school backpack",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "کوله مدرسه"
   },
   {
    "id": 2130,
@@ -352,7 +389,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 2130,
-   "en": "mathematics"
+   "en": "mathematics",
+   "fa": "ریاضیات"
   },
   {
    "id": 2432,
@@ -361,7 +399,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 2432,
-   "en": "care, supervision"
+   "en": "care, supervision",
+   "fa": "حمایت"
   },
   {
    "id": 3483,
@@ -370,7 +409,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3483,
-   "en": "daycare"
+   "en": "daycare",
+   "fa": "بخش نوزادان"
   },
   {
    "id": 5273,
@@ -379,7 +419,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 5273,
-   "en": "educator, (male) childcare worker"
+   "en": "educator, (male) childcare worker",
+   "fa": "معلم مهدکودک"
   },
   {
    "id": 11717,
@@ -388,7 +429,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 11717,
-   "en": "female educator, kindergarten teacher"
+   "en": "female educator, kindergarten teacher",
+   "fa": "معلم مهدکودک"
   },
   {
    "id": "x46",
@@ -398,7 +440,8 @@
    "level": "B1",
    "rank": 50046,
    "en": "notice of sickness",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "اعلام بیماری"
   },
   {
    "id": "x85",
@@ -408,7 +451,8 @@
    "level": "B1",
    "rank": 50085,
    "en": "parents' evening",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "جلسه اولیا"
   },
   {
    "id": "x86",
@@ -418,7 +462,8 @@
    "level": "B1",
    "rank": 50086,
    "en": "parent-teacher meeting",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "گفتگوی اولیا با معلم"
   }
  ]
 }

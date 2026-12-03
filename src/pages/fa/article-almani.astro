@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import DownloadBox from "@/components/DownloadBox.astro";
 import FaFont from "@/components/FaFont.astro";
+import { levelWords } from "@/data/levels";
 
 const title = "آرتیکل در زبان آلمانی: قوانین der، die و das (با جدول)";
 const metadata = {
@@ -130,7 +131,7 @@ const cls = (a: string) => `art art-${a}`;
       بگیری، مثلاً آبی برای der، صورتی برای die و زرد برای das، و لغت را همیشه با همان رنگ ببینی.
       اپلیکیشن Wortaso دقیقاً همین کار را می‌کند و هر لغت را با معنی فارسی و در فاصله‌های مناسب
       دوباره مرورش می‌کند. برای شروع، <a href="/fa/loghat-almani-a1/" class="text-primary hover:underline"
-        >۳۸۸ لغت سطح A1 با آرتیکل و معنی فارسی</a
+        >{levelWords.a1.length.toLocaleString("fa-IR")} لغت سطح A1 با آرتیکل و معنی فارسی</a
       > را ببین.
     </p>
 

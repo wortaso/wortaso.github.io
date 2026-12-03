@@ -12,7 +12,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1015,
-   "en": "kitchen"
+   "en": "kitchen",
+   "fa": "آشپزخانه"
   },
   {
    "id": 1036,
@@ -21,7 +22,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1036,
-   "en": "meat"
+   "en": "meat",
+   "fa": "گوشت"
   },
   {
    "id": 1359,
@@ -30,7 +32,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1359,
-   "en": "egg"
+   "en": "egg",
+   "fa": "یک تخم‌مرغ"
   },
   {
    "id": 1448,
@@ -39,7 +42,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1448,
-   "en": "bread"
+   "en": "bread",
+   "fa": "نان"
   },
   {
    "id": 1453,
@@ -48,7 +52,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1453,
-   "en": "breakfast"
+   "en": "breakfast",
+   "fa": "صبحانه"
   },
   {
    "id": 1496,
@@ -57,7 +62,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1496,
-   "en": "knife"
+   "en": "knife",
+   "fa": "چاقو"
   },
   {
    "id": 1535,
@@ -66,7 +72,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1535,
-   "en": "cake"
+   "en": "cake",
+   "fa": "کیک"
   },
   {
    "id": 1745,
@@ -75,7 +82,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1745,
-   "en": "sugar"
+   "en": "sugar",
+   "fa": "شکر"
   },
   {
    "id": 1791,
@@ -84,7 +92,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1791,
-   "en": "bottle"
+   "en": "bottle",
+   "fa": "شیشه"
   },
   {
    "id": 2084,
@@ -93,7 +102,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2084,
-   "en": "vegetable(s)"
+   "en": "vegetable(s)",
+   "fa": "سبزیجات"
   },
   {
    "id": 2100,
@@ -102,7 +112,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2100,
-   "en": "salt"
+   "en": "salt",
+   "fa": "نمک"
   },
   {
    "id": 2730,
@@ -111,7 +122,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2730,
-   "en": "butter"
+   "en": "butter",
+   "fa": "کره"
   },
   {
    "id": 2917,
@@ -120,7 +132,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2917,
-   "en": "dinner"
+   "en": "dinner",
+   "fa": "شام"
   },
   {
    "id": 2946,
@@ -129,7 +142,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2946,
-   "en": "lunch"
+   "en": "lunch",
+   "fa": "ناهار"
   },
   {
    "id": 2958,
@@ -138,7 +152,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2958,
-   "en": "rice"
+   "en": "rice",
+   "fa": "برنج"
   },
   {
    "id": 3193,
@@ -147,7 +162,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 3193,
-   "en": "salad, lettuce"
+   "en": "salad, lettuce",
+   "fa": "سالاد"
   },
   {
    "id": 3265,
@@ -156,7 +172,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 3265,
-   "en": "plate"
+   "en": "plate",
+   "fa": "تغزیه"
   },
   {
    "id": 3444,
@@ -165,7 +182,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3444,
-   "en": "cup"
+   "en": "cup",
+   "fa": "فنجان"
   },
   {
    "id": 3868,
@@ -174,7 +192,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3868,
-   "en": "soup"
+   "en": "soup",
+   "fa": "سوپ"
   },
   {
    "id": 4205,
@@ -183,7 +202,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 4205,
-   "en": "noodle"
+   "en": "noodle",
+   "fa": "پاستا"
   },
   {
    "id": 4230,
@@ -192,7 +212,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 4230,
-   "en": "cup, mug"
+   "en": "cup, mug",
+   "fa": "فنجان"
   },
   {
    "id": 5294,
@@ -201,7 +222,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 5294,
-   "en": "spoon"
+   "en": "spoon",
+   "fa": "قاشق"
   },
   {
    "id": 6828,
@@ -210,7 +232,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 6828,
-   "en": "fork"
+   "en": "fork",
+   "fa": "چنگال"
   },
   {
    "id": "x1",
@@ -220,7 +243,8 @@
    "level": "A1",
    "rank": 50001,
    "en": "glass, jar",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "لیوان، شیشه"
   },
   {
    "id": 701,
@@ -229,7 +253,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 701,
-   "en": "dish (food), court (law)"
+   "en": "dish (food), court (law)",
+   "fa": "دادگاه"
   },
   {
    "id": 1654,
@@ -238,7 +263,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1654,
-   "en": "oil"
+   "en": "oil",
+   "fa": "نفت"
   },
   {
    "id": 1798,
@@ -247,7 +273,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1798,
-   "en": "trash"
+   "en": "trash",
+   "fa": "زباله"
   },
   {
    "id": 1977,
@@ -256,7 +283,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1977,
-   "en": "recipe"
+   "en": "recipe",
+   "fa": "دستور پخت"
   },
   {
    "id": 2598,
@@ -265,7 +293,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2598,
-   "en": "refrigerator"
+   "en": "refrigerator",
+   "fa": "یخچال"
   },
   {
    "id": 3067,
@@ -274,7 +303,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3067,
-   "en": "oven, stove, furnace"
+   "en": "oven, stove, furnace",
+   "fa": "فر"
   },
   {
    "id": 3445,
@@ -283,7 +313,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3445,
-   "en": "pot"
+   "en": "pot",
+   "fa": "قابلمه"
   },
   {
    "id": 4099,
@@ -292,7 +323,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 4099,
-   "en": "board, plank"
+   "en": "board, plank",
+   "fa": "هیئت مدیره"
   },
   {
    "id": 4303,
@@ -301,7 +333,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4303,
-   "en": "lid, cover"
+   "en": "lid, cover",
+   "fa": "درب"
   },
   {
    "id": 4329,
@@ -310,7 +343,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4329,
-   "en": "meal"
+   "en": "meal",
+   "fa": "نوش جان"
   },
   {
    "id": 4374,
@@ -319,7 +353,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4374,
-   "en": "can, tin"
+   "en": "can, tin",
+   "fa": "قوطی"
   },
   {
    "id": 4678,
@@ -328,7 +363,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4678,
-   "en": "stove"
+   "en": "stove",
+   "fa": "اجاق گاز"
   },
   {
    "id": 5027,
@@ -337,7 +373,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 5027,
-   "en": "flour"
+   "en": "flour",
+   "fa": "آرد"
   },
   {
    "id": 5111,
@@ -346,7 +383,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 5111,
-   "en": "rag, cloth"
+   "en": "rag, cloth",
+   "fa": "کهنه"
   },
   {
    "id": 5213,
@@ -355,7 +393,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 5213,
-   "en": "pepper"
+   "en": "pepper",
+   "fa": "فلفل"
   },
   {
    "id": 5224,
@@ -364,7 +403,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5224,
-   "en": "bowl"
+   "en": "bowl",
+   "fa": "کاسه"
   },
   {
    "id": 5395,
@@ -373,7 +413,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5395,
-   "en": "pan"
+   "en": "pan",
+   "fa": "تابه سرخ‌کردنی"
   },
   {
    "id": 5492,
@@ -382,7 +423,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5492,
-   "en": "scissors"
+   "en": "scissors",
+   "fa": "قیچی"
   },
   {
    "id": 6452,
@@ -391,7 +433,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 6452,
-   "en": "dough"
+   "en": "dough",
+   "fa": "خمیر"
   },
   {
    "id": 6514,
@@ -400,7 +443,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 6514,
-   "en": "dishes"
+   "en": "dishes",
+   "fa": "ظروف غذاخوری"
   },
   {
    "id": 7384,
@@ -409,7 +453,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 7384,
-   "en": "sponge"
+   "en": "sponge",
+   "fa": "اسفنج"
   },
   {
    "id": 8210,
@@ -418,7 +463,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 8210,
-   "en": "microwave"
+   "en": "microwave",
+   "fa": "مایکروویو"
   },
   {
    "id": 8858,
@@ -427,7 +473,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 8858,
-   "en": "spice"
+   "en": "spice",
+   "fa": "ادویه"
   },
   {
    "id": 9559,
@@ -436,7 +483,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 9559,
-   "en": "oven"
+   "en": "oven",
+   "fa": "فر"
   },
   {
    "id": 11690,
@@ -445,7 +493,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 11690,
-   "en": "cutlery, silverware"
+   "en": "cutlery, silverware",
+   "fa": "قاشق و چنگال"
   },
   {
    "id": 11984,
@@ -454,7 +503,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 11984,
-   "en": "dishwasher"
+   "en": "dishwasher",
+   "fa": "ماشین ظرفشویی"
   },
   {
    "id": 12958,
@@ -463,7 +513,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 12958,
-   "en": "tap, faucet"
+   "en": "tap, faucet",
+   "fa": "تپ"
   },
   {
    "id": 14311,
@@ -472,7 +523,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 14311,
-   "en": "sink (kitchen)"
+   "en": "sink (kitchen)",
+   "fa": "سینک"
   },
   {
    "id": "x28",
@@ -482,7 +534,8 @@
    "level": "A2",
    "rank": 50028,
    "en": "sauce, gravy",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "سس"
   },
   {
    "id": 4517,
@@ -491,7 +544,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 4517,
-   "en": "ingredient"
+   "en": "ingredient",
+   "fa": "مادهٔ تشکیل‌دهنده"
   },
   {
    "id": 11976,
@@ -500,7 +554,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 11976,
-   "en": "sieve"
+   "en": "sieve",
+   "fa": "الک"
   },
   {
    "id": "x62",
@@ -510,7 +565,8 @@
    "level": "B1",
    "rank": 50062,
    "en": "freezer",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "فریزر"
   },
   {
    "id": "x63",
@@ -520,7 +576,8 @@
    "level": "B1",
    "rank": 50063,
    "en": "cutting board",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "تخته برش"
   }
  ]
 }

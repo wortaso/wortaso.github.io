@@ -12,7 +12,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 604,
-   "en": "mail, post office"
+   "en": "mail, post office",
+   "fa": "ارسال"
   },
   {
    "id": 653,
@@ -21,7 +22,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 653,
-   "en": "map, card, ticket"
+   "en": "map, card, ticket",
+   "fa": "نقشه"
   },
   {
    "id": 921,
@@ -30,7 +32,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 921,
-   "en": "letter"
+   "en": "letter",
+   "fa": "نامه"
   },
   {
    "id": 1278,
@@ -39,7 +42,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1278,
-   "en": "address"
+   "en": "address",
+   "fa": "آدرس"
   },
   {
    "id": 9047,
@@ -48,7 +52,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 9047,
-   "en": "postcard"
+   "en": "postcard",
+   "fa": "کارت‌پستال"
   },
   {
    "id": "x7",
@@ -58,7 +63,8 @@
    "level": "A1",
    "rank": 50007,
    "en": "form (document)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "فرم"
   },
   {
    "id": 1866,
@@ -67,7 +73,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1866,
-   "en": "package"
+   "en": "package",
+   "fa": "مجموعه"
   },
   {
    "id": 3005,
@@ -76,7 +83,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3005,
-   "en": "delivery, shipment"
+   "en": "delivery, shipment",
+   "fa": "تحویل"
   },
   {
    "id": 4028,
@@ -85,7 +93,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4028,
-   "en": "ID card, identification"
+   "en": "ID card, identification",
+   "fa": "کارت شناسایی"
   },
   {
    "id": 4956,
@@ -94,7 +103,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4956,
-   "en": "switch, counter (e.g., at a bank)"
+   "en": "switch, counter (e.g., at a bank)",
+   "fa": "سوئیچ"
   },
   {
    "id": 5620,
@@ -103,7 +113,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 5620,
-   "en": "mailbox"
+   "en": "mailbox",
+   "fa": "صندوق پستی"
   },
   {
    "id": 6456,
@@ -112,7 +123,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 6456,
-   "en": "envelope, cover"
+   "en": "envelope, cover",
+   "fa": "جلد"
   },
   {
    "id": 7801,
@@ -121,7 +133,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 7801,
-   "en": "sender"
+   "en": "sender",
+   "fa": "فرستنده"
   },
   {
    "id": 8282,
@@ -130,7 +143,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 8282,
-   "en": "stamp (postage)"
+   "en": "stamp (postage)",
+   "fa": "تمبر پستی"
   },
   {
    "id": 9490,
@@ -139,7 +153,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 9490,
-   "en": "receipt"
+   "en": "receipt",
+   "fa": "رسید"
   },
   {
    "id": 11851,
@@ -148,7 +163,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 11851,
-   "en": "collection, pick-up"
+   "en": "collection, pick-up",
+   "fa": "مجموعه"
   },
   {
    "id": 14697,
@@ -157,7 +173,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 14697,
-   "en": "postal code, zip code"
+   "en": "postal code, zip code",
+   "fa": "کد پستی"
   },
   {
    "id": 15556,
@@ -166,7 +183,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 15556,
-   "en": "post office"
+   "en": "post office",
+   "fa": "پستخانه"
   },
   {
    "id": "x95",
@@ -176,7 +194,8 @@
    "level": "A2",
    "rank": 50095,
    "en": "small parcel",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "بسته کوچک"
   },
   {
    "id": 998,
@@ -185,7 +204,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 998,
-   "en": "broadcast, shipment"
+   "en": "broadcast, shipment",
+   "fa": "پخش"
   },
   {
    "id": 1257,
@@ -194,7 +214,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 1257,
-   "en": "weight"
+   "en": "weight",
+   "fa": "وزن"
   },
   {
    "id": 2987,
@@ -203,7 +224,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2987,
-   "en": "recipient"
+   "en": "recipient",
+   "fa": "گیرنده"
   },
   {
    "id": 3974,
@@ -212,7 +234,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3974,
-   "en": "branch (of a company, store)"
+   "en": "branch (of a company, store)",
+   "fa": "شعبه"
   },
   {
    "id": 4130,
@@ -221,7 +244,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 4130,
-   "en": "postage"
+   "en": "postage",
+   "fa": "پورتو"
   },
   {
    "id": 9128,
@@ -230,7 +254,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 9128,
-   "en": "notification, message"
+   "en": "notification, message",
+   "fa": "اطلاعیه"
   },
   {
    "id": 20222,
@@ -239,7 +264,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 20222,
-   "en": "parcel locker"
+   "en": "parcel locker",
+   "fa": "صندوق پستی بسته"
   },
   {
    "id": "x96",
@@ -249,7 +275,8 @@
    "level": "B1",
    "rank": 50096,
    "en": "registered letter",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "نامه سفارشی"
   },
   {
    "id": 8651,
@@ -258,7 +285,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 8651,
-   "en": "delivery"
+   "en": "delivery",
+   "fa": "تحویل"
   }
  ]
 }

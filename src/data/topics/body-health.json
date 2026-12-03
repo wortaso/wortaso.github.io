@@ -12,7 +12,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 194,
-   "en": "hand"
+   "en": "hand",
+   "fa": "دست"
   },
   {
    "id": 195,
@@ -21,7 +22,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 195,
-   "en": "head"
+   "en": "head",
+   "fa": "سر"
   },
   {
    "id": 217,
@@ -30,7 +32,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 217,
-   "en": "eye"
+   "en": "eye",
+   "fa": "چشم"
   },
   {
    "id": 393,
@@ -39,7 +42,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 393,
-   "en": "face"
+   "en": "face",
+   "fa": "صورت"
   },
   {
    "id": 836,
@@ -48,7 +52,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 836,
-   "en": "mouth"
+   "en": "mouth",
+   "fa": "دهان"
   },
   {
    "id": 847,
@@ -57,7 +62,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 847,
-   "en": "arm"
+   "en": "arm",
+   "fa": "بازو"
   },
   {
    "id": 1035,
@@ -66,7 +72,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1035,
-   "en": "finger"
+   "en": "finger",
+   "fa": "انگشت"
   },
   {
    "id": 1107,
@@ -75,7 +82,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1107,
-   "en": "nose"
+   "en": "nose",
+   "fa": "بویایی"
   },
   {
    "id": 1137,
@@ -84,7 +92,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1137,
-   "en": "hair"
+   "en": "hair",
+   "fa": "مو"
   },
   {
    "id": 1232,
@@ -93,7 +102,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1232,
-   "en": "leg"
+   "en": "leg",
+   "fa": "پا"
   },
   {
    "id": 1561,
@@ -102,7 +112,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1561,
-   "en": "ear"
+   "en": "ear",
+   "fa": "گوش"
   },
   {
    "id": 1714,
@@ -111,7 +122,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1714,
-   "en": "foot"
+   "en": "foot",
+   "fa": "پا"
   },
   {
    "id": 2145,
@@ -120,7 +132,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2145,
-   "en": "tooth"
+   "en": "tooth",
+   "fa": "دندان"
   },
   {
    "id": 402,
@@ -129,7 +142,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 402,
-   "en": "heart"
+   "en": "heart",
+   "fa": "قلب"
   },
   {
    "id": 446,
@@ -138,7 +152,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 446,
-   "en": "body"
+   "en": "body",
+   "fa": "بدنه"
   },
   {
    "id": 756,
@@ -147,7 +162,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 756,
-   "en": "skin"
+   "en": "skin",
+   "fa": "پوست"
   },
   {
    "id": 761,
@@ -156,7 +172,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 761,
-   "en": "back (body part)"
+   "en": "back (body part)",
+   "fa": "بازگشت"
   },
   {
    "id": 1592,
@@ -165,7 +182,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1592,
-   "en": "neck, throat"
+   "en": "neck, throat",
+   "fa": "گردن"
   },
   {
    "id": 1917,
@@ -174,7 +192,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1917,
-   "en": "belly, stomach"
+   "en": "belly, stomach",
+   "fa": "معده"
   },
   {
    "id": 2009,
@@ -183,7 +202,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 2009,
-   "en": "knee"
+   "en": "knee",
+   "fa": "زانو"
   },
   {
    "id": 2302,
@@ -192,7 +212,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2302,
-   "en": "shoulder"
+   "en": "shoulder",
+   "fa": "شانه"
   },
   {
    "id": 2333,
@@ -201,7 +222,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2333,
-   "en": "lip"
+   "en": "lip",
+   "fa": "لیپه"
   },
   {
    "id": 2496,
@@ -210,7 +232,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2496,
-   "en": "stomach"
+   "en": "stomach",
+   "fa": "معده"
   },
   {
    "id": 2632,
@@ -219,7 +242,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2632,
-   "en": "thumb"
+   "en": "thumb",
+   "fa": "شاهدانه"
   },
   {
    "id": 3441,
@@ -228,7 +252,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3441,
-   "en": "forehead"
+   "en": "forehead",
+   "fa": "پیشانی"
   },
   {
    "id": 11714,
@@ -237,7 +262,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 11714,
-   "en": "elbow"
+   "en": "elbow",
+   "fa": "آرنج"
   },
   {
    "id": "x41",
@@ -247,7 +273,8 @@
    "level": "A2",
    "rank": 50041,
    "en": "chest, breast",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "سینه"
   },
   {
    "id": 878,
@@ -256,7 +283,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 878,
-   "en": "blood"
+   "en": "blood",
+   "fa": "خون"
   },
   {
    "id": 2288,
@@ -265,7 +293,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2288,
-   "en": "bone"
+   "en": "bone",
+   "fa": "استخوان"
   },
   {
    "id": 2426,
@@ -274,7 +303,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 2426,
-   "en": "tongue"
+   "en": "tongue",
+   "fa": "زبان"
   },
   {
    "id": 3300,
@@ -283,7 +313,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3300,
-   "en": "muscle"
+   "en": "muscle",
+   "fa": "عضله"
   },
   {
    "id": 3990,
@@ -292,7 +323,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3990,
-   "en": "neck"
+   "en": "neck",
+   "fa": "گردن"
   },
   {
    "id": 3991,
@@ -301,7 +333,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3991,
-   "en": "nail"
+   "en": "nail",
+   "fa": "مخاطب"
   },
   {
    "id": 4123,
@@ -310,7 +343,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 4123,
-   "en": "liver"
+   "en": "liver",
+   "fa": "کبد"
   },
   {
    "id": 5025,
@@ -319,7 +353,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 5025,
-   "en": "lung"
+   "en": "lung",
+   "fa": "ریه‌"
   },
   {
    "id": 5239,
@@ -328,7 +363,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 5239,
-   "en": "cheek"
+   "en": "cheek",
+   "fa": "گونه"
   },
   {
    "id": 6272,
@@ -337,7 +373,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 6272,
-   "en": "toe"
+   "en": "toe",
+   "fa": "پنجه پا"
   },
   {
    "id": 6322,
@@ -346,7 +383,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 6322,
-   "en": "hip"
+   "en": "hip",
+   "fa": "مد روز"
   },
   {
    "id": 7243,
@@ -355,7 +393,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 7243,
-   "en": "chin"
+   "en": "chin",
+   "fa": "چانه"
   },
   {
    "id": 1716,
@@ -364,7 +403,8 @@
    "gender": "ne",
    "level": "B2",
    "rank": 1716,
-   "en": "brain"
+   "en": "brain",
+   "fa": "مغز"
   },
   {
    "id": 6644,
@@ -373,7 +413,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 6644,
-   "en": "kidney"
+   "en": "kidney",
+   "fa": "کلیه"
   }
  ]
 }

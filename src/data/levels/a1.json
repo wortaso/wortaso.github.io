@@ -408,7 +408,7 @@
   "rank": 251
  },
  {
-  "word": "Spass",
+  "word": "Spaß",
   "article": "der",
   "gender": "m",
   "fa": "سرگرم‌کننده",
@@ -672,7 +672,7 @@
   "rank": 424
  },
  {
-  "word": "Fussball",
+  "word": "Fußball",
   "article": "der",
   "gender": "m",
   "fa": "فوتبال",
@@ -960,7 +960,7 @@
   "rank": 694
  },
  {
-  "word": "Fuss",
+  "word": "Fuß",
   "article": "der",
   "gender": "m",
   "fa": "پا",
@@ -1616,14 +1616,6 @@
   "rank": 1708
  },
  {
-  "word": "Fuß",
-  "article": "der",
-  "gender": "m",
-  "fa": "پا",
-  "en": "foot",
-  "rank": 1714
- },
- {
   "word": "Pferd",
   "article": "das",
   "gender": "ne",
@@ -2200,7 +2192,7 @@
   "rank": 3355
  },
  {
-  "word": "Grossvater",
+  "word": "Großvater",
   "article": "der",
   "gender": "m",
   "fa": "پدربزرگ",
@@ -2320,7 +2312,7 @@
   "rank": 3868
  },
  {
-  "word": "Grossmutter",
+  "word": "Großmutter",
   "article": "die",
   "gender": "f",
   "fa": "مادربزرگ",
@@ -3006,14 +2998,6 @@
   "fa": "بابا",
   "en": "daddy, dad",
   "rank": 19439
- },
- {
-  "word": "Spaß",
-  "article": "der",
-  "gender": "m",
-  "fa": "سرگرم‌کننده",
-  "en": "fun",
-  "rank": 19984
  },
  {
   "word": "Freitagnachmittag",

@@ -1,41 +1,49 @@
 ---
-// Word table for the topic pages (/german-vocabulary/<slug>/ and /de/wortschatz/<slug>/).
+// Word table for the topic pages (/german-vocabulary/<slug>/, /de/wortschatz/<slug>/ and /fa/<slug>/).
 import type { TopicWord } from "@/data/topics";
 
 interface Props {
   words: TopicWord[];
-  lang?: "en" | "de";
+  lang?: "en" | "de" | "fa";
 }
 const { words, lang = "en" } = Astro.props;
 
 const labels = {
   en: { word: "Word", meaning: "English", level: "Level", plural: "pl." },
   de: { word: "Wort", meaning: "Englisch", level: "Niveau", plural: "Pl." },
+  fa: { word: "لغت آلمانی", meaning: "معنی فارسی", level: "سطح", plural: "pl." },
 }[lang];
+
+// Persian pages show the Persian meaning; the German word stays LTR but sits on the right.
+const isFa = lang === "fa";
+const meaningLang = isFa ? "fa" : "en";
+const ltrCell = isFa ? "text-align: right" : undefined;
 
 const articleClass = { m: "art-der", f: "art-die", pl: "art-die", ne: "art-das" };
 ---
 
 <div class="topic-table overflow-x-auto rounded-xl border border-border">
-  <table class="w-full border-collapse text-left">
+  <table class="w-full border-collapse text-start">
     <thead>
       <tr class="border-b border-border bg-muted/50 text-sm text-muted-foreground">
-        <th scope="col" class="px-3 py-3 font-semibold sm:px-4">{labels.word}<span class="sm:hidden"> / {labels.meaning}</span></th>
-        <th scope="col" class="hidden px-3 py-3 font-semibold sm:table-cell sm:px-4">{labels.meaning}</th>
-        <th scope="col" class="px-3 py-3 font-semibold sm:px-4">{labels.level}</th>
+        <th scope="col" class="px-3 py-3 text-start font-semibold sm:px-4">{labels.word}<span class="sm:hidden"> / {labels.meaning}</span></th>
+        <th scope="col" class="hidden px-3 py-3 text-start font-semibold sm:table-cell sm:px-4">{labels.meaning}</th>
+        <th scope="col" class="px-3 py-3 text-start font-semibold sm:px-4">{labels.level}</th>
       </tr>
     </thead>
     <tbody>
       {
         words.map((w) => (
           <tr class="border-b border-border last:border-b-0 align-top">
-            <td class="px-3 py-2.5 sm:px-4 break-words" lang="de">
-              <span class={`art ${articleClass[w.gender]}`}>{w.article}</span>{" "}
-              <strong class="text-foreground">{w.word}</strong>
-              {w.gender === "pl" && <small class="text-muted-foreground"> ({labels.plural})</small>}
-              <span class="block text-sm text-muted-foreground sm:hidden" lang="en">{w.en}</span>
+            <td class="px-3 py-2.5 sm:px-4 break-words">
+              <span lang="de" dir="ltr" class="block" style={ltrCell}>
+                <span class={`art ${articleClass[w.gender]}`}>{w.article}</span>{" "}
+                <strong class="text-foreground">{w.word}</strong>
+                {w.gender === "pl" && <small class="text-muted-foreground"> ({labels.plural})</small>}
+              </span>
+              <span class="block text-sm text-muted-foreground sm:hidden" lang={meaningLang}>{isFa ? w.fa : w.en}</span>
             </td>
-            <td class="hidden px-3 py-2.5 sm:table-cell sm:px-4 text-muted-foreground" lang="en">{w.en}</td>
+            <td class="hidden px-3 py-2.5 sm:table-cell sm:px-4 text-muted-foreground" lang={meaningLang}>{isFa ? w.fa : w.en}</td>
             <td class="px-3 py-2.5 sm:px-4">
               <span class="rounded-md bg-muted px-1.5 py-0.5 text-xs font-medium text-muted-foreground">
                 {w.level}

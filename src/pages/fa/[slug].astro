@@ -1,0 +1,78 @@
+---
+// Persian topic pages (/fa/loghat-almani-<topic>/). Copy lives in src/data/topics/fa.ts.
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
+import FaFont from "@/components/FaFont.astro";
+import TopicTable from "@/components/TopicTable.astro";
+import { publishedTopics, type Topic } from "@/data/topics";
+import { TOPICS_FA, FA_TOPIC_HUB, type TopicFa } from "@/data/topics/fa";
+
+export function getStaticPaths() {
+  return publishedTopics.map((topic) => ({
+    params: { slug: TOPICS_FA[topic.slug].slug },
+    props: { topic, fa: TOPICS_FA[topic.slug] },
+  }));
+}
+
+const { topic, fa } = Astro.props as { topic: Topic; fa: TopicFa };
+const { slug, words } = topic;
+const fmt = (n: number) => n.toLocaleString("fa-IR");
+const count = fmt(topic.count);
+
+const title = `لغات آلمانی ${fa.thema} با آرتیکل و معنی فارسی`;
+
+const tally = { der: 0, die: 0, das: 0 };
+words.forEach((w) => tally[w.article]++);
+const ex = words.find((w) => w.article === "der") ?? words[0];
+
+const metadata = {
+  title,
+  description: `${count} اسم پرکاربرد آلمانی برای ${fa.intro}، هر کدام با آرتیکل der، die یا das، سطح (A1 تا C1) و معنی فارسی. فهرست رایگان برای زندگی در آلمان.`,
+  switcherHref: "/",
+};
+---
+
+<BaseLayout metadata={metadata}>
+  <FaFont />
+  <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
+    <p class="mb-4 text-sm text-muted-foreground">
+      <a href={FA_TOPIC_HUB} class="hover:text-foreground hover:underline">لغات آلمانی موضوعی</a>
+      <span aria-hidden="true"> › </span>{fa.short}
+    </p>
+
+    <h1 class="text-3xl font-bold leading-tight tracking-tight mb-6 sm:text-4xl">{title}</h1>
+
+    <p class="text-lg text-muted-foreground mb-4">
+      در این صفحه {count} اسم پرکاربرد آلمانی برای {fa.intro} آمده است. کنار هر لغت آرتیکلش با رنگ
+      آمده ({fmt(tally.der)} لغت <span class="art art-der" lang="de">der</span>، {fmt(tally.die)} لغت
+      <span class="art art-die" lang="de">die</span> و {fmt(tally.das)} لغت
+      <span class="art art-das" lang="de">das</span>)، بعد سطح آن (از A1 تا C1) و معنی فارسی‌اش.
+      ساده‌ترین لغات اول آمده‌اند.
+    </p>
+
+    <p class="mb-4 rounded-xl border border-border bg-muted/50 px-5 py-4 text-base text-muted-foreground">
+      <strong class="text-foreground">نکته برای زندگی در آلمان:</strong> {fa.tip}
+    </p>
+
+    <DownloadBox lang="fa" campaign={`fa-topic-${slug}`} />
+
+    <TopicTable words={words} lang="fa" />
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold tracking-tight">این لغات را چطور حفظ کنیم؟</h2>
+    <p class="text-muted-foreground mb-4">
+      هر اسم را همیشه همراه آرتیکلش یاد بگیر، یعنی <span lang="de" dir="ltr"
+        ><span class={`art art-${ex.article}`}>{ex.article}</span> {ex.word}</span
+      > و نه فقط <span lang="de" dir="ltr">{ex.word}</span>. از لغات A1 و A2 شروع کن و هر روز فقط
+      چند لغت جدید بخوان. هر لغت را درست قبل از اینکه فراموشش کنی دوباره مرور کن؛ این کار با
+      فلش‌کارت یا اپلیکیشنی که مرور با فاصله (Spaced Repetition) دارد، مثل Wortaso، از همه
+      راحت‌تر است.
+    </p>
+
+    <DownloadBox lang="fa" campaign={`fa-topic-${slug}`} />
+
+    <p class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
+      <a href={FA_TOPIC_HUB} class="text-primary hover:underline">لغات آلمانی موضوعی بیشتر ←</a>
+      <a href="/fa/article-almani/" class="text-primary hover:underline">راهنمای آرتیکل در زبان آلمانی ←</a>
+    </p>
+  </div>
+</BaseLayout>

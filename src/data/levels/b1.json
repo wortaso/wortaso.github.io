@@ -1,0 +1,8002 @@
+[
+ {
+  "word": "Recht",
+  "article": "das",
+  "gender": "ne",
+  "fa": "قانون، راست",
+  "en": "right, law",
+  "rank": 78
+ },
+ {
+  "word": "Fall",
+  "article": "der",
+  "gender": "m",
+  "fa": "مورد",
+  "en": "case, fall",
+  "rank": 101
+ },
+ {
+  "word": "Unternehmen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "شرکت",
+  "en": "company, enterprise",
+  "rank": 153
+ },
+ {
+  "word": "Stand",
+  "article": "der",
+  "gender": "m",
+  "fa": "وضعیت",
+  "en": "stand, state, position",
+  "rank": 162
+ },
+ {
+  "word": "Gesellschaft",
+  "article": "die",
+  "gender": "f",
+  "fa": "جامعه",
+  "en": "society, company",
+  "rank": 205
+ },
+ {
+  "word": "Gott",
+  "article": "der",
+  "gender": "m",
+  "fa": "خدا",
+  "en": "God",
+  "rank": 214
+ },
+ {
+  "word": "Folge",
+  "article": "die",
+  "gender": "f",
+  "fa": "قسمت",
+  "en": "consequence, episode, sequence",
+  "rank": 229
+ },
+ {
+  "word": "Politik",
+  "article": "die",
+  "gender": "f",
+  "fa": "سیاست",
+  "en": "politics, policy",
+  "rank": 235
+ },
+ {
+  "word": "Regierung",
+  "article": "die",
+  "gender": "f",
+  "fa": "دولت",
+  "en": "government",
+  "rank": 243
+ },
+ {
+  "word": "Bereich",
+  "article": "der",
+  "gender": "m",
+  "fa": "منطقه",
+  "en": "area, field, domain",
+  "rank": 255
+ },
+ {
+  "word": "Zukunft",
+  "article": "die",
+  "gender": "f",
+  "fa": "آینده",
+  "en": "future",
+  "rank": 260
+ },
+ {
+  "word": "Wahl",
+  "article": "die",
+  "gender": "f",
+  "fa": "انتخابات",
+  "en": "choice, election",
+  "rank": 271
+ },
+ {
+  "word": "Wert",
+  "article": "der",
+  "gender": "m",
+  "fa": "ارزش",
+  "en": "value, worth",
+  "rank": 272
+ },
+ {
+  "word": "Erfolg",
+  "article": "der",
+  "gender": "m",
+  "fa": "موفقیت",
+  "en": "success",
+  "rank": 286
+ },
+ {
+  "word": "Krieg",
+  "article": "der",
+  "gender": "m",
+  "fa": "جنگ",
+  "en": "war",
+  "rank": 287
+ },
+ {
+  "word": "Lage",
+  "article": "die",
+  "gender": "f",
+  "fa": "مکان",
+  "en": "situation",
+  "rank": 288
+ },
+ {
+  "word": "Rolle",
+  "article": "die",
+  "gender": "f",
+  "fa": "نقش",
+  "en": "role, roll",
+  "rank": 298
+ },
+ {
+  "word": "Tod",
+  "article": "der",
+  "gender": "m",
+  "fa": "مرگ",
+  "en": "death",
+  "rank": 300
+ },
+ {
+  "word": "Blick",
+  "article": "der",
+  "gender": "m",
+  "fa": "مشاهده",
+  "en": "glance, view, look",
+  "rank": 309
+ },
+ {
+  "word": "Partei",
+  "article": "die",
+  "gender": "f",
+  "fa": "مهمانی",
+  "en": "party",
+  "rank": 315
+ },
+ {
+  "word": "System",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سیستم",
+  "en": "system",
+  "rank": 328
+ },
+ {
+  "word": "Links",
+  "article": "der",
+  "gender": "m",
+  "fa": "لینک‌ها",
+  "en": "links (hyperlinks)",
+  "rank": 335
+ },
+ {
+  "word": "Suche",
+  "article": "die",
+  "gender": "f",
+  "fa": "جستجو",
+  "en": "search",
+  "rank": 339
+ },
+ {
+  "word": "Möglichkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "امکان",
+  "en": "possibility, option",
+  "rank": 346
+ },
+ {
+  "word": "Rahmen",
+  "article": "der",
+  "gender": "m",
+  "fa": "چشم‌انداز",
+  "en": "frame, context",
+  "rank": 347
+ },
+ {
+  "word": "Höhe",
+  "article": "die",
+  "gender": "f",
+  "fa": "قد",
+  "en": "height, altitude",
+  "rank": 352
+ },
+ {
+  "word": "Titel",
+  "article": "der",
+  "gender": "m",
+  "fa": "عنوان",
+  "en": "title",
+  "rank": 356
+ },
+ {
+  "word": "Mitarbeiter",
+  "article": "der",
+  "gender": "m",
+  "fa": "کارمند",
+  "en": "employee, staff member",
+  "rank": 363
+ },
+ {
+  "word": "Chance",
+  "article": "die",
+  "gender": "f",
+  "fa": "فرصت",
+  "en": "chance, opportunity",
+  "rank": 370
+ },
+ {
+  "word": "Sicherheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "ایمنی",
+  "en": "security, safety",
+  "rank": 377
+ },
+ {
+  "word": "Medium",
+  "article": "das",
+  "gender": "ne",
+  "fa": "متوسط",
+  "en": "medium",
+  "rank": 383
+ },
+ {
+  "word": "Saison",
+  "article": "die",
+  "gender": "f",
+  "fa": "فصل",
+  "en": "season",
+  "rank": 384
+ },
+ {
+  "word": "Vergleich",
+  "article": "der",
+  "gender": "m",
+  "fa": "مقایسه",
+  "en": "comparison",
+  "rank": 398
+ },
+ {
+  "word": "Gedanke",
+  "article": "der",
+  "gender": "m",
+  "fa": "فکر",
+  "en": "thought",
+  "rank": 400
+ },
+ {
+  "word": "Gemeinde",
+  "article": "die",
+  "gender": "f",
+  "fa": "شهرداری، جامعه محلی",
+  "en": "municipality, community",
+  "rank": 401
+ },
+ {
+  "word": "Nähe",
+  "article": "die",
+  "gender": "f",
+  "fa": "نزدیکی",
+  "en": "proximity, vicinity, closeness",
+  "rank": 406
+ },
+ {
+  "word": "Sinn",
+  "article": "der",
+  "gender": "m",
+  "fa": "معنی",
+  "en": "sense, meaning, purpose",
+  "rank": 407
+ },
+ {
+  "word": "Kultur",
+  "article": "die",
+  "gender": "f",
+  "fa": "فرهنگ",
+  "en": "culture",
+  "rank": 416
+ },
+ {
+  "word": "König",
+  "article": "der",
+  "gender": "m",
+  "fa": "پادشاه",
+  "en": "king",
+  "rank": 417
+ },
+ {
+  "word": "Lösung",
+  "article": "die",
+  "gender": "f",
+  "fa": "راه حل",
+  "en": "solution",
+  "rank": 419
+ },
+ {
+  "word": "Kritik",
+  "article": "die",
+  "gender": "f",
+  "fa": "انتقاد",
+  "en": "criticism, review",
+  "rank": 428
+ },
+ {
+  "word": "Opfer",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مقتول",
+  "en": "victim, sacrifice",
+  "rank": 431
+ },
+ {
+  "word": "Region",
+  "article": "die",
+  "gender": "f",
+  "fa": "منطقه",
+  "en": "region",
+  "rank": 434
+ },
+ {
+  "word": "Wirtschaft",
+  "article": "die",
+  "gender": "f",
+  "fa": "اقتصاد",
+  "en": "economy, pub",
+  "rank": 440
+ },
+ {
+  "word": "Bevölkerung",
+  "article": "die",
+  "gender": "f",
+  "fa": "جمعیت",
+  "en": "population",
+  "rank": 441
+ },
+ {
+  "word": "Kreis",
+  "article": "der",
+  "gender": "m",
+  "fa": "ناحیه",
+  "en": "circle, district, group",
+  "rank": 445
+ },
+ {
+  "word": "Mitglied",
+  "article": "das",
+  "gender": "ne",
+  "fa": "عضو",
+  "en": "member",
+  "rank": 447
+ },
+ {
+  "word": "Rede",
+  "article": "die",
+  "gender": "f",
+  "fa": "سخنرانی",
+  "en": "speech, talk",
+  "rank": 450
+ },
+ {
+  "word": "Ausbildung",
+  "article": "die",
+  "gender": "f",
+  "fa": "آموزش",
+  "en": "education, training",
+  "rank": 454
+ },
+ {
+  "word": "Ergebnis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نتیجه",
+  "en": "result, outcome",
+  "rank": 458
+ },
+ {
+  "word": "Politiker",
+  "article": "der",
+  "gender": "m",
+  "fa": "سیاستمدار",
+  "en": "politician (male)",
+  "rank": 465
+ },
+ {
+  "word": "Staat",
+  "article": "der",
+  "gender": "m",
+  "fa": "ایالتی",
+  "en": "state, nation",
+  "rank": 469
+ },
+ {
+  "word": "Bedeutung",
+  "article": "die",
+  "gender": "f",
+  "fa": "معنی",
+  "en": "meaning, significance",
+  "rank": 472
+ },
+ {
+  "word": "Verbindung",
+  "article": "die",
+  "gender": "f",
+  "fa": "اتصال",
+  "en": "connection, link",
+  "rank": 485
+ },
+ {
+  "word": "Bürger",
+  "article": "der",
+  "gender": "m",
+  "fa": "شهروند",
+  "en": "citizen",
+  "rank": 490
+ },
+ {
+  "word": "Erfahrung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تجربه",
+  "en": "experience",
+  "rank": 492
+ },
+ {
+  "word": "Kampf",
+  "article": "der",
+  "gender": "m",
+  "fa": "نبرد",
+  "en": "fight, struggle, battle",
+  "rank": 496
+ },
+ {
+  "word": "Kraft",
+  "article": "die",
+  "gender": "f",
+  "fa": "قدرت",
+  "en": "strength, power, force",
+  "rank": 497
+ },
+ {
+  "word": "Präsident",
+  "article": "der",
+  "gender": "m",
+  "fa": "رییس‌جمهور",
+  "en": "president",
+  "rank": 499
+ },
+ {
+  "word": "Druck",
+  "article": "der",
+  "gender": "m",
+  "fa": "چاپ",
+  "en": "pressure",
+  "rank": 503
+ },
+ {
+  "word": "Unterstützung",
+  "article": "die",
+  "gender": "f",
+  "fa": "حمایت",
+  "en": "support",
+  "rank": 523
+ },
+ {
+  "word": "Gefahr",
+  "article": "die",
+  "gender": "f",
+  "fa": "خطر",
+  "en": "danger",
+  "rank": 531
+ },
+ {
+  "word": "Natur",
+  "article": "die",
+  "gender": "f",
+  "fa": "طبیعت",
+  "en": "nature",
+  "rank": 534
+ },
+ {
+  "word": "Schuld",
+  "article": "die",
+  "gender": "f",
+  "fa": "گناه",
+  "en": "guilt, debt, fault",
+  "rank": 535
+ },
+ {
+  "word": "Wahrheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "حقیقت",
+  "en": "truth",
+  "rank": 537
+ },
+ {
+  "word": "Runde",
+  "article": "die",
+  "gender": "f",
+  "fa": "گرد",
+  "en": "round",
+  "rank": 558
+ },
+ {
+  "word": "Serie",
+  "article": "die",
+  "gender": "f",
+  "fa": "مجموعه",
+  "en": "series",
+  "rank": 560
+ },
+ {
+  "word": "Beitrag",
+  "article": "der",
+  "gender": "m",
+  "fa": "حق عضویت، سهم، مقاله",
+  "en": "contribution, fee, article",
+  "rank": 565
+ },
+ {
+  "word": "Gesetz",
+  "article": "das",
+  "gender": "ne",
+  "fa": "قانون",
+  "en": "law",
+  "rank": 571
+ },
+ {
+  "word": "Bewegung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تمرین",
+  "en": "movement",
+  "rank": 577
+ },
+ {
+  "word": "Ehe",
+  "article": "die",
+  "gender": "f",
+  "fa": "ازدواج",
+  "en": "marriage",
+  "rank": 578
+ },
+ {
+  "word": "Gewalt",
+  "article": "die",
+  "gender": "f",
+  "fa": "خشونت",
+  "en": "violence, force",
+  "rank": 583
+ },
+ {
+  "word": "Sieg",
+  "article": "der",
+  "gender": "m",
+  "fa": "پیروزی",
+  "en": "victory",
+  "rank": 588
+ },
+ {
+  "word": "Bildung",
+  "article": "die",
+  "gender": "f",
+  "fa": "آموزش",
+  "en": "education, formation",
+  "rank": 596
+ },
+ {
+  "word": "Werk",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کار",
+  "en": "work, factory, plant",
+  "rank": 607
+ },
+ {
+  "word": "Begriff",
+  "article": "der",
+  "gender": "m",
+  "fa": "دوره",
+  "en": "concept, term",
+  "rank": 608
+ },
+ {
+  "word": "Bericht",
+  "article": "der",
+  "gender": "m",
+  "fa": "گزارش",
+  "en": "report",
+  "rank": 609
+ },
+ {
+  "word": "Freiheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "آزادی",
+  "en": "freedom, liberty",
+  "rank": 613
+ },
+ {
+  "word": "Auswahl",
+  "article": "die",
+  "gender": "f",
+  "fa": "انتخاب",
+  "en": "choice, selection",
+  "rank": 621
+ },
+ {
+  "word": "Leistung",
+  "article": "die",
+  "gender": "f",
+  "fa": "عملکرد",
+  "en": "performance, achievement",
+  "rank": 626
+ },
+ {
+  "word": "Versuch",
+  "article": "der",
+  "gender": "m",
+  "fa": "تلاش",
+  "en": "attempt",
+  "rank": 632
+ },
+ {
+  "word": "Vertrag",
+  "article": "der",
+  "gender": "m",
+  "fa": "قرارداد",
+  "en": "contract",
+  "rank": 633
+ },
+ {
+  "word": "Angabe",
+  "article": "die",
+  "gender": "f",
+  "fa": "اطلاعات",
+  "en": "information",
+  "rank": 635
+ },
+ {
+  "word": "Sicht",
+  "article": "die",
+  "gender": "f",
+  "fa": "مشاهده",
+  "en": "view, sight, perspective",
+  "rank": 642
+ },
+ {
+  "word": "Zeitpunkt",
+  "article": "der",
+  "gender": "m",
+  "fa": "زمان",
+  "en": "point in time, moment",
+  "rank": 643
+ },
+ {
+  "word": "Anzahl",
+  "article": "die",
+  "gender": "f",
+  "fa": "شماره",
+  "en": "number, quantity",
+  "rank": 644
+ },
+ {
+  "word": "Bau",
+  "article": "der",
+  "gender": "m",
+  "fa": "ساختمان‌سازی",
+  "en": "construction, building, structure",
+  "rank": 646
+ },
+ {
+  "word": "Hintergrund",
+  "article": "der",
+  "gender": "m",
+  "fa": "پیش‌زمینه",
+  "en": "background",
+  "rank": 651
+ },
+ {
+  "word": "Meister",
+  "article": "der",
+  "gender": "m",
+  "fa": "قهرمان",
+  "en": "master, champion",
+  "rank": 655
+ },
+ {
+  "word": "Volk",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مردم",
+  "en": "people, nation",
+  "rank": 659
+ },
+ {
+  "word": "Mittel",
+  "article": "das",
+  "gender": "ne",
+  "fa": "متوسط",
+  "en": "means, remedy, average",
+  "rank": 669
+ },
+ {
+  "word": "Position",
+  "article": "die",
+  "gender": "f",
+  "fa": "موقعیت",
+  "en": "position",
+  "rank": 671
+ },
+ {
+  "word": "Schutz",
+  "article": "der",
+  "gender": "m",
+  "fa": "حفاظت",
+  "en": "protection",
+  "rank": 673
+ },
+ {
+  "word": "Leid",
+  "article": "das",
+  "gender": "ne",
+  "fa": "رنج",
+  "en": "sorrow, suffering, regret",
+  "rank": 683
+ },
+ {
+  "word": "Quelle",
+  "article": "die",
+  "gender": "f",
+  "fa": "منبع",
+  "en": "source, spring",
+  "rank": 684
+ },
+ {
+  "word": "Studie",
+  "article": "die",
+  "gender": "f",
+  "fa": "مطالعه",
+  "en": "study, research",
+  "rank": 685
+ },
+ {
+  "word": "Technik",
+  "article": "die",
+  "gender": "f",
+  "fa": "فناوری",
+  "en": "technology, technique",
+  "rank": 686
+ },
+ {
+  "word": "Union",
+  "article": "die",
+  "gender": "f",
+  "fa": "اتحادیه",
+  "en": "union",
+  "rank": 688
+ },
+ {
+  "word": "Werbung",
+  "article": "die",
+  "gender": "f",
+  "fa": "آگهی",
+  "en": "advertising",
+  "rank": 691
+ },
+ {
+  "word": "Amt",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دفتر",
+  "en": "office",
+  "rank": 692
+ },
+ {
+  "word": "Einfluss",
+  "article": "der",
+  "gender": "m",
+  "fa": "تأثیر",
+  "en": "influence",
+  "rank": 697
+ },
+ {
+  "word": "Gebiet",
+  "article": "das",
+  "gender": "ne",
+  "fa": "منطقه",
+  "en": "area, region, field",
+  "rank": 700
+ },
+ {
+  "word": "Jahrhundert",
+  "article": "das",
+  "gender": "ne",
+  "fa": "قرن",
+  "en": "century",
+  "rank": 703
+ },
+ {
+  "word": "Jugend",
+  "article": "die",
+  "gender": "f",
+  "fa": "جوانان",
+  "en": "youth",
+  "rank": 704
+ },
+ {
+  "word": "Teilnehmer",
+  "article": "der",
+  "gender": "m",
+  "fa": "شرکت‌کنندگان",
+  "en": "participant",
+  "rank": 708
+ },
+ {
+  "word": "Energie",
+  "article": "die",
+  "gender": "f",
+  "fa": "انرژی",
+  "en": "energy",
+  "rank": 713
+ },
+ {
+  "word": "Hoffnung",
+  "article": "die",
+  "gender": "f",
+  "fa": "امید",
+  "en": "hope",
+  "rank": 718
+ },
+ {
+  "word": "Show",
+  "article": "die",
+  "gender": "f",
+  "fa": "نمایش",
+  "en": "show",
+  "rank": 723
+ },
+ {
+  "word": "Version",
+  "article": "die",
+  "gender": "f",
+  "fa": "نسخه",
+  "en": "version",
+  "rank": 727
+ },
+ {
+  "word": "Abschluss",
+  "article": "der",
+  "gender": "m",
+  "fa": "مدرک تحصیلی، پایان",
+  "en": "degree, qualification, conclusion",
+  "rank": 729
+ },
+ {
+  "word": "Basis",
+  "article": "die",
+  "gender": "f",
+  "fa": "پایه‌ای",
+  "en": "basis, foundation",
+  "rank": 731
+ },
+ {
+  "word": "Qualität",
+  "article": "die",
+  "gender": "f",
+  "fa": "کیفیت",
+  "en": "quality",
+  "rank": 740
+ },
+ {
+  "word": "Schaden",
+  "article": "der",
+  "gender": "m",
+  "fa": "آسیب",
+  "en": "damage",
+  "rank": 742
+ },
+ {
+  "word": "Tor",
+  "article": "das",
+  "gender": "ne",
+  "fa": "هدف",
+  "en": "goal",
+  "rank": 745
+ },
+ {
+  "word": "Aktion",
+  "article": "die",
+  "gender": "f",
+  "fa": "تبلیغات",
+  "en": "action",
+  "rank": 748
+ },
+ {
+  "word": "Anteil",
+  "article": "der",
+  "gender": "m",
+  "fa": "نسبت",
+  "en": "share, proportion",
+  "rank": 749
+ },
+ {
+  "word": "Beziehung",
+  "article": "die",
+  "gender": "f",
+  "fa": "رابطه",
+  "en": "relationship, connection",
+  "rank": 752
+ },
+ {
+  "word": "Funktion",
+  "article": "die",
+  "gender": "f",
+  "fa": "عملکرد",
+  "en": "function",
+  "rank": 755
+ },
+ {
+  "word": "Inhalt",
+  "article": "der",
+  "gender": "m",
+  "fa": "محتویات",
+  "en": "content, contents",
+  "rank": 758
+ },
+ {
+  "word": "Soldat",
+  "article": "der",
+  "gender": "m",
+  "fa": "سرباز",
+  "en": "soldier",
+  "rank": 762
+ },
+ {
+  "word": "Vergangenheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "گذشته",
+  "en": "past",
+  "rank": 764
+ },
+ {
+  "word": "Zustand",
+  "article": "der",
+  "gender": "m",
+  "fa": "وضعیت",
+  "en": "state, condition",
+  "rank": 766
+ },
+ {
+  "word": "Diskussion",
+  "article": "die",
+  "gender": "f",
+  "fa": "بحث",
+  "en": "discussion",
+  "rank": 770
+ },
+ {
+  "word": "Künstler",
+  "article": "der",
+  "gender": "m",
+  "fa": "هنرمند",
+  "en": "artist",
+  "rank": 772
+ },
+ {
+  "word": "Umgebung",
+  "article": "die",
+  "gender": "f",
+  "fa": "محیط اطراف",
+  "en": "surroundings, environment",
+  "rank": 780
+ },
+ {
+  "word": "Gegensatz",
+  "article": "der",
+  "gender": "m",
+  "fa": "کنتراست",
+  "en": "contrast, opposite",
+  "rank": 788
+ },
+ {
+  "word": "Prozess",
+  "article": "der",
+  "gender": "m",
+  "fa": "فرآیند",
+  "en": "process, trial",
+  "rank": 793
+ },
+ {
+  "word": "Autor",
+  "article": "der",
+  "gender": "m",
+  "fa": "نویسنده",
+  "en": "author",
+  "rank": 799
+ },
+ {
+  "word": "Dienst",
+  "article": "der",
+  "gender": "m",
+  "fa": "شیفت کاری، خدمت",
+  "en": "shift, service",
+  "rank": 801
+ },
+ {
+  "word": "Eindruck",
+  "article": "der",
+  "gender": "m",
+  "fa": "تأثیر",
+  "en": "impression",
+  "rank": 803
+ },
+ {
+  "word": "Interview",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مصاحبه",
+  "en": "interview",
+  "rank": 811
+ },
+ {
+  "word": "Praxis",
+  "article": "die",
+  "gender": "f",
+  "fa": "مطب، تمرین",
+  "en": "doctor's office, practice",
+  "rank": 814
+ },
+ {
+  "word": "Szene",
+  "article": "die",
+  "gender": "f",
+  "fa": "صحنه‌",
+  "en": "scene",
+  "rank": 816
+ },
+ {
+  "word": "Demokratie",
+  "article": "die",
+  "gender": "f",
+  "fa": "دموکراسی",
+  "en": "democracy",
+  "rank": 827
+ },
+ {
+  "word": "Verlag",
+  "article": "der",
+  "gender": "m",
+  "fa": "ناشر",
+  "en": "publisher, publishing house",
+  "rank": 842
+ },
+ {
+  "word": "Armee",
+  "article": "die",
+  "gender": "f",
+  "fa": "ارتش",
+  "en": "army",
+  "rank": 848
+ },
+ {
+  "word": "Behandlung",
+  "article": "die",
+  "gender": "f",
+  "fa": "درمان",
+  "en": "treatment, handling",
+  "rank": 851
+ },
+ {
+  "word": "Konzept",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مفهوم",
+  "en": "concept, draft",
+  "rank": 861
+ },
+ {
+  "word": "Plus",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بیشتر",
+  "en": "plus, advantage",
+  "rank": 866
+ },
+ {
+  "word": "Rat",
+  "article": "der",
+  "gender": "m",
+  "fa": "شورا",
+  "en": "advice, council",
+  "rank": 868
+ },
+ {
+  "word": "Spitze",
+  "article": "die",
+  "gender": "f",
+  "fa": "دانتل",
+  "en": "tip, peak, top, lace",
+  "rank": 870
+ },
+ {
+  "word": "Star",
+  "article": "der",
+  "gender": "m",
+  "fa": "ستاره",
+  "en": "star (celebrity or celestial body)",
+  "rank": 871
+ },
+ {
+  "word": "Blut",
+  "article": "das",
+  "gender": "ne",
+  "fa": "خون",
+  "en": "blood",
+  "rank": 878
+ },
+ {
+  "word": "Bürgermeister",
+  "article": "der",
+  "gender": "m",
+  "fa": "شهردار",
+  "en": "mayor",
+  "rank": 879
+ },
+ {
+  "word": "Führung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تور با راهنما",
+  "en": "leadership, tour",
+  "rank": 884
+ },
+ {
+  "word": "Gegner",
+  "article": "der",
+  "gender": "m",
+  "fa": "رقیب",
+  "en": "opponent",
+  "rank": 886
+ },
+ {
+  "word": "Heimat",
+  "article": "die",
+  "gender": "f",
+  "fa": "وطن",
+  "en": "homeland, home",
+  "rank": 888
+ },
+ {
+  "word": "Industrie",
+  "article": "die",
+  "gender": "f",
+  "fa": "صنعت",
+  "en": "industry",
+  "rank": 889
+ },
+ {
+  "word": "Leitung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مدیریت",
+  "en": "management, line",
+  "rank": 892
+ },
+ {
+  "word": "Liga",
+  "article": "die",
+  "gender": "f",
+  "fa": "لیگ",
+  "en": "league",
+  "rank": 894
+ },
+ {
+  "word": "Mehrheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "اکثریت",
+  "en": "majority",
+  "rank": 895
+ },
+ {
+  "word": "Waffe",
+  "article": "die",
+  "gender": "f",
+  "fa": "سلاح",
+  "en": "weapon",
+  "rank": 900
+ },
+ {
+  "word": "Bezug",
+  "article": "der",
+  "gender": "m",
+  "fa": "منبع",
+  "en": "reference, relation",
+  "rank": 903
+ },
+ {
+  "word": "Finale",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نهایی",
+  "en": "final",
+  "rank": 906
+ },
+ {
+  "word": "Leiter",
+  "article": "der",
+  "gender": "m",
+  "fa": "سر",
+  "en": "leader, head (male)",
+  "rank": 909
+ },
+ {
+  "word": "Verwendung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مصرف",
+  "en": "use, application",
+  "rank": 915
+ },
+ {
+  "word": "Wirkung",
+  "article": "die",
+  "gender": "f",
+  "fa": "اثر",
+  "en": "effect, impact",
+  "rank": 916
+ },
+ {
+  "word": "Ausgabe",
+  "article": "die",
+  "gender": "f",
+  "fa": "هزینه، نسخه (نشریه)",
+  "en": "expense, edition, output",
+  "rank": 918
+ },
+ {
+  "word": "Jude",
+  "article": "der",
+  "gender": "m",
+  "fa": "یهودی",
+  "en": "Jew (male)",
+  "rank": 924
+ },
+ {
+  "word": "Kommentar",
+  "article": "der",
+  "gender": "m",
+  "fa": "نظر",
+  "en": "comment",
+  "rank": 926
+ },
+ {
+  "word": "Religion",
+  "article": "die",
+  "gender": "f",
+  "fa": "دین",
+  "en": "religion",
+  "rank": 931
+ },
+ {
+  "word": "Veranstaltung",
+  "article": "die",
+  "gender": "f",
+  "fa": "رویداد",
+  "en": "event, function",
+  "rank": 933
+ },
+ {
+  "word": "Forschung",
+  "article": "die",
+  "gender": "f",
+  "fa": "پژوهش",
+  "en": "research",
+  "rank": 940
+ },
+ {
+  "word": "Grundlage",
+  "article": "die",
+  "gender": "f",
+  "fa": "مبنا",
+  "en": "basis, foundation",
+  "rank": 942
+ },
+ {
+  "word": "Karriere",
+  "article": "die",
+  "gender": "f",
+  "fa": "فرصت‌های شغلی",
+  "en": "career",
+  "rank": 943
+ },
+ {
+  "word": "Seele",
+  "article": "die",
+  "gender": "f",
+  "fa": "روح",
+  "en": "soul",
+  "rank": 949
+ },
+ {
+  "word": "Strom",
+  "article": "der",
+  "gender": "m",
+  "fa": "برق",
+  "en": "current, electricity, river",
+  "rank": 950
+ },
+ {
+  "word": "Ausstellung",
+  "article": "die",
+  "gender": "f",
+  "fa": "نمایشگاه",
+  "en": "exhibition, display",
+  "rank": 956
+ },
+ {
+  "word": "Falle",
+  "article": "die",
+  "gender": "f",
+  "fa": "دام",
+  "en": "trap",
+  "rank": 958
+ },
+ {
+  "word": "Frieden",
+  "article": "der",
+  "gender": "m",
+  "fa": "صلح",
+  "en": "peace",
+  "rank": 959
+ },
+ {
+  "word": "Gelegenheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "فرصت",
+  "en": "opportunity, occasion",
+  "rank": 961
+ },
+ {
+  "word": "Lauf",
+  "article": "der",
+  "gender": "m",
+  "fa": "دویدن",
+  "en": "course",
+  "rank": 966
+ },
+ {
+  "word": "Milliarde",
+  "article": "die",
+  "gender": "f",
+  "fa": "میلیارد",
+  "en": "billion",
+  "rank": 967
+ },
+ {
+  "word": "Strecke",
+  "article": "die",
+  "gender": "f",
+  "fa": "مسیر",
+  "en": "distance",
+  "rank": 973
+ },
+ {
+  "word": "Not",
+  "article": "die",
+  "gender": "f",
+  "fa": "نیاز",
+  "en": "need, distress, emergency",
+  "rank": 992
+ },
+ {
+  "word": "Presse",
+  "article": "die",
+  "gender": "f",
+  "fa": "رسانه",
+  "en": "press (media), press (machine)",
+  "rank": 993
+ },
+ {
+  "word": "Produktion",
+  "article": "die",
+  "gender": "f",
+  "fa": "تولید",
+  "en": "production",
+  "rank": 994
+ },
+ {
+  "word": "Sendung",
+  "article": "die",
+  "gender": "f",
+  "fa": "پخش",
+  "en": "broadcast, shipment",
+  "rank": 998
+ },
+ {
+  "word": "Wissenschaft",
+  "article": "die",
+  "gender": "f",
+  "fa": "علم",
+  "en": "science",
+  "rank": 1003
+ },
+ {
+  "word": "Wunder",
+  "article": "das",
+  "gender": "ne",
+  "fa": "معجزه",
+  "en": "miracle, wonder",
+  "rank": 1004
+ },
+ {
+  "word": "Bedarf",
+  "article": "der",
+  "gender": "m",
+  "fa": "نیازمندی",
+  "en": "need, demand",
+  "rank": 1007
+ },
+ {
+  "word": "Bedingung",
+  "article": "die",
+  "gender": "f",
+  "fa": "وضعیت",
+  "en": "condition",
+  "rank": 1008
+ },
+ {
+  "word": "Einführung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مقدمه",
+  "en": "introduction",
+  "rank": 1011
+ },
+ {
+  "word": "Geist",
+  "article": "der",
+  "gender": "m",
+  "fa": "روح",
+  "en": "spirit, ghost, mind",
+  "rank": 1038
+ },
+ {
+  "word": "Verhältnis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نسبت",
+  "en": "relationship, ratio",
+  "rank": 1047
+ },
+ {
+  "word": "Zweifel",
+  "article": "der",
+  "gender": "m",
+  "fa": "شک",
+  "en": "doubt",
+  "rank": 1048
+ },
+ {
+  "word": "Ebene",
+  "article": "die",
+  "gender": "f",
+  "fa": "سطح",
+  "en": "level, plain",
+  "rank": 1054
+ },
+ {
+  "word": "Erinnerung",
+  "article": "die",
+  "gender": "f",
+  "fa": "یادآوری",
+  "en": "memory, recollection",
+  "rank": 1055
+ },
+ {
+  "word": "Handel",
+  "article": "der",
+  "gender": "m",
+  "fa": "تجارت",
+  "en": "trade, commerce",
+  "rank": 1058
+ },
+ {
+  "word": "Hinweis",
+  "article": "der",
+  "gender": "m",
+  "fa": "توجه",
+  "en": "hint, clue, reference",
+  "rank": 1059
+ },
+ {
+  "word": "Institut",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مؤسسه",
+  "en": "institute",
+  "rank": 1060
+ },
+ {
+  "word": "Lager",
+  "article": "das",
+  "gender": "ne",
+  "fa": "انبار",
+  "en": "warehouse, camp, stock",
+  "rank": 1063
+ },
+ {
+  "word": "Reaktion",
+  "article": "die",
+  "gender": "f",
+  "fa": "واکنش",
+  "en": "reaction",
+  "rank": 1065
+ },
+ {
+  "word": "Aufmerksamkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "توجه",
+  "en": "attention",
+  "rank": 1071
+ },
+ {
+  "word": "Gegend",
+  "article": "die",
+  "gender": "f",
+  "fa": "منطقه",
+  "en": "area, region, vicinity",
+  "rank": 1075
+ },
+ {
+  "word": "Kommission",
+  "article": "die",
+  "gender": "f",
+  "fa": "کمیسیون",
+  "en": "commission",
+  "rank": 1078
+ },
+ {
+  "word": "Risiko",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ریسک",
+  "en": "risk",
+  "rank": 1082
+ },
+ {
+  "word": "Stil",
+  "article": "der",
+  "gender": "m",
+  "fa": "سبک",
+  "en": "style",
+  "rank": 1085
+ },
+ {
+  "word": "Stimmung",
+  "article": "die",
+  "gender": "f",
+  "fa": "جو",
+  "en": "mood, atmosphere",
+  "rank": 1086
+ },
+ {
+  "word": "Zuschauer",
+  "article": "der",
+  "gender": "m",
+  "fa": "تماشاگران",
+  "en": "spectator, viewer",
+  "rank": 1093
+ },
+ {
+  "word": "Gewinn",
+  "article": "der",
+  "gender": "m",
+  "fa": "سود",
+  "en": "profit, gain",
+  "rank": 1103
+ },
+ {
+  "word": "Prinzip",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اصل",
+  "en": "principle",
+  "rank": 1110
+ },
+ {
+  "word": "Tradition",
+  "article": "die",
+  "gender": "f",
+  "fa": "سنت",
+  "en": "tradition",
+  "rank": 1114
+ },
+ {
+  "word": "Tätigkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "فعالیت",
+  "en": "activity",
+  "rank": 1116
+ },
+ {
+  "word": "Umwelt",
+  "article": "die",
+  "gender": "f",
+  "fa": "محیط زیست",
+  "en": "environment",
+  "rank": 1117
+ },
+ {
+  "word": "Vorstellung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مقدمه",
+  "en": "idea",
+  "rank": 1119
+ },
+ {
+  "word": "Vorteil",
+  "article": "der",
+  "gender": "m",
+  "fa": "مزیت",
+  "en": "advantage",
+  "rank": 1120
+ },
+ {
+  "word": "Abstand",
+  "article": "der",
+  "gender": "m",
+  "fa": "فاصله",
+  "en": "distance, gap",
+  "rank": 1125
+ },
+ {
+  "word": "Antrag",
+  "article": "der",
+  "gender": "m",
+  "fa": "درخواست، تقاضانامه",
+  "en": "application, request",
+  "rank": 1128
+ },
+ {
+  "word": "Anwendung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مصرف",
+  "en": "application, use",
+  "rank": 1129
+ },
+ {
+  "word": "Bühne",
+  "article": "die",
+  "gender": "f",
+  "fa": "مرحله",
+  "en": "stage",
+  "rank": 1134
+ },
+ {
+  "word": "City",
+  "article": "die",
+  "gender": "f",
+  "fa": "شهر",
+  "en": "city center, downtown",
+  "rank": 1135
+ },
+ {
+  "word": "Parlament",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پارلمان",
+  "en": "parliament",
+  "rank": 1140
+ },
+ {
+  "word": "Respekt",
+  "article": "der",
+  "gender": "m",
+  "fa": "احترام",
+  "en": "respect",
+  "rank": 1143
+ },
+ {
+  "word": "Steuer",
+  "article": "die",
+  "gender": "f",
+  "fa": "مالیات",
+  "en": "tax",
+  "rank": 1145
+ },
+ {
+  "word": "Aufnahme",
+  "article": "die",
+  "gender": "f",
+  "fa": "ثبت",
+  "en": "recording",
+  "rank": 1149
+ },
+ {
+  "word": "Auftritt",
+  "article": "der",
+  "gender": "m",
+  "fa": "عملکرد",
+  "en": "performance",
+  "rank": 1150
+ },
+ {
+  "word": "Förderung",
+  "article": "die",
+  "gender": "f",
+  "fa": "حمایت، تقویت",
+  "en": "support, funding",
+  "rank": 1156
+ },
+ {
+  "word": "News",
+  "article": "die",
+  "gender": "f",
+  "fa": "اخبار",
+  "en": "news",
+  "rank": 1164
+ },
+ {
+  "word": "Publikum",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تماشاگران",
+  "en": "audience",
+  "rank": 1165
+ },
+ {
+  "word": "Sammlung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مجموعه",
+  "en": "collection",
+  "rank": 1168
+ },
+ {
+  "word": "Standard",
+  "article": "der",
+  "gender": "m",
+  "fa": "استاندارد",
+  "en": "standard",
+  "rank": 1170
+ },
+ {
+  "word": "Theorie",
+  "article": "die",
+  "gender": "f",
+  "fa": "نظریه",
+  "en": "theory",
+  "rank": 1172
+ },
+ {
+  "word": "Verständnis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "درک",
+  "en": "understanding",
+  "rank": 1175
+ },
+ {
+  "word": "Beschreibung",
+  "article": "die",
+  "gender": "f",
+  "fa": "توضیحات",
+  "en": "description",
+  "rank": 1179
+ },
+ {
+  "word": "Charakter",
+  "article": "der",
+  "gender": "m",
+  "fa": "شخصیت",
+  "en": "character (personality)",
+  "rank": 1180
+ },
+ {
+  "word": "Realität",
+  "article": "die",
+  "gender": "f",
+  "fa": "واقعیت",
+  "en": "reality",
+  "rank": 1191
+ },
+ {
+  "word": "Republik",
+  "article": "die",
+  "gender": "f",
+  "fa": "جمهوری",
+  "en": "republic",
+  "rank": 1192
+ },
+ {
+  "word": "Zugang",
+  "article": "der",
+  "gender": "m",
+  "fa": "دسترسی",
+  "en": "access, entrance",
+  "rank": 1199
+ },
+ {
+  "word": "Einrichtung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مبلمان",
+  "en": "facility, institution, furnishing",
+  "rank": 1204
+ },
+ {
+  "word": "Experte",
+  "article": "der",
+  "gender": "m",
+  "fa": "کارشناس",
+  "en": "expert",
+  "rank": 1207
+ },
+ {
+  "word": "Gegenteil",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مخالف، برعکس، مقابل، روبه‌رو",
+  "en": "opposite",
+  "rank": 1208
+ },
+ {
+  "word": "Kategorie",
+  "article": "die",
+  "gender": "f",
+  "fa": "دسته‌بندی",
+  "en": "category",
+  "rank": 1212
+ },
+ {
+  "word": "Nutzer",
+  "article": "der",
+  "gender": "m",
+  "fa": "کاربر",
+  "en": "user",
+  "rank": 1217
+ },
+ {
+  "word": "Nutzung",
+  "article": "die",
+  "gender": "f",
+  "fa": "استفاده کنید",
+  "en": "use, usage",
+  "rank": 1218
+ },
+ {
+  "word": "Posten",
+  "article": "der",
+  "gender": "m",
+  "fa": "مورد",
+  "en": "post, item, position",
+  "rank": 1220
+ },
+ {
+  "word": "Wechsel",
+  "article": "der",
+  "gender": "m",
+  "fa": "تغییر",
+  "en": "change, shift",
+  "rank": 1227
+ },
+ {
+  "word": "Ansicht",
+  "article": "die",
+  "gender": "f",
+  "fa": "مشاهده",
+  "en": "view, opinion",
+  "rank": 1228
+ },
+ {
+  "word": "Design",
+  "article": "das",
+  "gender": "ne",
+  "fa": "طراحی",
+  "en": "design",
+  "rank": 1235
+ },
+ {
+  "word": "Untersuchung",
+  "article": "die",
+  "gender": "f",
+  "fa": "معاینه، بررسی",
+  "en": "examination, investigation",
+  "rank": 1247
+ },
+ {
+  "word": "Anhänger",
+  "article": "der",
+  "gender": "m",
+  "fa": "تریلر",
+  "en": "follower, supporter, trailer",
+  "rank": 1249
+ },
+ {
+  "word": "Anlass",
+  "article": "der",
+  "gender": "m",
+  "fa": "مناسبت",
+  "en": "occasion, reason",
+  "rank": 1250
+ },
+ {
+  "word": "Dauer",
+  "article": "die",
+  "gender": "f",
+  "fa": "مدت زمان",
+  "en": "duration",
+  "rank": 1253
+ },
+ {
+  "word": "Einheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "واحد",
+  "en": "unit",
+  "rank": 1255
+ },
+ {
+  "word": "Gewicht",
+  "article": "das",
+  "gender": "ne",
+  "fa": "وزن",
+  "en": "weight",
+  "rank": 1257
+ },
+ {
+  "word": "Hersteller",
+  "article": "der",
+  "gender": "m",
+  "fa": "تولیدکننده",
+  "en": "manufacturer",
+  "rank": 1258
+ },
+ {
+  "word": "Minister",
+  "article": "der",
+  "gender": "m",
+  "fa": "وزیر",
+  "en": "minister",
+  "rank": 1261
+ },
+ {
+  "word": "Niveau",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سطح",
+  "en": "level",
+  "rank": 1262
+ },
+ {
+  "word": "Software",
+  "article": "die",
+  "gender": "f",
+  "fa": "نرم‌افزار",
+  "en": "software",
+  "rank": 1266
+ },
+ {
+  "word": "Abteilung",
+  "article": "die",
+  "gender": "f",
+  "fa": "بخش",
+  "en": "department",
+  "rank": 1277
+ },
+ {
+  "word": "Fläche",
+  "article": "die",
+  "gender": "f",
+  "fa": "منطقه",
+  "en": "surface, area",
+  "rank": 1283
+ },
+ {
+  "word": "Medizin",
+  "article": "die",
+  "gender": "f",
+  "fa": "پزشکی",
+  "en": "medicine",
+  "rank": 1289
+ },
+ {
+  "word": "Pflicht",
+  "article": "die",
+  "gender": "f",
+  "fa": "وظیفه، تکلیف",
+  "en": "duty",
+  "rank": 1293
+ },
+ {
+  "word": "Beweis",
+  "article": "der",
+  "gender": "m",
+  "fa": "مدرک",
+  "en": "proof, evidence",
+  "rank": 1299
+ },
+ {
+  "word": "Kommunikation",
+  "article": "die",
+  "gender": "f",
+  "fa": "ارتباطات",
+  "en": "communication",
+  "rank": 1304
+ },
+ {
+  "word": "Manager",
+  "article": "der",
+  "gender": "m",
+  "fa": "مدیر",
+  "en": "manager",
+  "rank": 1307
+ },
+ {
+  "word": "Media",
+  "article": "die",
+  "gender": "pl",
+  "fa": "رسانه‌ها",
+  "en": "media",
+  "rank": 1308
+ },
+ {
+  "word": "Mühe",
+  "article": "die",
+  "gender": "f",
+  "fa": "تلاش",
+  "en": "effort",
+  "rank": 1309
+ },
+ {
+  "word": "Rang",
+  "article": "der",
+  "gender": "m",
+  "fa": "رتبه",
+  "en": "rank",
+  "rank": 1312
+ },
+ {
+  "word": "Besitz",
+  "article": "der",
+  "gender": "m",
+  "fa": "مالکیت",
+  "en": "possession, property",
+  "rank": 1326
+ },
+ {
+  "word": "Detail",
+  "article": "das",
+  "gender": "ne",
+  "fa": "جزئیات",
+  "en": "detail",
+  "rank": 1328
+ },
+ {
+  "word": "Figur",
+  "article": "die",
+  "gender": "f",
+  "fa": "شکل",
+  "en": "figure, shape, character",
+  "rank": 1332
+ },
+ {
+  "word": "Flucht",
+  "article": "die",
+  "gender": "f",
+  "fa": "فرار",
+  "en": "escape, flight",
+  "rank": 1333
+ },
+ {
+  "word": "Formel",
+  "article": "die",
+  "gender": "f",
+  "fa": "فرمول",
+  "en": "formula",
+  "rank": 1334
+ },
+ {
+  "word": "Griff",
+  "article": "der",
+  "gender": "m",
+  "fa": "دسته",
+  "en": "grip, handle",
+  "rank": 1335
+ },
+ {
+  "word": "Mut",
+  "article": "der",
+  "gender": "m",
+  "fa": "شجاعت",
+  "en": "courage",
+  "rank": 1340
+ },
+ {
+  "word": "Phase",
+  "article": "die",
+  "gender": "f",
+  "fa": "فاز",
+  "en": "phase",
+  "rank": 1342
+ },
+ {
+  "word": "Prof",
+  "article": "der",
+  "gender": "m",
+  "fa": "پروفسور",
+  "en": "professor (informal)",
+  "rank": 1343
+ },
+ {
+  "word": "Teilnahme",
+  "article": "die",
+  "gender": "f",
+  "fa": "مشارکت",
+  "en": "participation",
+  "rank": 1345
+ },
+ {
+  "word": "Übersetzung",
+  "article": "die",
+  "gender": "f",
+  "fa": "ترجمه",
+  "en": "translation",
+  "rank": 1348
+ },
+ {
+  "word": "Ausdruck",
+  "article": "der",
+  "gender": "m",
+  "fa": "چاپ‌شده",
+  "en": "expression",
+  "rank": 1349
+ },
+ {
+  "word": "Bewohner",
+  "article": "der",
+  "gender": "m",
+  "fa": "ساکن، مقیم (خانه سالمندان)",
+  "en": "resident (e.g. of a care home), inhabitant",
+  "rank": 1352
+ },
+ {
+  "word": "Code",
+  "article": "der",
+  "gender": "m",
+  "fa": "کد",
+  "en": "code",
+  "rank": 1354
+ },
+ {
+  "word": "Debatte",
+  "article": "die",
+  "gender": "f",
+  "fa": "بحث",
+  "en": "debate",
+  "rank": 1355
+ },
+ {
+  "word": "Ehre",
+  "article": "die",
+  "gender": "f",
+  "fa": "عزت",
+  "en": "honor, glory",
+  "rank": 1358
+ },
+ {
+  "word": "Forum",
+  "article": "das",
+  "gender": "ne",
+  "fa": "انجمن",
+  "en": "forum",
+  "rank": 1361
+ },
+ {
+  "word": "Geschmack",
+  "article": "der",
+  "gender": "m",
+  "fa": "طعم",
+  "en": "taste, flavor",
+  "rank": 1363
+ },
+ {
+  "word": "Journalist",
+  "article": "der",
+  "gender": "m",
+  "fa": "خبرنگار",
+  "en": "journalist",
+  "rank": 1366
+ },
+ {
+  "word": "Personal",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کارکنان",
+  "en": "staff",
+  "rank": 1372
+ },
+ {
+  "word": "Schmerz",
+  "article": "der",
+  "gender": "m",
+  "fa": "درد",
+  "en": "pain",
+  "rank": 1374
+ },
+ {
+  "word": "Schwanz",
+  "article": "der",
+  "gender": "m",
+  "fa": "دم",
+  "en": "tail",
+  "rank": 1375
+ },
+ {
+  "word": "Schwierigkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "سختی",
+  "en": "difficulty",
+  "rank": 1376
+ },
+ {
+  "word": "Spur",
+  "article": "die",
+  "gender": "f",
+  "fa": "خط (جاده)، رد",
+  "en": "lane, trace",
+  "rank": 1377
+ },
+ {
+  "word": "Gemeinschaft",
+  "article": "die",
+  "gender": "f",
+  "fa": "جامعه",
+  "en": "community",
+  "rank": 1395
+ },
+ {
+  "word": "Marke",
+  "article": "die",
+  "gender": "f",
+  "fa": "برند",
+  "en": "brand, mark, stamp",
+  "rank": 1399
+ },
+ {
+  "word": "Schnitt",
+  "article": "der",
+  "gender": "m",
+  "fa": "بُریدن",
+  "en": "cut, section, slice",
+  "rank": 1402
+ },
+ {
+  "word": "Silber",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نقره",
+  "en": "silver",
+  "rank": 1403
+ },
+ {
+  "word": "Status",
+  "article": "der",
+  "gender": "m",
+  "fa": "وضعیت",
+  "en": "status",
+  "rank": 1405
+ },
+ {
+  "word": "Anwalt",
+  "article": "der",
+  "gender": "m",
+  "fa": "وکیل",
+  "en": "lawyer",
+  "rank": 1415
+ },
+ {
+  "word": "Engel",
+  "article": "der",
+  "gender": "m",
+  "fa": "فرشته",
+  "en": "angel",
+  "rank": 1422
+ },
+ {
+  "word": "Krise",
+  "article": "die",
+  "gender": "f",
+  "fa": "بحران",
+  "en": "crisis",
+  "rank": 1426
+ },
+ {
+  "word": "Methode",
+  "article": "die",
+  "gender": "f",
+  "fa": "روش",
+  "en": "method",
+  "rank": 1427
+ },
+ {
+  "word": "Mist",
+  "article": "der",
+  "gender": "m",
+  "fa": "وای خدای من",
+  "en": "manure, crap",
+  "rank": 1429
+ },
+ {
+  "word": "Strafe",
+  "article": "die",
+  "gender": "f",
+  "fa": "جریمه",
+  "en": "punishment, penalty",
+  "rank": 1432
+ },
+ {
+  "word": "Sturm",
+  "article": "der",
+  "gender": "m",
+  "fa": "طوفان",
+  "en": "storm",
+  "rank": 1433
+ },
+ {
+  "word": "Zeitraum",
+  "article": "der",
+  "gender": "m",
+  "fa": "نقطه",
+  "en": "period, time frame",
+  "rank": 1441
+ },
+ {
+  "word": "Abschnitt",
+  "article": "der",
+  "gender": "m",
+  "fa": "بخش",
+  "en": "section, paragraph",
+  "rank": 1443
+ },
+ {
+  "word": "Einwohner",
+  "article": "der",
+  "gender": "m",
+  "fa": "ساکنان",
+  "en": "inhabitant",
+  "rank": 1449
+ },
+ {
+  "word": "Geburt",
+  "article": "die",
+  "gender": "f",
+  "fa": "تولد",
+  "en": "birth",
+  "rank": 1454
+ },
+ {
+  "word": "Kern",
+  "article": "der",
+  "gender": "m",
+  "fa": "هسته",
+  "en": "core",
+  "rank": 1458
+ },
+ {
+  "word": "Kreuz",
+  "article": "das",
+  "gender": "ne",
+  "fa": "صلیب",
+  "en": "cross",
+  "rank": 1459
+ },
+ {
+  "word": "Planung",
+  "article": "die",
+  "gender": "f",
+  "fa": "برنامه‌ریزی",
+  "en": "planning",
+  "rank": 1462
+ },
+ {
+  "word": "Schatten",
+  "article": "der",
+  "gender": "m",
+  "fa": "سایه",
+  "en": "shadow",
+  "rank": 1463
+ },
+ {
+  "word": "Unternehmer",
+  "article": "der",
+  "gender": "m",
+  "fa": "کارآفرین",
+  "en": "entrepreneur, businessman",
+  "rank": 1468
+ },
+ {
+  "word": "Verbrechen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "جرم",
+  "en": "crime",
+  "rank": 1470
+ },
+ {
+  "word": "Veränderung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تغییر",
+  "en": "change, alteration",
+  "rank": 1472
+ },
+ {
+  "word": "Wolle",
+  "article": "die",
+  "gender": "f",
+  "fa": "پشم",
+  "en": "wool",
+  "rank": 1477
+ },
+ {
+  "word": "Änderung",
+  "article": "die",
+  "gender": "f",
+  "fa": "اصلاحیه",
+  "en": "change",
+  "rank": 1478
+ },
+ {
+  "word": "Übersicht",
+  "article": "die",
+  "gender": "f",
+  "fa": "نمای کلی",
+  "en": "overview",
+  "rank": 1479
+ },
+ {
+  "word": "Arbeitgeber",
+  "article": "der",
+  "gender": "m",
+  "fa": "کارفرما",
+  "en": "employer",
+  "rank": 1480
+ },
+ {
+  "word": "Besitzer",
+  "article": "der",
+  "gender": "m",
+  "fa": "مالک",
+  "en": "owner",
+  "rank": 1484
+ },
+ {
+  "word": "Blog",
+  "article": "der",
+  "gender": "m",
+  "fa": "وبلاگ",
+  "en": "blog",
+  "rank": 1485
+ },
+ {
+  "word": "Fakt",
+  "article": "der",
+  "gender": "m",
+  "fa": "واقعیت",
+  "en": "fact",
+  "rank": 1489
+ },
+ {
+  "word": "Hochschule",
+  "article": "die",
+  "gender": "f",
+  "fa": "دانشگاه",
+  "en": "university, college",
+  "rank": 1492
+ },
+ {
+  "word": "Operation",
+  "article": "die",
+  "gender": "f",
+  "fa": "عمل جراحی",
+  "en": "operation, surgery",
+  "rank": 1499
+ },
+ {
+  "word": "Pfarrer",
+  "article": "der",
+  "gender": "m",
+  "fa": "کشیش",
+  "en": "pastor",
+  "rank": 1500
+ },
+ {
+  "word": "Pflege",
+  "article": "die",
+  "gender": "f",
+  "fa": "مراقبت",
+  "en": "care",
+  "rank": 1501
+ },
+ {
+  "word": "Profil",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پروفایل",
+  "en": "profile",
+  "rank": 1502
+ },
+ {
+  "word": "Sender",
+  "article": "der",
+  "gender": "m",
+  "fa": "کانال",
+  "en": "sender",
+  "rank": 1504
+ },
+ {
+  "word": "Sieger",
+  "article": "der",
+  "gender": "m",
+  "fa": "برنده",
+  "en": "winner",
+  "rank": 1505
+ },
+ {
+  "word": "Statistik",
+  "article": "die",
+  "gender": "f",
+  "fa": "آمار",
+  "en": "statistics",
+  "rank": 1507
+ },
+ {
+  "word": "Umfeld",
+  "article": "das",
+  "gender": "ne",
+  "fa": "محیط زیست",
+  "en": "environment, surroundings",
+  "rank": 1511
+ },
+ {
+  "word": "User",
+  "article": "der",
+  "gender": "m",
+  "fa": "کاربر",
+  "en": "user",
+  "rank": 1512
+ },
+ {
+  "word": "Weltkrieg",
+  "article": "der",
+  "gender": "m",
+  "fa": "جنگ جهانی",
+  "en": "world war",
+  "rank": 1515
+ },
+ {
+  "word": "Festival",
+  "article": "das",
+  "gender": "ne",
+  "fa": "جشنواره",
+  "en": "festival",
+  "rank": 1524
+ },
+ {
+  "word": "Geschwindigkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "سرعت",
+  "en": "speed",
+  "rank": 1528
+ },
+ {
+  "word": "Herkunft",
+  "article": "die",
+  "gender": "f",
+  "fa": "منشأ",
+  "en": "origin",
+  "rank": 1530
+ },
+ {
+  "word": "Humor",
+  "article": "der",
+  "gender": "m",
+  "fa": "شوخ‌طبعی",
+  "en": "humor",
+  "rank": 1532
+ },
+ {
+  "word": "Kanal",
+  "article": "der",
+  "gender": "m",
+  "fa": "کانال",
+  "en": "canal, channel",
+  "rank": 1534
+ },
+ {
+  "word": "Stellung",
+  "article": "die",
+  "gender": "f",
+  "fa": "موقعیت",
+  "en": "position, stance",
+  "rank": 1541
+ },
+ {
+  "word": "Variante",
+  "article": "die",
+  "gender": "f",
+  "fa": "گوناگون",
+  "en": "variant, version",
+  "rank": 1543
+ },
+ {
+  "word": "Augenblick",
+  "article": "der",
+  "gender": "m",
+  "fa": "لحظه",
+  "en": "moment, instant",
+  "rank": 1547
+ },
+ {
+  "word": "Community",
+  "article": "die",
+  "gender": "f",
+  "fa": "جامعه",
+  "en": "community",
+  "rank": 1551
+ },
+ {
+  "word": "Frühjahr",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بهار",
+  "en": "spring (season)",
+  "rank": 1552
+ },
+ {
+  "word": "Graf",
+  "article": "der",
+  "gender": "m",
+  "fa": "شمردن",
+  "en": "count (nobility)",
+  "rank": 1554
+ },
+ {
+  "word": "Kombination",
+  "article": "die",
+  "gender": "f",
+  "fa": "ترکیب",
+  "en": "combination",
+  "rank": 1556
+ },
+ {
+  "word": "Papst",
+  "article": "der",
+  "gender": "m",
+  "fa": "پاپ",
+  "en": "Pope",
+  "rank": 1562
+ },
+ {
+  "word": "Rand",
+  "article": "der",
+  "gender": "m",
+  "fa": "لبه",
+  "en": "edge, rim, border",
+  "rank": 1564
+ },
+ {
+  "word": "Server",
+  "article": "der",
+  "gender": "m",
+  "fa": "سرور",
+  "en": "server",
+  "rank": 1567
+ },
+ {
+  "word": "Verbot",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ممنوعیت",
+  "en": "prohibition, ban",
+  "rank": 1570
+ },
+ {
+  "word": "Vortrag",
+  "article": "der",
+  "gender": "m",
+  "fa": "سخنرانی",
+  "en": "lecture, presentation",
+  "rank": 1573
+ },
+ {
+  "word": "Absicht",
+  "article": "die",
+  "gender": "f",
+  "fa": "نیت",
+  "en": "intention, purpose",
+  "rank": 1574
+ },
+ {
+  "word": "Bock",
+  "article": "der",
+  "gender": "m",
+  "fa": "بز",
+  "en": "male goat, (colloquial) desire, urge",
+  "rank": 1582
+ },
+ {
+  "word": "Christ",
+  "article": "der",
+  "gender": "m",
+  "fa": "مسیحی",
+  "en": "Christian",
+  "rank": 1583
+ },
+ {
+  "word": "Führer",
+  "article": "der",
+  "gender": "m",
+  "fa": "راهنما",
+  "en": "leader, guide",
+  "rank": 1589
+ },
+ {
+  "word": "Gefängnis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "زندان",
+  "en": "prison, jail",
+  "rank": 1590
+ },
+ {
+  "word": "Lehre",
+  "article": "die",
+  "gender": "f",
+  "fa": "تدریس",
+  "en": "teaching, doctrine, apprenticeship",
+  "rank": 1598
+ },
+ {
+  "word": "Management",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مدیریت",
+  "en": "management",
+  "rank": 1602
+ },
+ {
+  "word": "Tat",
+  "article": "die",
+  "gender": "f",
+  "fa": "عمل کرد",
+  "en": "deed, act",
+  "rank": 1608
+ },
+ {
+  "word": "Trend",
+  "article": "der",
+  "gender": "m",
+  "fa": "روند",
+  "en": "trend",
+  "rank": 1609
+ },
+ {
+  "word": "Vorbereitung",
+  "article": "die",
+  "gender": "f",
+  "fa": "آماده‌سازی",
+  "en": "preparation",
+  "rank": 1614
+ },
+ {
+  "word": "Zufall",
+  "article": "der",
+  "gender": "m",
+  "fa": "اتفاق، تصادف",
+  "en": "coincidence",
+  "rank": 1617
+ },
+ {
+  "word": "Bescheid",
+  "article": "der",
+  "gender": "m",
+  "fa": "نامه رسمی، حکم اداری",
+  "en": "official notice, decision",
+  "rank": 1620
+ },
+ {
+  "word": "Bezirk",
+  "article": "der",
+  "gender": "m",
+  "fa": "ناحیه",
+  "en": "district",
+  "rank": 1622
+ },
+ {
+  "word": "Brand",
+  "article": "der",
+  "gender": "m",
+  "fa": "آتش",
+  "en": "fire",
+  "rank": 1623
+ },
+ {
+  "word": "Landwirtschaft",
+  "article": "die",
+  "gender": "f",
+  "fa": "کشاورزی",
+  "en": "agriculture, farming",
+  "rank": 1633
+ },
+ {
+  "word": "Last",
+  "article": "die",
+  "gender": "f",
+  "fa": "بارگذاری",
+  "en": "load, burden",
+  "rank": 1634
+ },
+ {
+  "word": "Studio",
+  "article": "das",
+  "gender": "ne",
+  "fa": "استودیو",
+  "en": "studio",
+  "rank": 1641
+ },
+ {
+  "word": "Summe",
+  "article": "die",
+  "gender": "f",
+  "fa": "مجموع",
+  "en": "sum, total",
+  "rank": 1642
+ },
+ {
+  "word": "Drittel",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سوم",
+  "en": "third (fraction)",
+  "rank": 1662
+ },
+ {
+  "word": "Heim",
+  "article": "das",
+  "gender": "ne",
+  "fa": "خانه",
+  "en": "home, abode",
+  "rank": 1669
+ },
+ {
+  "word": "Jahrzehnt",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دهه",
+  "en": "decade",
+  "rank": 1673
+ },
+ {
+  "word": "Motto",
+  "article": "das",
+  "gender": "ne",
+  "fa": "شعار",
+  "en": "motto, slogan",
+  "rank": 1680
+ },
+ {
+  "word": "Schrift",
+  "article": "die",
+  "gender": "f",
+  "fa": "فونت",
+  "en": "writing, script, font",
+  "rank": 1683
+ },
+ {
+  "word": "Strategie",
+  "article": "die",
+  "gender": "f",
+  "fa": "استراتژی",
+  "en": "strategy",
+  "rank": 1686
+ },
+ {
+  "word": "Struktur",
+  "article": "die",
+  "gender": "f",
+  "fa": "ساختار",
+  "en": "structure",
+  "rank": 1687
+ },
+ {
+  "word": "Stufe",
+  "article": "die",
+  "gender": "f",
+  "fa": "سطح",
+  "en": "step, level, stage",
+  "rank": 1688
+ },
+ {
+  "word": "Stärke",
+  "article": "die",
+  "gender": "f",
+  "fa": "قوت، قدرت، نیرو، توان",
+  "en": "strength, starch",
+  "rank": 1689
+ },
+ {
+  "word": "Anbieter",
+  "article": "der",
+  "gender": "m",
+  "fa": "ارائه‌دهنده",
+  "en": "provider",
+  "rank": 1700
+ },
+ {
+  "word": "Anfrage",
+  "article": "die",
+  "gender": "f",
+  "fa": "استعلام",
+  "en": "inquiry",
+  "rank": 1702
+ },
+ {
+  "word": "Gegenwart",
+  "article": "die",
+  "gender": "f",
+  "fa": "حاضر",
+  "en": "present (time)",
+  "rank": 1715
+ },
+ {
+  "word": "Handlung",
+  "article": "die",
+  "gender": "f",
+  "fa": "خلاصه داستان",
+  "en": "action, plot (of a story), shop",
+  "rank": 1721
+ },
+ {
+  "word": "Konkurrenz",
+  "article": "die",
+  "gender": "f",
+  "fa": "مسابقه",
+  "en": "competition",
+  "rank": 1723
+ },
+ {
+  "word": "Schlag",
+  "article": "der",
+  "gender": "m",
+  "fa": "سکته‌ی مغزی",
+  "en": "hit, blow, beat",
+  "rank": 1734
+ },
+ {
+  "word": "Turnier",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مسابقهٔ حذفی",
+  "en": "tournament",
+  "rank": 1740
+ },
+ {
+  "word": "Vorbild",
+  "article": "das",
+  "gender": "ne",
+  "fa": "الگوی رفتاری",
+  "en": "role model, example",
+  "rank": 1741
+ },
+ {
+  "word": "Weile",
+  "article": "die",
+  "gender": "f",
+  "fa": "در حالی که",
+  "en": "while, a short time",
+  "rank": 1743
+ },
+ {
+  "word": "Wissenschaftler",
+  "article": "der",
+  "gender": "m",
+  "fa": "دانشمندان",
+  "en": "scientist",
+  "rank": 1744
+ },
+ {
+  "word": "Abenteuer",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ماجراجویی",
+  "en": "adventure",
+  "rank": 1746
+ },
+ {
+  "word": "Archiv",
+  "article": "das",
+  "gender": "ne",
+  "fa": "آرشیو",
+  "en": "archive",
+  "rank": 1747
+ },
+ {
+  "word": "Effekt",
+  "article": "der",
+  "gender": "m",
+  "fa": "اثر",
+  "en": "effect",
+  "rank": 1749
+ },
+ {
+  "word": "Element",
+  "article": "das",
+  "gender": "ne",
+  "fa": "عنصر",
+  "en": "element",
+  "rank": 1750
+ },
+ {
+  "word": "Ereignis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "رویداد",
+  "en": "event",
+  "rank": 1751
+ },
+ {
+  "word": "Fähigkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "توانایی",
+  "en": "ability",
+  "rank": 1755
+ },
+ {
+  "word": "Game",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بازی",
+  "en": "game",
+  "rank": 1756
+ },
+ {
+  "word": "Kerl",
+  "article": "der",
+  "gender": "m",
+  "fa": "مرد، یارو",
+  "en": "guy, fellow",
+  "rank": 1763
+ },
+ {
+  "word": "Netzwerk",
+  "article": "das",
+  "gender": "ne",
+  "fa": "شبکه",
+  "en": "network",
+  "rank": 1768
+ },
+ {
+  "word": "Schuss",
+  "article": "der",
+  "gender": "m",
+  "fa": "شلیک",
+  "en": "shot",
+  "rank": 1772
+ },
+ {
+  "word": "Schönheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "زیبایی",
+  "en": "beauty",
+  "rank": 1773
+ },
+ {
+  "word": "Unterhaltung",
+  "article": "die",
+  "gender": "f",
+  "fa": "سرگرمی",
+  "en": "entertainment",
+  "rank": 1777
+ },
+ {
+  "word": "Wesen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "طبیعت",
+  "en": "being, essence, creature",
+  "rank": 1779
+ },
+ {
+  "word": "Überblick",
+  "article": "der",
+  "gender": "m",
+  "fa": "نمای کلی",
+  "en": "overview, summary",
+  "rank": 1780
+ },
+ {
+  "word": "Beamte",
+  "article": "der",
+  "gender": "m",
+  "fa": "کارمندان دولت",
+  "en": "official, civil servant",
+  "rank": 1785
+ },
+ {
+  "word": "Chat",
+  "article": "der",
+  "gender": "m",
+  "fa": "گفتگو",
+  "en": "chat",
+  "rank": 1786
+ },
+ {
+  "word": "Chemie",
+  "article": "die",
+  "gender": "f",
+  "fa": "شیمی",
+  "en": "chemistry",
+  "rank": 1787
+ },
+ {
+  "word": "Format",
+  "article": "das",
+  "gender": "ne",
+  "fa": "قالب",
+  "en": "format",
+  "rank": 1792
+ },
+ {
+  "word": "Kandidat",
+  "article": "der",
+  "gender": "m",
+  "fa": "نامزد",
+  "en": "candidate",
+  "rank": 1795
+ },
+ {
+  "word": "Mischung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مخلوط",
+  "en": "mixture",
+  "rank": 1796
+ },
+ {
+  "word": "Pop",
+  "article": "der",
+  "gender": "m",
+  "fa": "پاپ",
+  "en": "pop (music)",
+  "rank": 1801
+ },
+ {
+  "word": "Sitzung",
+  "article": "die",
+  "gender": "f",
+  "fa": "جلسه",
+  "en": "meeting, session",
+  "rank": 1804
+ },
+ {
+  "word": "Wachstum",
+  "article": "das",
+  "gender": "ne",
+  "fa": "رشد",
+  "en": "growth",
+  "rank": 1812
+ },
+ {
+  "word": "Account",
+  "article": "der",
+  "gender": "m",
+  "fa": "حساب",
+  "en": "account",
+  "rank": 1816
+ },
+ {
+  "word": "Atmosphäre",
+  "article": "die",
+  "gender": "f",
+  "fa": "جو",
+  "en": "atmosphere",
+  "rank": 1817
+ },
+ {
+  "word": "Ernährung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تغذیه",
+  "en": "nutrition, diet",
+  "rank": 1824
+ },
+ {
+  "word": "Held",
+  "article": "der",
+  "gender": "m",
+  "fa": "قهرمان",
+  "en": "hero",
+  "rank": 1833
+ },
+ {
+  "word": "Konflikt",
+  "article": "der",
+  "gender": "m",
+  "fa": "درگیری",
+  "en": "conflict",
+  "rank": 1834
+ },
+ {
+  "word": "Schneider",
+  "article": "der",
+  "gender": "m",
+  "fa": "خیاط",
+  "en": "tailor",
+  "rank": 1840
+ },
+ {
+  "word": "Umfrage",
+  "article": "die",
+  "gender": "f",
+  "fa": "نظرسنجی",
+  "en": "survey",
+  "rank": 1843
+ },
+ {
+  "word": "Deal",
+  "article": "der",
+  "gender": "m",
+  "fa": "معامله",
+  "en": "deal",
+  "rank": 1851
+ },
+ {
+  "word": "Definition",
+  "article": "die",
+  "gender": "f",
+  "fa": "تعریف",
+  "en": "definition",
+  "rank": 1852
+ },
+ {
+  "word": "Gerechtigkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "عدالت",
+  "en": "justice, fairness",
+  "rank": 1858
+ },
+ {
+  "word": "Kapitän",
+  "article": "der",
+  "gender": "m",
+  "fa": "کاپیتان",
+  "en": "captain",
+  "rank": 1862
+ },
+ {
+  "word": "Perspektive",
+  "article": "die",
+  "gender": "f",
+  "fa": "دیدگاه",
+  "en": "perspective",
+  "rank": 1867
+ },
+ {
+  "word": "Regelung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مقررات",
+  "en": "regulation",
+  "rank": 1869
+ },
+ {
+  "word": "Teufel",
+  "article": "der",
+  "gender": "m",
+  "fa": "شیطان",
+  "en": "devil",
+  "rank": 1870
+ },
+ {
+  "word": "Vorsicht",
+  "article": "die",
+  "gender": "f",
+  "fa": "احتیاط",
+  "en": "caution, care",
+  "rank": 1875
+ },
+ {
+  "word": "Aufstieg",
+  "article": "der",
+  "gender": "m",
+  "fa": "تبلیغات",
+  "en": "ascent, rise",
+  "rank": 1881
+ },
+ {
+  "word": "Edition",
+  "article": "die",
+  "gender": "f",
+  "fa": "نسخه",
+  "en": "edition",
+  "rank": 1887
+ },
+ {
+  "word": "Front",
+  "article": "die",
+  "gender": "f",
+  "fa": "جلویی",
+  "en": "front",
+  "rank": 1892
+ },
+ {
+  "word": "Gehalt",
+  "article": "das",
+  "gender": "ne",
+  "fa": "حقوق",
+  "en": "salary",
+  "rank": 1893
+ },
+ {
+  "word": "Jäger",
+  "article": "der",
+  "gender": "m",
+  "fa": "شکارچی",
+  "en": "hunter",
+  "rank": 1896
+ },
+ {
+  "word": "King",
+  "article": "der",
+  "gender": "m",
+  "fa": "پادشاه",
+  "en": "king",
+  "rank": 1897
+ },
+ {
+  "word": "Rente",
+  "article": "die",
+  "gender": "f",
+  "fa": "حقوق بازنشستگی",
+  "en": "pension",
+  "rank": 1900
+ },
+ {
+  "word": "Verbesserung",
+  "article": "die",
+  "gender": "f",
+  "fa": "بهبود",
+  "en": "improvement",
+  "rank": 1906
+ },
+ {
+  "word": "Versicherung",
+  "article": "die",
+  "gender": "f",
+  "fa": "بیمه",
+  "en": "insurance",
+  "rank": 1907
+ },
+ {
+  "word": "Aussicht",
+  "article": "die",
+  "gender": "f",
+  "fa": "منظره، چشم‌انداز",
+  "en": "view, prospect",
+  "rank": 1916
+ },
+ {
+  "word": "Cup",
+  "article": "der",
+  "gender": "m",
+  "fa": "جام",
+  "en": "cup",
+  "rank": 1919
+ },
+ {
+  "word": "Entfernung",
+  "article": "die",
+  "gender": "f",
+  "fa": "فاصله",
+  "en": "distance",
+  "rank": 1921
+ },
+ {
+  "word": "Eröffnung",
+  "article": "die",
+  "gender": "f",
+  "fa": "گشایش",
+  "en": "opening, inauguration",
+  "rank": 1924
+ },
+ {
+  "word": "Geheimnis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مخفی",
+  "en": "secret",
+  "rank": 1928
+ },
+ {
+  "word": "Kohle",
+  "article": "die",
+  "gender": "f",
+  "fa": "زغال‌سنگ",
+  "en": "coal",
+  "rank": 1935
+ },
+ {
+  "word": "Oberfläche",
+  "article": "die",
+  "gender": "f",
+  "fa": "سطح",
+  "en": "surface",
+  "rank": 1939
+ },
+ {
+  "word": "Option",
+  "article": "die",
+  "gender": "f",
+  "fa": "گزینه",
+  "en": "option",
+  "rank": 1941
+ },
+ {
+  "word": "Verteidigung",
+  "article": "die",
+  "gender": "f",
+  "fa": "دفاع",
+  "en": "defense",
+  "rank": 1956
+ },
+ {
+  "word": "Beratung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مشاوره",
+  "en": "consultation, advice",
+  "rank": 1962
+ },
+ {
+  "word": "Center",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مرکز",
+  "en": "center",
+  "rank": 1966
+ },
+ {
+  "word": "Einkommen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "درآمد",
+  "en": "income",
+  "rank": 1968
+ },
+ {
+  "word": "Fokus",
+  "article": "der",
+  "gender": "m",
+  "fa": "تمرکز",
+  "en": "focus",
+  "rank": 1970
+ },
+ {
+  "word": "Forscher",
+  "article": "der",
+  "gender": "m",
+  "fa": "پژوهشگر",
+  "en": "researcher",
+  "rank": 1971
+ },
+ {
+  "word": "Hafen",
+  "article": "der",
+  "gender": "m",
+  "fa": "بندر",
+  "en": "port",
+  "rank": 1975
+ },
+ {
+  "word": "Nation",
+  "article": "die",
+  "gender": "f",
+  "fa": "ملت",
+  "en": "nation",
+  "rank": 1976
+ },
+ {
+  "word": "Spannung",
+  "article": "die",
+  "gender": "f",
+  "fa": "هیجان",
+  "en": "tension, suspense",
+  "rank": 1979
+ },
+ {
+  "word": "Trennung",
+  "article": "die",
+  "gender": "f",
+  "fa": "جدایی",
+  "en": "separation, divorce",
+  "rank": 1980
+ },
+ {
+  "word": "Bewertung",
+  "article": "die",
+  "gender": "f",
+  "fa": "امتیاز",
+  "en": "rating, evaluation",
+  "rank": 1991
+ },
+ {
+  "word": "Chaos",
+  "article": "das",
+  "gender": "ne",
+  "fa": "هرج‌ومرج",
+  "en": "chaos",
+  "rank": 1993
+ },
+ {
+  "word": "Feind",
+  "article": "der",
+  "gender": "m",
+  "fa": "دشمن",
+  "en": "enemy",
+  "rank": 1999
+ },
+ {
+  "word": "Flügel",
+  "article": "der",
+  "gender": "m",
+  "fa": "بال",
+  "en": "wing, grand piano",
+  "rank": 2000
+ },
+ {
+  "word": "Gebrauch",
+  "article": "der",
+  "gender": "m",
+  "fa": "مصرف",
+  "en": "use, usage",
+  "rank": 2002
+ },
+ {
+  "word": "Haufen",
+  "article": "der",
+  "gender": "m",
+  "fa": "توده",
+  "en": "heap, pile, bunch",
+  "rank": 2003
+ },
+ {
+  "word": "Haushalt",
+  "article": "der",
+  "gender": "m",
+  "fa": "خانوار",
+  "en": "household, budget",
+  "rank": 2004
+ },
+ {
+  "word": "Kindheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "کودکی",
+  "en": "childhood",
+  "rank": 2008
+ },
+ {
+  "word": "Lady",
+  "article": "die",
+  "gender": "f",
+  "fa": "بانو",
+  "en": "lady",
+  "rank": 2012
+ },
+ {
+  "word": "Militär",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نظامی",
+  "en": "military",
+  "rank": 2017
+ },
+ {
+  "word": "Schriftsteller",
+  "article": "der",
+  "gender": "m",
+  "fa": "نویسنده",
+  "en": "writer, author",
+  "rank": 2024
+ },
+ {
+  "word": "Sprecher",
+  "article": "der",
+  "gender": "m",
+  "fa": "سخنران",
+  "en": "speaker, spokesperson",
+  "rank": 2025
+ },
+ {
+  "word": "Zoll",
+  "article": "der",
+  "gender": "m",
+  "fa": "اینچ",
+  "en": "customs, inch",
+  "rank": 2030
+ },
+ {
+  "word": "Anhalt",
+  "article": "der",
+  "gender": "m",
+  "fa": "آنهالت",
+  "en": "stop, clue, point of reference",
+  "rank": 2033
+ },
+ {
+  "word": "Branche",
+  "article": "die",
+  "gender": "f",
+  "fa": "صنعت",
+  "en": "industry, branch",
+  "rank": 2036
+ },
+ {
+  "word": "Event",
+  "article": "das",
+  "gender": "ne",
+  "fa": "رویداد",
+  "en": "event",
+  "rank": 2038
+ },
+ {
+  "word": "Galerie",
+  "article": "die",
+  "gender": "f",
+  "fa": "گالری",
+  "en": "gallery",
+  "rank": 2043
+ },
+ {
+  "word": "Herausforderung",
+  "article": "die",
+  "gender": "f",
+  "fa": "چالش",
+  "en": "challenge",
+  "rank": 2045
+ },
+ {
+  "word": "Kampagne",
+  "article": "die",
+  "gender": "f",
+  "fa": "کمپین",
+  "en": "campaign",
+  "rank": 2048
+ },
+ {
+  "word": "Krone",
+  "article": "die",
+  "gender": "f",
+  "fa": "تاج",
+  "en": "crown",
+  "rank": 2051
+ },
+ {
+  "word": "Level",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سطح",
+  "en": "level",
+  "rank": 2054
+ },
+ {
+  "word": "Migrant",
+  "article": "der",
+  "gender": "m",
+  "fa": "مهاجر",
+  "en": "migrant",
+  "rank": 2055
+ },
+ {
+  "word": "Priester",
+  "article": "der",
+  "gender": "m",
+  "fa": "کشیش",
+  "en": "priest",
+  "rank": 2057
+ },
+ {
+  "word": "Träger",
+  "article": "der",
+  "gender": "m",
+  "fa": "برگزارکننده",
+  "en": "carrier, bearer",
+  "rank": 2061
+ },
+ {
+  "word": "Träne",
+  "article": "die",
+  "gender": "f",
+  "fa": "اشک",
+  "en": "tear (from crying)",
+  "rank": 2062
+ },
+ {
+  "word": "Villa",
+  "article": "die",
+  "gender": "f",
+  "fa": "ویلای مجلل",
+  "en": "villa",
+  "rank": 2064
+ },
+ {
+  "word": "Bachelor",
+  "article": "der",
+  "gender": "m",
+  "fa": "مدرک کارشناسی",
+  "en": "bachelor (degree)",
+  "rank": 2076
+ },
+ {
+  "word": "Chor",
+  "article": "der",
+  "gender": "m",
+  "fa": "کُر",
+  "en": "choir",
+  "rank": 2078
+ },
+ {
+  "word": "Faktor",
+  "article": "der",
+  "gender": "m",
+  "fa": "عامل",
+  "en": "factor",
+  "rank": 2083
+ },
+ {
+  "word": "Home",
+  "article": "das",
+  "gender": "ne",
+  "fa": "خانه",
+  "en": "home",
+  "rank": 2089
+ },
+ {
+  "word": "Händler",
+  "article": "der",
+  "gender": "m",
+  "fa": "خُرده‌فروش",
+  "en": "dealer",
+  "rank": 2090
+ },
+ {
+  "word": "Logo",
+  "article": "das",
+  "gender": "ne",
+  "fa": "لوگو",
+  "en": "logo",
+  "rank": 2095
+ },
+ {
+  "word": "Planet",
+  "article": "der",
+  "gender": "m",
+  "fa": "سیاره",
+  "en": "planet",
+  "rank": 2097
+ },
+ {
+  "word": "Wandel",
+  "article": "der",
+  "gender": "m",
+  "fa": "تغییر",
+  "en": "change, transformation",
+  "rank": 2107
+ },
+ {
+  "word": "Befehl",
+  "article": "der",
+  "gender": "m",
+  "fa": "فرمان",
+  "en": "command, order",
+  "rank": 2115
+ },
+ {
+  "word": "Berater",
+  "article": "der",
+  "gender": "m",
+  "fa": "مشاور",
+  "en": "consultant, advisor",
+  "rank": 2116
+ },
+ {
+  "word": "Betrag",
+  "article": "der",
+  "gender": "m",
+  "fa": "مبلغ",
+  "en": "amount, sum",
+  "rank": 2117
+ },
+ {
+  "word": "Durchschnitt",
+  "article": "der",
+  "gender": "m",
+  "fa": "متوسط",
+  "en": "average, mean",
+  "rank": 2119
+ },
+ {
+  "word": "Gipfel",
+  "article": "der",
+  "gender": "m",
+  "fa": "اجلاس",
+  "en": "summit, peak",
+  "rank": 2124
+ },
+ {
+  "word": "Klang",
+  "article": "der",
+  "gender": "m",
+  "fa": "صدا",
+  "en": "sound, tone",
+  "rank": 2127
+ },
+ {
+  "word": "Mathematik",
+  "article": "die",
+  "gender": "f",
+  "fa": "ریاضیات",
+  "en": "mathematics",
+  "rank": 2130
+ },
+ {
+  "word": "Motivation",
+  "article": "die",
+  "gender": "f",
+  "fa": "انگیزه",
+  "en": "motivation",
+  "rank": 2132
+ },
+ {
+  "word": "Neubau",
+  "article": "der",
+  "gender": "m",
+  "fa": "ساخت جدید",
+  "en": "new building, new construction",
+  "rank": 2133
+ },
+ {
+  "word": "Profi",
+  "article": "der",
+  "gender": "m",
+  "fa": "حرفه‌ای",
+  "en": "professional, pro",
+  "rank": 2136
+ },
+ {
+  "word": "Technologie",
+  "article": "die",
+  "gender": "f",
+  "fa": "فناوری",
+  "en": "technology",
+  "rank": 2139
+ },
+ {
+  "word": "Verletzung",
+  "article": "die",
+  "gender": "f",
+  "fa": "آسیب",
+  "en": "injury",
+  "rank": 2143
+ },
+ {
+  "word": "Aspekt",
+  "article": "der",
+  "gender": "m",
+  "fa": "جنبه‌ای",
+  "en": "aspect",
+  "rank": 2146
+ },
+ {
+  "word": "Demo",
+  "article": "die",
+  "gender": "f",
+  "fa": "نمایش",
+  "en": "demo, demonstration",
+  "rank": 2154
+ },
+ {
+  "word": "Drama",
+  "article": "das",
+  "gender": "ne",
+  "fa": "درام",
+  "en": "drama",
+  "rank": 2155
+ },
+ {
+  "word": "Halbfinale",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نیمه‌نهایی",
+  "en": "semi-final",
+  "rank": 2161
+ },
+ {
+  "word": "Jagd",
+  "article": "die",
+  "gender": "f",
+  "fa": "شکار",
+  "en": "hunt, chase",
+  "rank": 2162
+ },
+ {
+  "word": "Kloster",
+  "article": "das",
+  "gender": "ne",
+  "fa": "صومعه",
+  "en": "monastery, convent",
+  "rank": 2165
+ },
+ {
+  "word": "Konferenz",
+  "article": "die",
+  "gender": "f",
+  "fa": "کنفرانس",
+  "en": "conference",
+  "rank": 2167
+ },
+ {
+  "word": "Mädel",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دختر",
+  "en": "girl (colloquial)",
+  "rank": 2171
+ },
+ {
+  "word": "Objekt",
+  "article": "das",
+  "gender": "ne",
+  "fa": "شیء",
+  "en": "object",
+  "rank": 2172
+ },
+ {
+  "word": "Türke",
+  "article": "der",
+  "gender": "m",
+  "fa": "ترک",
+  "en": "Turk, Turkish man",
+  "rank": 2176
+ },
+ {
+  "word": "Weltmeister",
+  "article": "der",
+  "gender": "m",
+  "fa": "قهرمان جهان",
+  "en": "world champion",
+  "rank": 2181
+ },
+ {
+  "word": "Austausch",
+  "article": "der",
+  "gender": "m",
+  "fa": "تبادل",
+  "en": "exchange",
+  "rank": 2185
+ },
+ {
+  "word": "Block",
+  "article": "der",
+  "gender": "m",
+  "fa": "مسدود کردن",
+  "en": "block, pad, city block",
+  "rank": 2189
+ },
+ {
+  "word": "Dialog",
+  "article": "der",
+  "gender": "m",
+  "fa": "گفتگو",
+  "en": "dialogue",
+  "rank": 2190
+ },
+ {
+  "word": "Fassung",
+  "article": "die",
+  "gender": "f",
+  "fa": "نسخه",
+  "en": "version, setting, composure",
+  "rank": 2194
+ },
+ {
+  "word": "Grab",
+  "article": "das",
+  "gender": "ne",
+  "fa": "قبر",
+  "en": "grave, tomb",
+  "rank": 2196
+ },
+ {
+  "word": "Küste",
+  "article": "die",
+  "gender": "f",
+  "fa": "ساحل",
+  "en": "coast",
+  "rank": 2204
+ },
+ {
+  "word": "Provinz",
+  "article": "die",
+  "gender": "f",
+  "fa": "استان",
+  "en": "province",
+  "rank": 2210
+ },
+ {
+  "word": "Signal",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سیگنال",
+  "en": "signal",
+  "rank": 2215
+ },
+ {
+  "word": "Symbol",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نماد",
+  "en": "symbol",
+  "rank": 2218
+ },
+ {
+  "word": "Unsinn",
+  "article": "der",
+  "gender": "m",
+  "fa": "چرند",
+  "en": "nonsense",
+  "rank": 2221
+ },
+ {
+  "word": "Update",
+  "article": "das",
+  "gender": "ne",
+  "fa": "به‌روزرسانی",
+  "en": "update",
+  "rank": 2222
+ },
+ {
+  "word": "Vorschrift",
+  "article": "die",
+  "gender": "f",
+  "fa": "تنظیم",
+  "en": "regulation",
+  "rank": 2226
+ },
+ {
+  "word": "Arena",
+  "article": "die",
+  "gender": "f",
+  "fa": "آرنا",
+  "en": "arena",
+  "rank": 2231
+ },
+ {
+  "word": "Erwartung",
+  "article": "die",
+  "gender": "f",
+  "fa": "انتظار",
+  "en": "expectation",
+  "rank": 2242
+ },
+ {
+  "word": "Idiot",
+  "article": "der",
+  "gender": "m",
+  "fa": "احمق",
+  "en": "idiot",
+  "rank": 2247
+ },
+ {
+  "word": "Kumpel",
+  "article": "der",
+  "gender": "m",
+  "fa": "رفیق",
+  "en": "buddy, pal",
+  "rank": 2249
+ },
+ {
+  "word": "Motiv",
+  "article": "das",
+  "gender": "ne",
+  "fa": "موضوع",
+  "en": "motive, motif",
+  "rank": 2251
+ },
+ {
+  "word": "Protest",
+  "article": "der",
+  "gender": "m",
+  "fa": "اعتراض",
+  "en": "protest",
+  "rank": 2256
+ },
+ {
+  "word": "Tourismus",
+  "article": "der",
+  "gender": "m",
+  "fa": "گردشگری",
+  "en": "tourism",
+  "rank": 2260
+ },
+ {
+  "word": "Virus",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ویروس",
+  "en": "virus",
+  "rank": 2266
+ },
+ {
+  "word": "Angehörige",
+  "article": "die",
+  "gender": "pl",
+  "fa": "خویشاوندان",
+  "en": "relative, member",
+  "rank": 2272
+ },
+ {
+  "word": "Dreck",
+  "article": "der",
+  "gender": "m",
+  "fa": "خاک",
+  "en": "dirt, muck",
+  "rank": 2278
+ },
+ {
+  "word": "Grundstück",
+  "article": "das",
+  "gender": "ne",
+  "fa": "قطعه زمین",
+  "en": "plot of land, property",
+  "rank": 2283
+ },
+ {
+  "word": "Knochen",
+  "article": "der",
+  "gender": "m",
+  "fa": "استخوان",
+  "en": "bone",
+  "rank": 2288
+ },
+ {
+  "word": "Laune",
+  "article": "die",
+  "gender": "f",
+  "fa": "حالت",
+  "en": "mood",
+  "rank": 2290
+ },
+ {
+  "word": "Pokal",
+  "article": "der",
+  "gender": "m",
+  "fa": "جام",
+  "en": "cup",
+  "rank": 2296
+ },
+ {
+  "word": "Regisseur",
+  "article": "der",
+  "gender": "m",
+  "fa": "کارگردان",
+  "en": "director",
+  "rank": 2301
+ },
+ {
+  "word": "Streifen",
+  "article": "der",
+  "gender": "m",
+  "fa": "راه‌راه",
+  "en": "stripe",
+  "rank": 2304
+ },
+ {
+  "word": "Talent",
+  "article": "das",
+  "gender": "ne",
+  "fa": "استعداد",
+  "en": "talent",
+  "rank": 2306
+ },
+ {
+  "word": "Vorwurf",
+  "article": "der",
+  "gender": "m",
+  "fa": "ادعا، اتهام",
+  "en": "reproach, accusation",
+  "rank": 2309
+ },
+ {
+  "word": "Wurzel",
+  "article": "die",
+  "gender": "f",
+  "fa": "ریشه",
+  "en": "root",
+  "rank": 2313
+ },
+ {
+  "word": "Wut",
+  "article": "die",
+  "gender": "f",
+  "fa": "خشم",
+  "en": "rage, fury",
+  "rank": 2314
+ },
+ {
+  "word": "Meldung",
+  "article": "die",
+  "gender": "f",
+  "fa": "اطلاعیه",
+  "en": "report",
+  "rank": 2334
+ },
+ {
+  "word": "Muslim",
+  "article": "der",
+  "gender": "m",
+  "fa": "مسلمان",
+  "en": "Muslim",
+  "rank": 2335
+ },
+ {
+  "word": "Power",
+  "article": "die",
+  "gender": "f",
+  "fa": "توان",
+  "en": "power",
+  "rank": 2338
+ },
+ {
+  "word": "Spieltag",
+  "article": "der",
+  "gender": "m",
+  "fa": "روز مسابقه",
+  "en": "matchday",
+  "rank": 2341
+ },
+ {
+  "word": "Agentur",
+  "article": "die",
+  "gender": "f",
+  "fa": "آژانس",
+  "en": "agency",
+  "rank": 2346
+ },
+ {
+  "word": "Argument",
+  "article": "das",
+  "gender": "ne",
+  "fa": "استدلال",
+  "en": "argument",
+  "rank": 2347
+ },
+ {
+  "word": "Empfang",
+  "article": "der",
+  "gender": "m",
+  "fa": "پذیرش",
+  "en": "reception, receipt",
+  "rank": 2358
+ },
+ {
+  "word": "Katastrophe",
+  "article": "die",
+  "gender": "f",
+  "fa": "فاجعه",
+  "en": "catastrophe, disaster",
+  "rank": 2363
+ },
+ {
+  "word": "Legende",
+  "article": "die",
+  "gender": "f",
+  "fa": "کلید",
+  "en": "legend",
+  "rank": 2366
+ },
+ {
+  "word": "Mangel",
+  "article": "der",
+  "gender": "m",
+  "fa": "ایراد، کمبود",
+  "en": "defect, lack",
+  "rank": 2367
+ },
+ {
+  "word": "Stille",
+  "article": "die",
+  "gender": "f",
+  "fa": "سکوت",
+  "en": "silence",
+  "rank": 2379
+ },
+ {
+  "word": "Wärme",
+  "article": "die",
+  "gender": "f",
+  "fa": "گرما",
+  "en": "warmth, heat",
+  "rank": 2387
+ },
+ {
+  "word": "College",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دانشگاه",
+  "en": "college",
+  "rank": 2395
+ },
+ {
+  "word": "Erziehung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تربیت",
+  "en": "upbringing, education",
+  "rank": 2401
+ },
+ {
+  "word": "Geduld",
+  "article": "die",
+  "gender": "f",
+  "fa": "صبر",
+  "en": "patience",
+  "rank": 2403
+ },
+ {
+  "word": "Kämpfer",
+  "article": "der",
+  "gender": "m",
+  "fa": "مبارز",
+  "en": "fighter",
+  "rank": 2412
+ },
+ {
+  "word": "Lohn",
+  "article": "der",
+  "gender": "m",
+  "fa": "دستمزد",
+  "en": "wage",
+  "rank": 2414
+ },
+ {
+  "word": "Zunge",
+  "article": "die",
+  "gender": "f",
+  "fa": "زبان",
+  "en": "tongue",
+  "rank": 2426
+ },
+ {
+  "word": "Aufenthalt",
+  "article": "der",
+  "gender": "m",
+  "fa": "اقامت",
+  "en": "stay",
+  "rank": 2428
+ },
+ {
+  "word": "Betreuung",
+  "article": "die",
+  "gender": "f",
+  "fa": "نگهداری، مراقبت",
+  "en": "care, supervision",
+  "rank": 2432
+ },
+ {
+  "word": "Empfehlung",
+  "article": "die",
+  "gender": "f",
+  "fa": "توصیه",
+  "en": "recommendation",
+  "rank": 2435
+ },
+ {
+  "word": "Finanz",
+  "article": "die",
+  "gender": "f",
+  "fa": "مالی",
+  "en": "finance",
+  "rank": 2440
+ },
+ {
+  "word": "Gebühr",
+  "article": "die",
+  "gender": "f",
+  "fa": "هزینه",
+  "en": "fee",
+  "rank": 2442
+ },
+ {
+  "word": "Meisterschaft",
+  "article": "die",
+  "gender": "f",
+  "fa": "قهرمانی",
+  "en": "championship",
+  "rank": 2452
+ },
+ {
+  "word": "Metall",
+  "article": "das",
+  "gender": "ne",
+  "fa": "فلز",
+  "en": "metal",
+  "rank": 2453
+ },
+ {
+  "word": "Model",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مدل",
+  "en": "model",
+  "rank": 2454
+ },
+ {
+  "word": "Ressource",
+  "article": "die",
+  "gender": "f",
+  "fa": "منبع",
+  "en": "resource",
+  "rank": 2459
+ },
+ {
+  "word": "Tempo",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سرعت",
+  "en": "speed, tempo",
+  "rank": 2463
+ },
+ {
+  "word": "Web",
+  "article": "das",
+  "gender": "ne",
+  "fa": "وب",
+  "en": "web (internet)",
+  "rank": 2467
+ },
+ {
+  "word": "Action",
+  "article": "die",
+  "gender": "f",
+  "fa": "اقدام",
+  "en": "Action, excitement",
+  "rank": 2472
+ },
+ {
+  "word": "Bayer",
+  "article": "der",
+  "gender": "m",
+  "fa": "بایر",
+  "en": "Bavarian (person from Bavaria)",
+  "rank": 2479
+ },
+ {
+  "word": "Betreiber",
+  "article": "der",
+  "gender": "m",
+  "fa": "عملگر",
+  "en": "operator, owner",
+  "rank": 2481
+ },
+ {
+  "word": "Champion",
+  "article": "der",
+  "gender": "m",
+  "fa": "قهرمان",
+  "en": "champion",
+  "rank": 2484
+ },
+ {
+  "word": "Fortsetzung",
+  "article": "die",
+  "gender": "f",
+  "fa": "ادامه",
+  "en": "continuation, sequel",
+  "rank": 2486
+ },
+ {
+  "word": "Intelligenz",
+  "article": "die",
+  "gender": "f",
+  "fa": "هوش",
+  "en": "intelligence",
+  "rank": 2490
+ },
+ {
+  "word": "Kongress",
+  "article": "der",
+  "gender": "m",
+  "fa": "کنفرانس",
+  "en": "congress",
+  "rank": 2494
+ },
+ {
+  "word": "Nahrung",
+  "article": "die",
+  "gender": "f",
+  "fa": "غذا",
+  "en": "food, nourishment",
+  "rank": 2499
+ },
+ {
+  "word": "Pech",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بدشانسی",
+  "en": "bad luck, pitch",
+  "rank": 2503
+ },
+ {
+  "word": "Pirat",
+  "article": "der",
+  "gender": "m",
+  "fa": "دزد دریایی",
+  "en": "pirate",
+  "rank": 2504
+ },
+ {
+  "word": "Skandal",
+  "article": "der",
+  "gender": "m",
+  "fa": "رسوایی",
+  "en": "scandal",
+  "rank": 2508
+ },
+ {
+  "word": "Tendenz",
+  "article": "die",
+  "gender": "f",
+  "fa": "روند",
+  "en": "tendency",
+  "rank": 2515
+ },
+ {
+  "word": "Treffer",
+  "article": "der",
+  "gender": "m",
+  "fa": "نتایج",
+  "en": "hit, goal, success",
+  "rank": 2517
+ },
+ {
+  "word": "Verlängerung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تمدید",
+  "en": "extension, prolongation, overtime",
+  "rank": 2519
+ },
+ {
+  "word": "Abitur",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دیپلم متوسطه (آبیتور)",
+  "en": "Abitur (German high school diploma)",
+  "rank": 2526
+ },
+ {
+  "word": "Begegnung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مواجهه",
+  "en": "encounter, meeting",
+  "rank": 2530
+ },
+ {
+  "word": "Dj",
+  "article": "der",
+  "gender": "m",
+  "fa": "دی‌جی",
+  "en": "DJ, disc jockey",
+  "rank": 2533
+ },
+ {
+  "word": "Gesang",
+  "article": "der",
+  "gender": "m",
+  "fa": "آوازخوانی",
+  "en": "singing, song",
+  "rank": 2541
+ },
+ {
+  "word": "Halbzeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "نیمه‌وقت",
+  "en": "halftime",
+  "rank": 2543
+ },
+ {
+  "word": "Persönlichkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "شخصیت",
+  "en": "personality",
+  "rank": 2552
+ },
+ {
+  "word": "Platte",
+  "article": "die",
+  "gender": "f",
+  "fa": "تغار",
+  "en": "plate, record, slab",
+  "rank": 2553
+ },
+ {
+  "word": "Sir",
+  "article": "der",
+  "gender": "m",
+  "fa": "آقا",
+  "en": "Sir",
+  "rank": 2558
+ },
+ {
+  "word": "Sound",
+  "article": "der",
+  "gender": "m",
+  "fa": "صدا",
+  "en": "sound",
+  "rank": 2559
+ },
+ {
+  "word": "Störung",
+  "article": "die",
+  "gender": "f",
+  "fa": "خرابی",
+  "en": "disturbance, malfunction, disruption",
+  "rank": 2561
+ },
+ {
+  "word": "Support",
+  "article": "der",
+  "gender": "m",
+  "fa": "حمایت",
+  "en": "support",
+  "rank": 2562
+ },
+ {
+  "word": "Tempel",
+  "article": "der",
+  "gender": "m",
+  "fa": "معبد",
+  "en": "temple",
+  "rank": 2563
+ },
+ {
+  "word": "Ufer",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ساحل",
+  "en": "bank, shore",
+  "rank": 2564
+ },
+ {
+  "word": "Beamter",
+  "article": "der",
+  "gender": "m",
+  "fa": "کارمند دولت",
+  "en": "civil servant, official",
+  "rank": 2576
+ },
+ {
+  "word": "Fortschritt",
+  "article": "der",
+  "gender": "m",
+  "fa": "پیشرفت",
+  "en": "progress",
+  "rank": 2586
+ },
+ {
+  "word": "Friedhof",
+  "article": "der",
+  "gender": "m",
+  "fa": "گورستان",
+  "en": "cemetery",
+  "rank": 2587
+ },
+ {
+  "word": "Grafik",
+  "article": "die",
+  "gender": "f",
+  "fa": "گرافیکی",
+  "en": "graphic",
+  "rank": 2590
+ },
+ {
+  "word": "Kredit",
+  "article": "der",
+  "gender": "m",
+  "fa": "وام",
+  "en": "credit, loan",
+  "rank": 2596
+ },
+ {
+  "word": "Kugel",
+  "article": "die",
+  "gender": "f",
+  "fa": "توپ",
+  "en": "ball, sphere, bullet",
+  "rank": 2597
+ },
+ {
+  "word": "Schmuck",
+  "article": "der",
+  "gender": "m",
+  "fa": "جواهرآلات",
+  "en": "jewelry",
+  "rank": 2606
+ },
+ {
+  "word": "Umzug",
+  "article": "der",
+  "gender": "m",
+  "fa": "اسباب‌کشی",
+  "en": "move (relocation)",
+  "rank": 2609
+ },
+ {
+  "word": "Vergnügen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "لذت",
+  "en": "pleasure",
+  "rank": 2611
+ },
+ {
+  "word": "Distanz",
+  "article": "die",
+  "gender": "f",
+  "fa": "فاصله",
+  "en": "distance",
+  "rank": 2634
+ },
+ {
+  "word": "Entwickler",
+  "article": "der",
+  "gender": "m",
+  "fa": "توسعه‌دهنده",
+  "en": "developer",
+  "rank": 2635
+ },
+ {
+  "word": "Erlebnis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تجربه",
+  "en": "experience",
+  "rank": 2637
+ },
+ {
+  "word": "Panik",
+  "article": "die",
+  "gender": "f",
+  "fa": "وحشت",
+  "en": "panic",
+  "rank": 2654
+ },
+ {
+  "word": "Wette",
+  "article": "die",
+  "gender": "f",
+  "fa": "شرط‌بندی",
+  "en": "bet, wager",
+  "rank": 2666
+ },
+ {
+  "word": "Zelle",
+  "article": "die",
+  "gender": "f",
+  "fa": "سلول",
+  "en": "cell",
+  "rank": 2668
+ },
+ {
+  "word": "Adler",
+  "article": "der",
+  "gender": "m",
+  "fa": "عقاب",
+  "en": "eagle",
+  "rank": 2669
+ },
+ {
+  "word": "Angestellter",
+  "article": "der",
+  "gender": "m",
+  "fa": "کارمند",
+  "en": "employee",
+  "rank": 2671
+ },
+ {
+  "word": "Beschwerde",
+  "article": "die",
+  "gender": "f",
+  "fa": "شکایت",
+  "en": "complaint",
+  "rank": 2678
+ },
+ {
+  "word": "Bogen",
+  "article": "der",
+  "gender": "m",
+  "fa": "ورق",
+  "en": "bow, arch, sheet (of paper)",
+  "rank": 2680
+ },
+ {
+  "word": "Erbe",
+  "article": "das",
+  "gender": "ne",
+  "fa": "میراث",
+  "en": "inheritance, heritage",
+  "rank": 2682
+ },
+ {
+  "word": "Faust",
+  "article": "die",
+  "gender": "f",
+  "fa": "فاوست",
+  "en": "fist",
+  "rank": 2686
+ },
+ {
+  "word": "Jazz",
+  "article": "der",
+  "gender": "m",
+  "fa": "جاز",
+  "en": "jazz",
+  "rank": 2696
+ },
+ {
+  "word": "Lob",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ستایش",
+  "en": "praise",
+  "rank": 2700
+ },
+ {
+  "word": "Luxus",
+  "article": "der",
+  "gender": "m",
+  "fa": "لوکس",
+  "en": "luxury",
+  "rank": 2701
+ },
+ {
+  "word": "Radfahrer",
+  "article": "der",
+  "gender": "m",
+  "fa": "دوچرخه‌سواران",
+  "en": "cyclist",
+  "rank": 2707
+ },
+ {
+  "word": "Stream",
+  "article": "der",
+  "gender": "m",
+  "fa": "پخش آنلاین",
+  "en": "stream",
+  "rank": 2712
+ },
+ {
+  "word": "Symptom",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نشانه",
+  "en": "symptom",
+  "rank": 2713
+ },
+ {
+  "word": "Verbraucher",
+  "article": "der",
+  "gender": "m",
+  "fa": "مصرف‌کنندگان",
+  "en": "consumer",
+  "rank": 2717
+ },
+ {
+  "word": "Verwandter",
+  "article": "der",
+  "gender": "m",
+  "fa": "نسبی",
+  "en": "relative",
+  "rank": 2719
+ },
+ {
+  "word": "Beschäftigung",
+  "article": "die",
+  "gender": "f",
+  "fa": "اشتغال",
+  "en": "occupation, employment, activity",
+  "rank": 2727
+ },
+ {
+  "word": "Boy",
+  "article": "der",
+  "gender": "m",
+  "fa": "پسر",
+  "en": "boy",
+  "rank": 2729
+ },
+ {
+  "word": "Dom",
+  "article": "der",
+  "gender": "m",
+  "fa": "کلیسای جامع",
+  "en": "cathedral, dome",
+  "rank": 2732
+ },
+ {
+  "word": "Fabrik",
+  "article": "die",
+  "gender": "f",
+  "fa": "کارخانه",
+  "en": "factory",
+  "rank": 2736
+ },
+ {
+  "word": "Gegenstand",
+  "article": "der",
+  "gender": "m",
+  "fa": "موضوع",
+  "en": "object, item",
+  "rank": 2739
+ },
+ {
+  "word": "Handbuch",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دفترچه راهنما",
+  "en": "manual, handbook",
+  "rank": 2740
+ },
+ {
+  "word": "Kammer",
+  "article": "die",
+  "gender": "f",
+  "fa": "محفظه",
+  "en": "chamber, room",
+  "rank": 2744
+ },
+ {
+  "word": "Konzentration",
+  "article": "die",
+  "gender": "f",
+  "fa": "تمرکز",
+  "en": "concentration",
+  "rank": 2745
+ },
+ {
+  "word": "Mitteilung",
+  "article": "die",
+  "gender": "f",
+  "fa": "اطلاعیه",
+  "en": "message, notification",
+  "rank": 2747
+ },
+ {
+  "word": "Rettung",
+  "article": "die",
+  "gender": "f",
+  "fa": "نجات",
+  "en": "rescue",
+  "rank": 2749
+ },
+ {
+  "word": "Sportler",
+  "article": "der",
+  "gender": "m",
+  "fa": "ورزشکاران",
+  "en": "athlete",
+  "rank": 2752
+ },
+ {
+  "word": "Strich",
+  "article": "der",
+  "gender": "m",
+  "fa": "خط",
+  "en": "line, dash, stroke",
+  "rank": 2754
+ },
+ {
+  "word": "Umbau",
+  "article": "der",
+  "gender": "m",
+  "fa": "تعمیر اساسی",
+  "en": "renovation",
+  "rank": 2757
+ },
+ {
+  "word": "Winkel",
+  "article": "der",
+  "gender": "m",
+  "fa": "زاویه",
+  "en": "angle, corner",
+  "rank": 2765
+ },
+ {
+  "word": "Übergang",
+  "article": "der",
+  "gender": "m",
+  "fa": "گذار",
+  "en": "transition, crossing",
+  "rank": 2767
+ },
+ {
+  "word": "Alpe",
+  "article": "die",
+  "gender": "f",
+  "fa": "آلپ",
+  "en": "alpine pasture, alp",
+  "rank": 2770
+ },
+ {
+  "word": "Budget",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بودجه",
+  "en": "budget",
+  "rank": 2778
+ },
+ {
+  "word": "Demonstrant",
+  "article": "der",
+  "gender": "m",
+  "fa": "معترض",
+  "en": "demonstrator, protester",
+  "rank": 2779
+ },
+ {
+  "word": "Gemälde",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نقاشی",
+  "en": "painting",
+  "rank": 2784
+ },
+ {
+  "word": "Mieter",
+  "article": "der",
+  "gender": "m",
+  "fa": "مستأجر",
+  "en": "tenant",
+  "rank": 2790
+ },
+ {
+  "word": "Miss",
+  "article": "die",
+  "gender": "f",
+  "fa": "خانم",
+  "en": "Miss (title)",
+  "rank": 2791
+ },
+ {
+  "word": "Moderator",
+  "article": "der",
+  "gender": "m",
+  "fa": "مجری",
+  "en": "moderator, presenter",
+  "rank": 2792
+ },
+ {
+  "word": "Reiter",
+  "article": "der",
+  "gender": "m",
+  "fa": "زبانه‌ای",
+  "en": "rider, horseman",
+  "rank": 2796
+ },
+ {
+  "word": "Rätsel",
+  "article": "das",
+  "gender": "ne",
+  "fa": "معماها",
+  "en": "riddle, puzzle",
+  "rank": 2797
+ },
+ {
+  "word": "Schicht",
+  "article": "die",
+  "gender": "f",
+  "fa": "شیفت کاری، لایه",
+  "en": "shift (work), layer",
+  "rank": 2798
+ },
+ {
+  "word": "Springer",
+  "article": "der",
+  "gender": "m",
+  "fa": "ژاکت بافتنی",
+  "en": "jumper, knight (chess)",
+  "rank": 2799
+ },
+ {
+  "word": "Sprung",
+  "article": "der",
+  "gender": "m",
+  "fa": "پرش",
+  "en": "jump, leap",
+  "rank": 2800
+ },
+ {
+  "word": "Unglück",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بدبختی",
+  "en": "misfortune, accident",
+  "rank": 2805
+ },
+ {
+  "word": "Aufregung",
+  "article": "die",
+  "gender": "f",
+  "fa": "هیجان",
+  "en": "excitement, agitation",
+  "rank": 2820
+ },
+ {
+  "word": "Bestätigung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تأیید",
+  "en": "confirmation, affirmation",
+  "rank": 2825
+ },
+ {
+  "word": "Blödsinn",
+  "article": "der",
+  "gender": "m",
+  "fa": "چرند",
+  "en": "nonsense, rubbish",
+  "rank": 2827
+ },
+ {
+  "word": "Boss",
+  "article": "der",
+  "gender": "m",
+  "fa": "رئیس",
+  "en": "boss, chief",
+  "rank": 2828
+ },
+ {
+  "word": "Check",
+  "article": "der",
+  "gender": "m",
+  "fa": "بررسی",
+  "en": "check (review, test)",
+  "rank": 2829
+ },
+ {
+  "word": "Eintrag",
+  "article": "der",
+  "gender": "m",
+  "fa": "ورودی",
+  "en": "entry, record",
+  "rank": 2831
+ },
+ {
+  "word": "Funk",
+  "article": "der",
+  "gender": "m",
+  "fa": "رادیو",
+  "en": "radio, spark, funk (music)",
+  "rank": 2835
+ },
+ {
+  "word": "Gb",
+  "article": "das",
+  "gender": "ne",
+  "fa": "جی‌بی",
+  "en": "Gigabyte",
+  "rank": 2837
+ },
+ {
+  "word": "Handwerk",
+  "article": "das",
+  "gender": "ne",
+  "fa": "صنایع دستی",
+  "en": "craft, trade, handicraft",
+  "rank": 2840
+ },
+ {
+  "word": "Kfz",
+  "article": "das",
+  "gender": "ne",
+  "fa": "وسایل نقلیه موتوری",
+  "en": "motor vehicle",
+  "rank": 2844
+ },
+ {
+  "word": "Käufer",
+  "article": "der",
+  "gender": "m",
+  "fa": "خریدار",
+  "en": "buyer",
+  "rank": 2848
+ },
+ {
+  "word": "Moral",
+  "article": "die",
+  "gender": "f",
+  "fa": "اخلاق",
+  "en": "morale, moral",
+  "rank": 2852
+ },
+ {
+  "word": "Probe",
+  "article": "die",
+  "gender": "f",
+  "fa": "نمونه",
+  "en": "rehearsal, sample, test",
+  "rank": 2855
+ },
+ {
+  "word": "Saal",
+  "article": "der",
+  "gender": "m",
+  "fa": "تالار",
+  "en": "hall, room",
+  "rank": 2858
+ },
+ {
+  "word": "Ausrüstung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تجهیزات",
+  "en": "equipment, gear",
+  "rank": 2873
+ },
+ {
+  "word": "Emotion",
+  "article": "die",
+  "gender": "f",
+  "fa": "احساس",
+  "en": "emotion",
+  "rank": 2878
+ },
+ {
+  "word": "Girl",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دختر",
+  "en": "girl",
+  "rank": 2883
+ },
+ {
+  "word": "Höhle",
+  "article": "die",
+  "gender": "f",
+  "fa": "غار",
+  "en": "cave, den",
+  "rank": 2886
+ },
+ {
+  "word": "Image",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تصویر",
+  "en": "image, reputation",
+  "rank": 2887
+ },
+ {
+  "word": "Kanzler",
+  "article": "der",
+  "gender": "m",
+  "fa": "صدراعظم",
+  "en": "chancellor",
+  "rank": 2888
+ },
+ {
+  "word": "Orchester",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ارکستر",
+  "en": "orchestra",
+  "rank": 2896
+ },
+ {
+  "word": "Rechtsanwalt",
+  "article": "der",
+  "gender": "m",
+  "fa": "وکیل مدافع",
+  "en": "lawyer",
+  "rank": 2901
+ },
+ {
+  "word": "Route",
+  "article": "die",
+  "gender": "f",
+  "fa": "مسیر",
+  "en": "route",
+  "rank": 2902
+ },
+ {
+  "word": "Tropfen",
+  "article": "der",
+  "gender": "m",
+  "fa": "قطره",
+  "en": "drop",
+  "rank": 2913
+ },
+ {
+  "word": "Akku",
+  "article": "der",
+  "gender": "m",
+  "fa": "باتری",
+  "en": "rechargeable battery",
+  "rank": 2919
+ },
+ {
+  "word": "Begleitung",
+  "article": "die",
+  "gender": "f",
+  "fa": "حمایت",
+  "en": "accompaniment, escort",
+  "rank": 2922
+ },
+ {
+  "word": "Brite",
+  "article": "der",
+  "gender": "m",
+  "fa": "بریتانیایی",
+  "en": "Briton (male)",
+  "rank": 2925
+ },
+ {
+  "word": "Coach",
+  "article": "der",
+  "gender": "m",
+  "fa": "مربی",
+  "en": "coach",
+  "rank": 2926
+ },
+ {
+  "word": "Einblick",
+  "article": "der",
+  "gender": "m",
+  "fa": "بینش",
+  "en": "insight",
+  "rank": 2928
+ },
+ {
+  "word": "Episode",
+  "article": "die",
+  "gender": "f",
+  "fa": "قسمت",
+  "en": "episode",
+  "rank": 2930
+ },
+ {
+  "word": "Genuss",
+  "article": "der",
+  "gender": "m",
+  "fa": "لذت بردن",
+  "en": "enjoyment, pleasure",
+  "rank": 2935
+ },
+ {
+  "word": "Geruch",
+  "article": "der",
+  "gender": "m",
+  "fa": "بوی",
+  "en": "smell, odor",
+  "rank": 2936
+ },
+ {
+  "word": "Kennzeichen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پلاک خودرو، ویژگی",
+  "en": "licence plate, characteristic",
+  "rank": 2941
+ },
+ {
+  "word": "Pack",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بسته",
+  "en": "pack, bundle",
+  "rank": 2949
+ },
+ {
+  "word": "Präsentation",
+  "article": "die",
+  "gender": "f",
+  "fa": "ارائه",
+  "en": "presentation",
+  "rank": 2954
+ },
+ {
+  "word": "Reihenfolge",
+  "article": "die",
+  "gender": "f",
+  "fa": "سفارش",
+  "en": "order, sequence",
+  "rank": 2957
+ },
+ {
+  "word": "Rekord",
+  "article": "der",
+  "gender": "m",
+  "fa": "ثبت",
+  "en": "record",
+  "rank": 2959
+ },
+ {
+  "word": "Treue",
+  "article": "die",
+  "gender": "f",
+  "fa": "وفاداری",
+  "en": "loyalty",
+  "rank": 2965
+ },
+ {
+  "word": "Vision",
+  "article": "die",
+  "gender": "f",
+  "fa": "چشم‌انداز",
+  "en": "vision",
+  "rank": 2970
+ },
+ {
+  "word": "Camp",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اردوگاه",
+  "en": "camp",
+  "rank": 2982
+ },
+ {
+  "word": "Empfänger",
+  "article": "der",
+  "gender": "m",
+  "fa": "گیرنده",
+  "en": "recipient",
+  "rank": 2987
+ },
+ {
+  "word": "Experiment",
+  "article": "das",
+  "gender": "ne",
+  "fa": "آزمایش",
+  "en": "experiment",
+  "rank": 2988
+ },
+ {
+  "word": "Gedächtnis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "حافظه",
+  "en": "memory",
+  "rank": 2993
+ },
+ {
+  "word": "Nachbarschaft",
+  "article": "die",
+  "gender": "f",
+  "fa": "محله",
+  "en": "neighborhood, vicinity",
+  "rank": 3007
+ },
+ {
+  "word": "Trauer",
+  "article": "die",
+  "gender": "f",
+  "fa": "سوگ",
+  "en": "grief, sorrow",
+  "rank": 3022
+ },
+ {
+  "word": "Universum",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کائنات",
+  "en": "universe",
+  "rank": 3024
+ },
+ {
+  "word": "Wüste",
+  "article": "die",
+  "gender": "f",
+  "fa": "بیابان",
+  "en": "desert",
+  "rank": 3028
+ },
+ {
+  "word": "Zusammenfassung",
+  "article": "die",
+  "gender": "f",
+  "fa": "خلاصه",
+  "en": "summary",
+  "rank": 3030
+ },
+ {
+  "word": "Agenda",
+  "article": "die",
+  "gender": "f",
+  "fa": "دستور جلسه",
+  "en": "agenda",
+  "rank": 3032
+ },
+ {
+  "word": "Architekt",
+  "article": "der",
+  "gender": "m",
+  "fa": "معمار",
+  "en": "architect",
+  "rank": 3034
+ },
+ {
+  "word": "Begeisterung",
+  "article": "die",
+  "gender": "f",
+  "fa": "شور و شوق",
+  "en": "enthusiasm",
+  "rank": 3035
+ },
+ {
+  "word": "Bewerbung",
+  "article": "die",
+  "gender": "f",
+  "fa": "درخواست کار، اپلای",
+  "en": "application (for a job)",
+  "rank": 3038
+ },
+ {
+  "word": "Designer",
+  "article": "der",
+  "gender": "m",
+  "fa": "طراح",
+  "en": "designer",
+  "rank": 3041
+ },
+ {
+  "word": "Eisen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "آهن",
+  "en": "iron",
+  "rank": 3043
+ },
+ {
+  "word": "Erlaubnis",
+  "article": "die",
+  "gender": "f",
+  "fa": "اجازه",
+  "en": "permission",
+  "rank": 3045
+ },
+ {
+  "word": "Jury",
+  "article": "die",
+  "gender": "f",
+  "fa": "هیئت منصفه",
+  "en": "jury",
+  "rank": 3054
+ },
+ {
+  "word": "Katalog",
+  "article": "der",
+  "gender": "m",
+  "fa": "کاتالوگ",
+  "en": "catalog",
+  "rank": 3056
+ },
+ {
+  "word": "Nebel",
+  "article": "der",
+  "gender": "m",
+  "fa": "مه",
+  "en": "fog, mist",
+  "rank": 3062
+ },
+ {
+  "word": "Orientierung",
+  "article": "die",
+  "gender": "f",
+  "fa": "جهت‌یابی، آگاهی به زمان و مکان",
+  "en": "orientation",
+  "rank": 3068
+ },
+ {
+  "word": "Protokoll",
+  "article": "das",
+  "gender": "ne",
+  "fa": "صورت‌جلسه",
+  "en": "protocol, minutes",
+  "rank": 3069
+ },
+ {
+  "word": "Seminar",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سمینار",
+  "en": "seminar",
+  "rank": 3072
+ },
+ {
+  "word": "Spielzeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "فصل",
+  "en": "playing time, season",
+  "rank": 3077
+ },
+ {
+  "word": "Anblick",
+  "article": "der",
+  "gender": "m",
+  "fa": "نمایش",
+  "en": "sight, view",
+  "rank": 3086
+ },
+ {
+  "word": "Anleitung",
+  "article": "die",
+  "gender": "f",
+  "fa": "دستورالعمل‌ها",
+  "en": "instruction, guide",
+  "rank": 3087
+ },
+ {
+  "word": "Bauarbeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "کار ساختمانی",
+  "en": "construction work",
+  "rank": 3092
+ },
+ {
+  "word": "Bronze",
+  "article": "die",
+  "gender": "f",
+  "fa": "برنز",
+  "en": "bronze",
+  "rank": 3094
+ },
+ {
+  "word": "Einstieg",
+  "article": "der",
+  "gender": "m",
+  "fa": "مقدمه",
+  "en": "entry, start, introduction",
+  "rank": 3099
+ },
+ {
+  "word": "Gutschein",
+  "article": "der",
+  "gender": "m",
+  "fa": "واوچر",
+  "en": "voucher",
+  "rank": 3107
+ },
+ {
+  "word": "Klick",
+  "article": "der",
+  "gender": "m",
+  "fa": "کلیک",
+  "en": "click",
+  "rank": 3109
+ },
+ {
+  "word": "Kommune",
+  "article": "die",
+  "gender": "f",
+  "fa": "نهاد محلی",
+  "en": "municipality, commune",
+  "rank": 3111
+ },
+ {
+  "word": "Nachteil",
+  "article": "der",
+  "gender": "m",
+  "fa": "معایب",
+  "en": "disadvantage, drawback",
+  "rank": 3118
+ },
+ {
+  "word": "Staub",
+  "article": "der",
+  "gender": "m",
+  "fa": "گرد و غبار",
+  "en": "dust",
+  "rank": 3131
+ },
+ {
+  "word": "Tagebuch",
+  "article": "das",
+  "gender": "ne",
+  "fa": "یادداشت روزانه",
+  "en": "diary, journal",
+  "rank": 3132
+ },
+ {
+  "word": "Verdienst",
+  "article": "der",
+  "gender": "m",
+  "fa": "شایستگی",
+  "en": "earnings, merit",
+  "rank": 3137
+ },
+ {
+  "word": "Alarm",
+  "article": "der",
+  "gender": "m",
+  "fa": "هشدار",
+  "en": "alarm",
+  "rank": 3148
+ },
+ {
+  "word": "Bezahlung",
+  "article": "die",
+  "gender": "f",
+  "fa": "پرداخت",
+  "en": "payment",
+  "rank": 3155
+ },
+ {
+  "word": "Bundesland",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دولت فدرال",
+  "en": "federal state",
+  "rank": 3157
+ },
+ {
+  "word": "Dunkelheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "تاریکی",
+  "en": "darkness",
+  "rank": 3162
+ },
+ {
+  "word": "Duo",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دو نفره",
+  "en": "duo",
+  "rank": 3163
+ },
+ {
+  "word": "Feedback",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بازخورد",
+  "en": "feedback",
+  "rank": 3166
+ },
+ {
+  "word": "Hektar",
+  "article": "der",
+  "gender": "m",
+  "fa": "هکتار",
+  "en": "hectare",
+  "rank": 3177
+ },
+ {
+  "word": "Journal",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دفترچه خاطرات",
+  "en": "journal, diary",
+  "rank": 3183
+ },
+ {
+  "word": "Kai",
+  "article": "der",
+  "gender": "m",
+  "fa": "کای",
+  "en": "quay, pier, dock",
+  "rank": 3184
+ },
+ {
+  "word": "Kürze",
+  "article": "die",
+  "gender": "f",
+  "fa": "اختصار",
+  "en": "brevity, shortness",
+  "rank": 3187
+ },
+ {
+  "word": "Malerei",
+  "article": "die",
+  "gender": "f",
+  "fa": "نقاشی",
+  "en": "painting (art form)",
+  "rank": 3189
+ },
+ {
+  "word": "Paradies",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بهشت",
+  "en": "paradise",
+  "rank": 3191
+ },
+ {
+  "word": "Scherz",
+  "article": "der",
+  "gender": "m",
+  "fa": "شوخی",
+  "en": "joke, prank",
+  "rank": 3194
+ },
+ {
+  "word": "Veranstalter",
+  "article": "der",
+  "gender": "m",
+  "fa": "برگزارکننده",
+  "en": "organizer",
+  "rank": 3203
+ },
+ {
+  "word": "Arbeitsmarkt",
+  "article": "der",
+  "gender": "m",
+  "fa": "بازار کار",
+  "en": "labor market",
+  "rank": 3214
+ },
+ {
+  "word": "Demonstration",
+  "article": "die",
+  "gender": "f",
+  "fa": "نمایش",
+  "en": "demonstration",
+  "rank": 3224
+ },
+ {
+  "word": "Disziplin",
+  "article": "die",
+  "gender": "f",
+  "fa": "انضباط",
+  "en": "discipline",
+  "rank": 3225
+ },
+ {
+  "word": "Download",
+  "article": "der",
+  "gender": "m",
+  "fa": "دانلود",
+  "en": "download",
+  "rank": 3226
+ },
+ {
+  "word": "Entdeckung",
+  "article": "die",
+  "gender": "f",
+  "fa": "کشف",
+  "en": "discovery",
+  "rank": 3233
+ },
+ {
+  "word": "Filter",
+  "article": "der",
+  "gender": "m",
+  "fa": "فیلتر",
+  "en": "filter",
+  "rank": 3234
+ },
+ {
+  "word": "Freiwillige",
+  "article": "die",
+  "gender": "pl",
+  "fa": "داوطلبان",
+  "en": "volunteer",
+  "rank": 3236
+ },
+ {
+  "word": "Gaming",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بازی",
+  "en": "gaming",
+  "rank": 3238
+ },
+ {
+  "word": "Horn",
+  "article": "das",
+  "gender": "ne",
+  "fa": "شاخ",
+  "en": "horn",
+  "rank": 3244
+ },
+ {
+  "word": "Kälte",
+  "article": "die",
+  "gender": "f",
+  "fa": "سرد",
+  "en": "coldness",
+  "rank": 3247
+ },
+ {
+  "word": "Kündigung",
+  "article": "die",
+  "gender": "f",
+  "fa": "فسخ قرارداد، اخراج یا استعفا",
+  "en": "termination, notice (of a contract)",
+  "rank": 3249
+ },
+ {
+  "word": "Mittelmeer",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مدیترانه‌ای",
+  "en": "Mediterranean Sea",
+  "rank": 3254
+ },
+ {
+  "word": "Ostsee",
+  "article": "die",
+  "gender": "f",
+  "fa": "دریای بالتیک",
+  "en": "Baltic Sea",
+  "rank": 3257
+ },
+ {
+  "word": "Partnerschaft",
+  "article": "die",
+  "gender": "f",
+  "fa": "شراکت",
+  "en": "partnership",
+  "rank": 3258
+ },
+ {
+  "word": "Resultat",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نتیجه",
+  "en": "result",
+  "rank": 3261
+ },
+ {
+  "word": "Sparkasse",
+  "article": "die",
+  "gender": "f",
+  "fa": "بانک پس‌انداز",
+  "en": "savings bank",
+  "rank": 3262
+ },
+ {
+  "word": "Verstärkung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تقویت‌ها",
+  "en": "reinforcement, strengthening",
+  "rank": 3268
+ },
+ {
+  "word": "Anordnung",
+  "article": "die",
+  "gender": "f",
+  "fa": "دستور (پزشک)، ترتیب",
+  "en": "(doctor's) order, arrangement",
+  "rank": 3272
+ },
+ {
+  "word": "Becken",
+  "article": "das",
+  "gender": "ne",
+  "fa": "حوضچه",
+  "en": "basin, pelvis, pool, cymbal",
+  "rank": 3276
+ },
+ {
+  "word": "Beobachtung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مشاهده",
+  "en": "observation",
+  "rank": 3278
+ },
+ {
+  "word": "Besserung",
+  "article": "die",
+  "gender": "f",
+  "fa": "بهبود",
+  "en": "improvement, recovery",
+  "rank": 3280
+ },
+ {
+  "word": "Braut",
+  "article": "die",
+  "gender": "f",
+  "fa": "عروس",
+  "en": "bride",
+  "rank": 3283
+ },
+ {
+  "word": "Gastgeber",
+  "article": "der",
+  "gender": "m",
+  "fa": "میزبان",
+  "en": "host",
+  "rank": 3288
+ },
+ {
+  "word": "Hintern",
+  "article": "der",
+  "gender": "m",
+  "fa": "پشت‌سر",
+  "en": "bottom",
+  "rank": 3291
+ },
+ {
+  "word": "Kaufmann",
+  "article": "der",
+  "gender": "m",
+  "fa": "تاجر",
+  "en": "merchant",
+  "rank": 3292
+ },
+ {
+  "word": "Leinwand",
+  "article": "die",
+  "gender": "f",
+  "fa": "بوم",
+  "en": "canvas",
+  "rank": 3294
+ },
+ {
+  "word": "Lücke",
+  "article": "die",
+  "gender": "f",
+  "fa": "شکاف",
+  "en": "gap",
+  "rank": 3295
+ },
+ {
+  "word": "Marathon",
+  "article": "der",
+  "gender": "m",
+  "fa": "ماراتن",
+  "en": "marathon",
+  "rank": 3296
+ },
+ {
+  "word": "Mix",
+  "article": "der",
+  "gender": "m",
+  "fa": "مخلوط کن",
+  "en": "mix",
+  "rank": 3299
+ },
+ {
+  "word": "Muskel",
+  "article": "der",
+  "gender": "m",
+  "fa": "عضله",
+  "en": "muscle",
+  "rank": 3300
+ },
+ {
+  "word": "Notfall",
+  "article": "der",
+  "gender": "m",
+  "fa": "وضعیت اضطراری",
+  "en": "emergency",
+  "rank": 3301
+ },
+ {
+  "word": "Volumen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "حجم",
+  "en": "volume",
+  "rank": 3315
+ },
+ {
+  "word": "Boxen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بوکس",
+  "en": "boxing",
+  "rank": 3341
+ },
+ {
+  "word": "Crew",
+  "article": "die",
+  "gender": "f",
+  "fa": "خدمه",
+  "en": "crew",
+  "rank": 3344
+ },
+ {
+  "word": "Erzählung",
+  "article": "die",
+  "gender": "f",
+  "fa": "داستان کوتاه",
+  "en": "story, narration",
+  "rank": 3350
+ },
+ {
+  "word": "Gerücht",
+  "article": "das",
+  "gender": "ne",
+  "fa": "شایعه",
+  "en": "rumor, hearsay",
+  "rank": 3354
+ },
+ {
+  "word": "Helm",
+  "article": "der",
+  "gender": "m",
+  "fa": "کلاه ایمنی",
+  "en": "helmet",
+  "rank": 3357
+ },
+ {
+  "word": "Hügel",
+  "article": "der",
+  "gender": "m",
+  "fa": "تپه",
+  "en": "hill",
+  "rank": 3359
+ },
+ {
+  "word": "Ingenieur",
+  "article": "der",
+  "gender": "m",
+  "fa": "مهندس",
+  "en": "engineer",
+  "rank": 3360
+ },
+ {
+  "word": "Kapelle",
+  "article": "die",
+  "gender": "f",
+  "fa": "کلیسای کوچک",
+  "en": "chapel, band",
+  "rank": 3362
+ },
+ {
+  "word": "Lizenz",
+  "article": "die",
+  "gender": "f",
+  "fa": "مجوز",
+  "en": "license",
+  "rank": 3366
+ },
+ {
+  "word": "Match",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مطابقت",
+  "en": "match (sports, game)",
+  "rank": 3367
+ },
+ {
+  "word": "Podcast",
+  "article": "der",
+  "gender": "m",
+  "fa": "پادکست",
+  "en": "podcast",
+  "rank": 3371
+ },
+ {
+  "word": "Ruhestand",
+  "article": "der",
+  "gender": "m",
+  "fa": "بازنشستگی",
+  "en": "retirement",
+  "rank": 3373
+ },
+ {
+  "word": "Schwangerschaft",
+  "article": "die",
+  "gender": "f",
+  "fa": "بارداری",
+  "en": "pregnancy",
+  "rank": 3376
+ },
+ {
+  "word": "Testament",
+  "article": "das",
+  "gender": "ne",
+  "fa": "وصیت‌نامه",
+  "en": "will, testament",
+  "rank": 3380
+ },
+ {
+  "word": "Vermieter",
+  "article": "der",
+  "gender": "m",
+  "fa": "مالک خانه",
+  "en": "landlord",
+  "rank": 3382
+ },
+ {
+  "word": "Viertelfinale",
+  "article": "das",
+  "gender": "ne",
+  "fa": "یک‌چهارم نهایی",
+  "en": "quarter-final",
+  "rank": 3384
+ },
+ {
+  "word": "Belohnung",
+  "article": "die",
+  "gender": "f",
+  "fa": "پاداش",
+  "en": "reward",
+  "rank": 3400
+ },
+ {
+  "word": "Einleitung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مقدمه",
+  "en": "introduction",
+  "rank": 3404
+ },
+ {
+  "word": "Fantasie",
+  "article": "die",
+  "gender": "f",
+  "fa": "تخیل",
+  "en": "fantasy",
+  "rank": 3407
+ },
+ {
+  "word": "Gnade",
+  "article": "die",
+  "gender": "f",
+  "fa": "رحمت",
+  "en": "grace, mercy",
+  "rank": 3409
+ },
+ {
+  "word": "Hauptmann",
+  "article": "der",
+  "gender": "m",
+  "fa": "کاپیتان",
+  "en": "captain (military)",
+  "rank": 3412
+ },
+ {
+  "word": "Kommando",
+  "article": "das",
+  "gender": "ne",
+  "fa": "فرمان",
+  "en": "command",
+  "rank": 3416
+ },
+ {
+  "word": "Korrektur",
+  "article": "die",
+  "gender": "f",
+  "fa": "اصلاح",
+  "en": "correction",
+  "rank": 3419
+ },
+ {
+  "word": "Künstlerin",
+  "article": "die",
+  "gender": "f",
+  "fa": "هنرمند",
+  "en": "female artist",
+  "rank": 3420
+ },
+ {
+  "word": "Rasse",
+  "article": "die",
+  "gender": "f",
+  "fa": "نژاد",
+  "en": "breed, race",
+  "rank": 3431
+ },
+ {
+  "word": "Schein",
+  "article": "der",
+  "gender": "m",
+  "fa": "اسکناس، گواهی، ظاهر",
+  "en": "banknote, certificate, appearance",
+  "rank": 3436
+ },
+ {
+  "word": "Stadtrat",
+  "article": "der",
+  "gender": "m",
+  "fa": "عضو شورای شهر",
+  "en": "city council",
+  "rank": 3439
+ },
+ {
+  "word": "Vorjahr",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سال گذشته",
+  "en": "previous year",
+  "rank": 3449
+ },
+ {
+  "word": "Weltmeisterschaft",
+  "article": "die",
+  "gender": "f",
+  "fa": "جام جهانی",
+  "en": "world championship",
+  "rank": 3450
+ },
+ {
+  "word": "Bruch",
+  "article": "der",
+  "gender": "m",
+  "fa": "شکستگی",
+  "en": "break, fraction",
+  "rank": 3461
+ },
+ {
+  "word": "Denkmal",
+  "article": "das",
+  "gender": "ne",
+  "fa": "یادمان",
+  "en": "monument, memorial",
+  "rank": 3462
+ },
+ {
+  "word": "Echo",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اکو",
+  "en": "echo",
+  "rank": 3465
+ },
+ {
+  "word": "Erfindung",
+  "article": "die",
+  "gender": "f",
+  "fa": "اختراع",
+  "en": "invention",
+  "rank": 3468
+ },
+ {
+  "word": "Exemplar",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کپی",
+  "en": "specimen, copy",
+  "rank": 3470
+ },
+ {
+  "word": "Explosion",
+  "article": "die",
+  "gender": "f",
+  "fa": "انفجار",
+  "en": "explosion",
+  "rank": 3471
+ },
+ {
+  "word": "Flamme",
+  "article": "die",
+  "gender": "f",
+  "fa": "شعله",
+  "en": "flame",
+  "rank": 3473
+ },
+ {
+  "word": "Kita",
+  "article": "die",
+  "gender": "f",
+  "fa": "مهدکودک",
+  "en": "daycare centre",
+  "rank": 3483
+ },
+ {
+  "word": "Plastik",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پلاستیکی",
+  "en": "plastic",
+  "rank": 3491
+ },
+ {
+  "word": "Sorte",
+  "article": "die",
+  "gender": "f",
+  "fa": "تنوع",
+  "en": "sort",
+  "rank": 3494
+ },
+ {
+  "word": "Unterkunft",
+  "article": "die",
+  "gender": "f",
+  "fa": "اسکان",
+  "en": "accommodation",
+  "rank": 3499
+ },
+ {
+  "word": "Anbau",
+  "article": "der",
+  "gender": "m",
+  "fa": "پرورش",
+  "en": "cultivation, growing, extension",
+  "rank": 3515
+ },
+ {
+  "word": "Beleuchtung",
+  "article": "die",
+  "gender": "f",
+  "fa": "نورپردازی",
+  "en": "lighting, illumination",
+  "rank": 3518
+ },
+ {
+  "word": "Benutzung",
+  "article": "die",
+  "gender": "f",
+  "fa": "مصرف",
+  "en": "use, usage",
+  "rank": 3519
+ },
+ {
+  "word": "Blase",
+  "article": "die",
+  "gender": "f",
+  "fa": "حباب",
+  "en": "bubble, blister, bladder",
+  "rank": 3522
+ },
+ {
+  "word": "Einbruch",
+  "article": "der",
+  "gender": "m",
+  "fa": "سرقت با شکستن",
+  "en": "burglary",
+  "rank": 3527
+ },
+ {
+  "word": "Erdbeben",
+  "article": "das",
+  "gender": "ne",
+  "fa": "زلزله",
+  "en": "earthquake",
+  "rank": 3528
+ },
+ {
+  "word": "Faden",
+  "article": "der",
+  "gender": "m",
+  "fa": "موضوع",
+  "en": "thread",
+  "rank": 3530
+ },
+ {
+  "word": "Fahne",
+  "article": "die",
+  "gender": "f",
+  "fa": "پرچم",
+  "en": "flag",
+  "rank": 3531
+ },
+ {
+  "word": "Garantie",
+  "article": "die",
+  "gender": "f",
+  "fa": "گارانتی",
+  "en": "guarantee",
+  "rank": 3533
+ },
+ {
+  "word": "Offizier",
+  "article": "der",
+  "gender": "m",
+  "fa": "مأمور",
+  "en": "officer",
+  "rank": 3548
+ },
+ {
+  "word": "Store",
+  "article": "der",
+  "gender": "m",
+  "fa": "فروشگاه",
+  "en": "store, shop",
+  "rank": 3557
+ },
+ {
+  "word": "Style",
+  "article": "der",
+  "gender": "m",
+  "fa": "سبک",
+  "en": "style",
+  "rank": 3559
+ },
+ {
+  "word": "Öffnung",
+  "article": "die",
+  "gender": "f",
+  "fa": "گشایش",
+  "en": "opening, aperture",
+  "rank": 3568
+ },
+ {
+  "word": "Amateur",
+  "article": "der",
+  "gender": "m",
+  "fa": "آماتور",
+  "en": "amateur",
+  "rank": 3571
+ },
+ {
+  "word": "Aufführung",
+  "article": "die",
+  "gender": "f",
+  "fa": "عملکرد",
+  "en": "performance",
+  "rank": 3576
+ },
+ {
+  "word": "Europäer",
+  "article": "der",
+  "gender": "m",
+  "fa": "اروپایی‌ها",
+  "en": "European (person)",
+  "rank": 3591
+ },
+ {
+  "word": "Fantasy",
+  "article": "die",
+  "gender": "f",
+  "fa": "خیالی",
+  "en": "fantasy",
+  "rank": 3592
+ },
+ {
+  "word": "Herausgeber",
+  "article": "der",
+  "gender": "m",
+  "fa": "ناشر",
+  "en": "editor, publisher",
+  "rank": 3594
+ },
+ {
+  "word": "Kanton",
+  "article": "der",
+  "gender": "m",
+  "fa": "کانتون",
+  "en": "canton (e.g., in Switzerland)",
+  "rank": 3597
+ },
+ {
+  "word": "Knoten",
+  "article": "der",
+  "gender": "m",
+  "fa": "گره",
+  "en": "knot",
+  "rank": 3599
+ },
+ {
+  "word": "Praktikum",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کارورزی",
+  "en": "internship",
+  "rank": 3607
+ },
+ {
+  "word": "Stich",
+  "article": "der",
+  "gender": "m",
+  "fa": "دوخت",
+  "en": "sting, stitch, stab",
+  "rank": 3619
+ },
+ {
+  "word": "Vorgang",
+  "article": "der",
+  "gender": "m",
+  "fa": "فرآیند",
+  "en": "process, procedure, incident",
+  "rank": 3624
+ },
+ {
+  "word": "Beleg",
+  "article": "der",
+  "gender": "m",
+  "fa": "رسید",
+  "en": "receipt, proof",
+  "rank": 3636
+ },
+ {
+  "word": "Browser",
+  "article": "der",
+  "gender": "m",
+  "fa": "مرورگر",
+  "en": "browser",
+  "rank": 3641
+ },
+ {
+  "word": "Dance",
+  "article": "der",
+  "gender": "m",
+  "fa": "رقص",
+  "en": "dance",
+  "rank": 3643
+ },
+ {
+  "word": "Fakultät",
+  "article": "die",
+  "gender": "f",
+  "fa": "هیئت علمی",
+  "en": "faculty (university department)",
+  "rank": 3647
+ },
+ {
+  "word": "Gift",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سم",
+  "en": "poison",
+  "rank": 3651
+ },
+ {
+  "word": "Haken",
+  "article": "der",
+  "gender": "m",
+  "fa": "قلاب",
+  "en": "hook",
+  "rank": 3655
+ },
+ {
+  "word": "Kreativität",
+  "article": "die",
+  "gender": "f",
+  "fa": "خلاقیت",
+  "en": "creativity",
+  "rank": 3664
+ },
+ {
+  "word": "Ladung",
+  "article": "die",
+  "gender": "f",
+  "fa": "بار",
+  "en": "cargo",
+  "rank": 3666
+ },
+ {
+  "word": "Medaille",
+  "article": "die",
+  "gender": "f",
+  "fa": "مدال",
+  "en": "medal",
+  "rank": 3668
+ },
+ {
+  "word": "Neuigkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "اخبار",
+  "en": "news, novelty",
+  "rank": 3670
+ },
+ {
+  "word": "Palast",
+  "article": "der",
+  "gender": "m",
+  "fa": "کاخ",
+  "en": "palace",
+  "rank": 3671
+ },
+ {
+  "word": "Report",
+  "article": "der",
+  "gender": "m",
+  "fa": "گزارش",
+  "en": "report",
+  "rank": 3673
+ },
+ {
+  "word": "Review",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نقد و بررسی",
+  "en": "review",
+  "rank": 3674
+ },
+ {
+  "word": "Rhythmus",
+  "article": "der",
+  "gender": "m",
+  "fa": "ریتم",
+  "en": "rhythm",
+  "rank": 3675
+ },
+ {
+  "word": "Techniker",
+  "article": "der",
+  "gender": "m",
+  "fa": "تکنسین",
+  "en": "technician",
+  "rank": 3680
+ },
+ {
+  "word": "Übersetzer",
+  "article": "der",
+  "gender": "m",
+  "fa": "مترجم",
+  "en": "translator",
+  "rank": 3691
+ },
+ {
+  "word": "Ausblick",
+  "article": "der",
+  "gender": "m",
+  "fa": "چشم‌انداز",
+  "en": "view",
+  "rank": 3697
+ },
+ {
+  "word": "Campus",
+  "article": "der",
+  "gender": "m",
+  "fa": "محوطه دانشگاه",
+  "en": "campus",
+  "rank": 3702
+ },
+ {
+  "word": "Dating",
+  "article": "das",
+  "gender": "ne",
+  "fa": "قرار ملاقات",
+  "en": "dating",
+  "rank": 3703
+ },
+ {
+  "word": "Focus",
+  "article": "der",
+  "gender": "m",
+  "fa": "تمرکز",
+  "en": "focus",
+  "rank": 3711
+ },
+ {
+  "word": "Jungfrau",
+  "article": "die",
+  "gender": "f",
+  "fa": "باکره",
+  "en": "virgin, Virgo",
+  "rank": 3720
+ },
+ {
+  "word": "Kamerad",
+  "article": "der",
+  "gender": "m",
+  "fa": "رفیق",
+  "en": "comrade, fellow",
+  "rank": 3721
+ },
+ {
+  "word": "Konsum",
+  "article": "der",
+  "gender": "m",
+  "fa": "مصرف",
+  "en": "consumption",
+  "rank": 3723
+ },
+ {
+  "word": "Marsch",
+  "article": "der",
+  "gender": "m",
+  "fa": "مارس",
+  "en": "march",
+  "rank": 3726
+ },
+ {
+  "word": "Meile",
+  "article": "die",
+  "gender": "f",
+  "fa": "مایل",
+  "en": "mile",
+  "rank": 3727
+ },
+ {
+  "word": "Moschee",
+  "article": "die",
+  "gender": "f",
+  "fa": "مسجد",
+  "en": "mosque",
+  "rank": 3729
+ },
+ {
+  "word": "Musical",
+  "article": "das",
+  "gender": "ne",
+  "fa": "موسیقی",
+  "en": "musical",
+  "rank": 3730
+ },
+ {
+  "word": "Schäfer",
+  "article": "der",
+  "gender": "m",
+  "fa": "چوپان",
+  "en": "shepherd",
+  "rank": 3734
+ },
+ {
+  "word": "Sehenswürdigkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "مکان دیدنی",
+  "en": "sight, tourist attraction",
+  "rank": 3735
+ },
+ {
+  "word": "Standpunkt",
+  "article": "der",
+  "gender": "m",
+  "fa": "زاویهٔ دید",
+  "en": "viewpoint",
+  "rank": 3738
+ },
+ {
+  "word": "Sturz",
+  "article": "der",
+  "gender": "m",
+  "fa": "زمین خوردن",
+  "en": "fall",
+  "rank": 3740
+ },
+ {
+  "word": "Ankündigung",
+  "article": "die",
+  "gender": "f",
+  "fa": "اعلامیه",
+  "en": "announcement",
+  "rank": 3752
+ },
+ {
+  "word": "Favorit",
+  "article": "der",
+  "gender": "m",
+  "fa": "مورد علاقه",
+  "en": "favorite",
+  "rank": 3777
+ },
+ {
+  "word": "Glanz",
+  "article": "der",
+  "gender": "m",
+  "fa": "درخشش",
+  "en": "shine, splendor",
+  "rank": 3781
+ },
+ {
+  "word": "Gottesdienst",
+  "article": "der",
+  "gender": "m",
+  "fa": "آیین کلیسایی",
+  "en": "church service",
+  "rank": 3782
+ },
+ {
+  "word": "Hardware",
+  "article": "die",
+  "gender": "f",
+  "fa": "سخت‌افزار",
+  "en": "hardware",
+  "rank": 3784
+ },
+ {
+  "word": "Insekt",
+  "article": "das",
+  "gender": "ne",
+  "fa": "حشره",
+  "en": "insect",
+  "rank": 3785
+ },
+ {
+  "word": "Kreuzung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تقاطع، چهارراه",
+  "en": "intersection",
+  "rank": 3788
+ },
+ {
+  "word": "Lebenslauf",
+  "article": "der",
+  "gender": "m",
+  "fa": "رزومه",
+  "en": "CV, resume",
+  "rank": 3790
+ },
+ {
+  "word": "Potenzial",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پتانسیل",
+  "en": "potential",
+  "rank": 3793
+ },
+ {
+  "word": "Rapper",
+  "article": "der",
+  "gender": "m",
+  "fa": "رپر",
+  "en": "rapper",
+  "rank": 3795
+ },
+ {
+  "word": "Statement",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بیانیه",
+  "en": "statement, declaration",
+  "rank": 3802
+ },
+ {
+  "word": "Trio",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سه نفره",
+  "en": "trio",
+  "rank": 3803
+ },
+ {
+  "word": "Unterschrift",
+  "article": "die",
+  "gender": "f",
+  "fa": "امضا",
+  "en": "signature",
+  "rank": 3804
+ },
+ {
+  "word": "Versand",
+  "article": "der",
+  "gender": "m",
+  "fa": "تحویل",
+  "en": "shipping, dispatch",
+  "rank": 3807
+ },
+ {
+  "word": "Wunde",
+  "article": "die",
+  "gender": "f",
+  "fa": "زخم",
+  "en": "wound",
+  "rank": 3810
+ },
+ {
+  "word": "Zimmermann",
+  "article": "der",
+  "gender": "m",
+  "fa": "نجار",
+  "en": "carpenter",
+  "rank": 3811
+ },
+ {
+  "word": "Applaus",
+  "article": "der",
+  "gender": "m",
+  "fa": "تشویق",
+  "en": "applause",
+  "rank": 3818
+ },
+ {
+  "word": "Beobachter",
+  "article": "der",
+  "gender": "m",
+  "fa": "ناظر",
+  "en": "observer",
+  "rank": 3820
+ },
+ {
+  "word": "Dummheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "احمقی",
+  "en": "stupidity, foolishness",
+  "rank": 3822
+ },
+ {
+  "word": "Fassade",
+  "article": "die",
+  "gender": "f",
+  "fa": "نما",
+  "en": "facade",
+  "rank": 3830
+ },
+ {
+  "word": "Hubschrauber",
+  "article": "der",
+  "gender": "m",
+  "fa": "هلیکوپتر",
+  "en": "helicopter",
+  "rank": 3842
+ },
+ {
+  "word": "Label",
+  "article": "das",
+  "gender": "ne",
+  "fa": "برچسب",
+  "en": "label",
+  "rank": 3846
+ },
+ {
+  "word": "Maßstab",
+  "article": "der",
+  "gender": "m",
+  "fa": "مقیاس",
+  "en": "scale, standard",
+  "rank": 3848
+ },
+ {
+  "word": "Orgel",
+  "article": "die",
+  "gender": "f",
+  "fa": "ساز",
+  "en": "organ (musical instrument)",
+  "rank": 3855
+ },
+ {
+  "word": "Player",
+  "article": "der",
+  "gender": "m",
+  "fa": "بازیکن",
+  "en": "player",
+  "rank": 3857
+ },
+ {
+  "word": "Rohr",
+  "article": "das",
+  "gender": "ne",
+  "fa": "لوله",
+  "en": "pipe, tube",
+  "rank": 3860
+ },
+ {
+  "word": "Vertretung",
+  "article": "die",
+  "gender": "f",
+  "fa": "نمایندگی",
+  "en": "representation, substitute, agency",
+  "rank": 3871
+ },
+ {
+  "word": "Währung",
+  "article": "die",
+  "gender": "f",
+  "fa": "ارز",
+  "en": "currency",
+  "rank": 3875
+ },
+ {
+  "word": "Anime",
+  "article": "der",
+  "gender": "m",
+  "fa": "انیمه",
+  "en": "anime",
+  "rank": 3882
+ },
+ {
+  "word": "Benehmen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "رفتار",
+  "en": "behavior, conduct",
+  "rank": 3889
+ },
+ {
+  "word": "Call",
+  "article": "der",
+  "gender": "m",
+  "fa": "تماس بگیرید",
+  "en": "call (e.g., phone call)",
+  "rank": 3891
+ },
+ {
+  "word": "Ernte",
+  "article": "die",
+  "gender": "f",
+  "fa": "درو",
+  "en": "harvest, crop",
+  "rank": 3895
+ },
+ {
+  "word": "Internetseite",
+  "article": "die",
+  "gender": "f",
+  "fa": "وب‌سایت",
+  "en": "website",
+  "rank": 3904
+ },
+ {
+  "word": "Kommissar",
+  "article": "der",
+  "gender": "m",
+  "fa": "بازرس",
+  "en": "commissioner, detective",
+  "rank": 3911
+ },
+ {
+  "word": "Komödie",
+  "article": "die",
+  "gender": "f",
+  "fa": "کمدی",
+  "en": "comedy",
+  "rank": 3912
+ },
+ {
+  "word": "Panorama",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پانوراما",
+  "en": "panorama",
+  "rank": 3922
+ },
+ {
+  "word": "Rakete",
+  "article": "die",
+  "gender": "f",
+  "fa": "موشک",
+  "en": "rocket",
+  "rank": 3927
+ },
+ {
+  "word": "Rundfunk",
+  "article": "der",
+  "gender": "m",
+  "fa": "پخش",
+  "en": "broadcasting, radio",
+  "rank": 3930
+ },
+ {
+  "word": "Rückseite",
+  "article": "die",
+  "gender": "f",
+  "fa": "بازگشت",
+  "en": "back, reverse side",
+  "rank": 3931
+ },
+ {
+  "word": "Speicher",
+  "article": "der",
+  "gender": "m",
+  "fa": "انبار",
+  "en": "storage, memory, attic",
+  "rank": 3939
+ },
+ {
+  "word": "Stürmer",
+  "article": "der",
+  "gender": "m",
+  "fa": "مهاجم",
+  "en": "striker, attacker",
+  "rank": 3941
+ },
+ {
+  "word": "Takt",
+  "article": "der",
+  "gender": "m",
+  "fa": "تیمپو",
+  "en": "beat, rhythm, measure",
+  "rank": 3943
+ },
+ {
+  "word": "Trikot",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پیراهن تیمی",
+  "en": "jersey, kit",
+  "rank": 3945
+ },
+ {
+  "word": "Verkehrsunfall",
+  "article": "der",
+  "gender": "m",
+  "fa": "تصادف رانندگی",
+  "en": "traffic accident",
+  "rank": 3947
+ },
+ {
+  "word": "Verlierer",
+  "article": "der",
+  "gender": "m",
+  "fa": "بازنده",
+  "en": "loser",
+  "rank": 3948
+ },
+ {
+  "word": "Work",
+  "article": "die",
+  "gender": "f",
+  "fa": "کار",
+  "en": "work",
+  "rank": 3954
+ },
+ {
+  "word": "Achse",
+  "article": "die",
+  "gender": "f",
+  "fa": "محور",
+  "en": "axis, axle",
+  "rank": 3958
+ },
+ {
+  "word": "Erholung",
+  "article": "die",
+  "gender": "f",
+  "fa": "بازیابی",
+  "en": "recovery, recreation, rest",
+  "rank": 3971
+ },
+ {
+  "word": "Filiale",
+  "article": "die",
+  "gender": "f",
+  "fa": "شعبه",
+  "en": "branch (of a company, store)",
+  "rank": 3974
+ },
+ {
+  "word": "Flieger",
+  "article": "der",
+  "gender": "m",
+  "fa": "خلبان",
+  "en": "pilot, aviator",
+  "rank": 3975
+ },
+ {
+  "word": "Herrscher",
+  "article": "der",
+  "gender": "m",
+  "fa": "خط‌کش",
+  "en": "ruler, sovereign",
+  "rank": 3981
+ },
+ {
+  "word": "Horizont",
+  "article": "der",
+  "gender": "m",
+  "fa": "افق",
+  "en": "horizon",
+  "rank": 3982
+ },
+ {
+  "word": "Nacken",
+  "article": "der",
+  "gender": "m",
+  "fa": "گردن",
+  "en": "neck",
+  "rank": 3990
+ },
+ {
+  "word": "Nagel",
+  "article": "der",
+  "gender": "m",
+  "fa": "مخاطب",
+  "en": "nail",
+  "rank": 3991
+ },
+ {
+  "word": "Quartal",
+  "article": "das",
+  "gender": "ne",
+  "fa": "یک‌چهارم",
+  "en": "quarter (of a year)",
+  "rank": 3994
+ },
+ {
+  "word": "Sauerstoff",
+  "article": "der",
+  "gender": "m",
+  "fa": "اکسیژن",
+  "en": "oxygen",
+  "rank": 3997
+ },
+ {
+  "word": "Space",
+  "article": "der",
+  "gender": "m",
+  "fa": "فضا",
+  "en": "space",
+  "rank": 3999
+ },
+ {
+  "word": "Talk",
+  "article": "der",
+  "gender": "m",
+  "fa": "صحبت",
+  "en": "talk, discussion",
+  "rank": 4002
+ },
+ {
+  "word": "Tweet",
+  "article": "der",
+  "gender": "m",
+  "fa": "توییت",
+  "en": "tweet",
+  "rank": 4003
+ },
+ {
+  "word": "Url",
+  "article": "die",
+  "gender": "f",
+  "fa": "آدرس اینترنتی",
+  "en": "URL",
+  "rank": 4007
+ },
+ {
+  "word": "Wohnraum",
+  "article": "der",
+  "gender": "m",
+  "fa": "فضای زندگی",
+  "en": "living space",
+  "rank": 4011
+ },
+ {
+  "word": "Abbildung",
+  "article": "die",
+  "gender": "f",
+  "fa": "شکل",
+  "en": "illustration, figure, depiction",
+  "rank": 4018
+ },
+ {
+  "word": "Abo",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اشتراک",
+  "en": "subscription",
+  "rank": 4020
+ },
+ {
+  "word": "Audio",
+  "article": "das",
+  "gender": "ne",
+  "fa": "صدا",
+  "en": "audio",
+  "rank": 4027
+ },
+ {
+  "word": "Bindung",
+  "article": "die",
+  "gender": "f",
+  "fa": "پیوند",
+  "en": "bond, tie, binding",
+  "rank": 4031
+ },
+ {
+  "word": "Diener",
+  "article": "der",
+  "gender": "m",
+  "fa": "خادم",
+  "en": "servant",
+  "rank": 4033
+ },
+ {
+  "word": "Enttäuschung",
+  "article": "die",
+  "gender": "f",
+  "fa": "ناامیدی",
+  "en": "disappointment",
+  "rank": 4042
+ },
+ {
+  "word": "Fass",
+  "article": "das",
+  "gender": "ne",
+  "fa": "لوله",
+  "en": "barrel, cask",
+  "rank": 4044
+ },
+ {
+  "word": "Flüssigkeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "مایع",
+  "en": "liquid",
+  "rank": 4046
+ },
+ {
+  "word": "Infektion",
+  "article": "die",
+  "gender": "f",
+  "fa": "عفونت",
+  "en": "infection",
+  "rank": 4053
+ },
+ {
+  "word": "Klappe",
+  "article": "die",
+  "gender": "f",
+  "fa": "لپه",
+  "en": "flap, lid, trapdoor",
+  "rank": 4055
+ },
+ {
+  "word": "Krimi",
+  "article": "der",
+  "gender": "m",
+  "fa": "رمان جنایی",
+  "en": "crime novel, show",
+  "rank": 4058
+ },
+ {
+  "word": "Läufer",
+  "article": "der",
+  "gender": "m",
+  "fa": "دونده",
+  "en": "runner",
+  "rank": 4060
+ },
+ {
+  "word": "Priorität",
+  "article": "die",
+  "gender": "f",
+  "fa": "اولویت",
+  "en": "priority",
+  "rank": 4062
+ },
+ {
+  "word": "Produzent",
+  "article": "der",
+  "gender": "m",
+  "fa": "تهیه‌کننده",
+  "en": "producer",
+  "rank": 4064
+ },
+ {
+  "word": "Reinigung",
+  "article": "die",
+  "gender": "f",
+  "fa": "پاک‌سازی",
+  "en": "cleaning, dry cleaner's",
+  "rank": 4066
+ },
+ {
+  "word": "Steuerzahler",
+  "article": "der",
+  "gender": "m",
+  "fa": "مکلفان مالیاتی",
+  "en": "taxpayer",
+  "rank": 4072
+ },
+ {
+  "word": "Taktik",
+  "article": "die",
+  "gender": "f",
+  "fa": "تاکتیک‌ها",
+  "en": "tactic",
+  "rank": 4074
+ },
+ {
+  "word": "Vorlesung",
+  "article": "die",
+  "gender": "f",
+  "fa": "سخنرانی",
+  "en": "lecture",
+  "rank": 4080
+ },
+ {
+  "word": "Workshop",
+  "article": "der",
+  "gender": "m",
+  "fa": "کارگاه",
+  "en": "workshop",
+  "rank": 4083
+ },
+ {
+  "word": "Abwesenheit",
+  "article": "die",
+  "gender": "f",
+  "fa": "غیبت",
+  "en": "absence",
+  "rank": 4089
+ },
+ {
+  "word": "Anweisung",
+  "article": "die",
+  "gender": "f",
+  "fa": "دستورالعمل‌ها",
+  "en": "instruction, directive",
+  "rank": 4093
+ },
+ {
+  "word": "Aufsatz",
+  "article": "der",
+  "gender": "m",
+  "fa": "مقاله",
+  "en": "essay, article",
+  "rank": 4094
+ },
+ {
+  "word": "Buche",
+  "article": "die",
+  "gender": "f",
+  "fa": "بیچ",
+  "en": "beech (tree)",
+  "rank": 4100
+ },
+ {
+  "word": "Bucht",
+  "article": "die",
+  "gender": "f",
+  "fa": "خلیج",
+  "en": "bay, cove",
+  "rank": 4101
+ },
+ {
+  "word": "Captain",
+  "article": "der",
+  "gender": "m",
+  "fa": "کاپیتان",
+  "en": "captain",
+  "rank": 4103
+ },
+ {
+  "word": "Channel",
+  "article": "der",
+  "gender": "m",
+  "fa": "کانال",
+  "en": "channel",
+  "rank": 4105
+ },
+ {
+  "word": "Diplom",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دیپلم",
+  "en": "diploma",
+  "rank": 4109
+ },
+ {
+  "word": "Family",
+  "article": "die",
+  "gender": "f",
+  "fa": "خانواده",
+  "en": "family",
+  "rank": 4115
+ },
+ {
+  "word": "Gabe",
+  "article": "die",
+  "gender": "f",
+  "fa": "هدیه",
+  "en": "gift, talent, dose",
+  "rank": 4118
+ },
+ {
+  "word": "Horror",
+  "article": "der",
+  "gender": "m",
+  "fa": "وحشت",
+  "en": "horror",
+  "rank": 4119
+ },
+ {
+  "word": "Komponist",
+  "article": "der",
+  "gender": "m",
+  "fa": "آهنگساز",
+  "en": "composer",
+  "rank": 4121
+ },
+ {
+  "word": "Leber",
+  "article": "die",
+  "gender": "f",
+  "fa": "کبد",
+  "en": "liver",
+  "rank": 4123
+ },
+ {
+  "word": "Organ",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ساز",
+  "en": "organ",
+  "rank": 4127
+ },
+ {
+  "word": "Pension",
+  "article": "die",
+  "gender": "f",
+  "fa": "خانه مهمان",
+  "en": "guesthouse",
+  "rank": 4128
+ },
+ {
+  "word": "Porto",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پورتو",
+  "en": "postage",
+  "rank": 4130
+ },
+ {
+  "word": "Schiedsrichter",
+  "article": "der",
+  "gender": "m",
+  "fa": "داور",
+  "en": "referee",
+  "rank": 4137
+ },
+ {
+  "word": "Schreiber",
+  "article": "der",
+  "gender": "m",
+  "fa": "فروشنده",
+  "en": "writer",
+  "rank": 4138
+ },
+ {
+  "word": "Speed",
+  "article": "die",
+  "gender": "f",
+  "fa": "سرعت",
+  "en": "speed",
+  "rank": 4139
+ },
+ {
+  "word": "Tageszeitung",
+  "article": "die",
+  "gender": "f",
+  "fa": "روزنامه روزانه",
+  "en": "daily newspaper",
+  "rank": 4141
+ },
+ {
+  "word": "Trailer",
+  "article": "der",
+  "gender": "m",
+  "fa": "تریلر",
+  "en": "trailer",
+  "rank": 4145
+ },
+ {
+  "word": "Umkreis",
+  "article": "der",
+  "gender": "m",
+  "fa": "منطقه اطراف",
+  "en": "vicinity, radius",
+  "rank": 4147
+ },
+ {
+  "word": "Verzeichnis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "فهرست",
+  "en": "directory, list, index",
+  "rank": 4152
+ },
+ {
+  "word": "Witwe",
+  "article": "die",
+  "gender": "f",
+  "fa": "بیوه",
+  "en": "widow",
+  "rank": 4154
+ },
+ {
+  "word": "Aufforderung",
+  "article": "die",
+  "gender": "f",
+  "fa": "فراخوان برای",
+  "en": "request, demand, prompt",
+  "rank": 4159
+ },
+ {
+  "word": "Aufsicht",
+  "article": "die",
+  "gender": "f",
+  "fa": "نظارت",
+  "en": "supervision, oversight",
+  "rank": 4160
+ },
+ {
+  "word": "Beton",
+  "article": "der",
+  "gender": "m",
+  "fa": "بتن",
+  "en": "concrete",
+  "rank": 4166
+ },
+ {
+  "word": "Comedy",
+  "article": "die",
+  "gender": "f",
+  "fa": "کمدی",
+  "en": "comedy",
+  "rank": 4169
+ },
+ {
+  "word": "Drache",
+  "article": "der",
+  "gender": "m",
+  "fa": "اژدها",
+  "en": "dragon, kite",
+  "rank": 4171
+ },
+ {
+  "word": "Entlassung",
+  "article": "die",
+  "gender": "f",
+  "fa": "اخراج",
+  "en": "dismissal, discharge",
+  "rank": 4176
+ },
+ {
+  "word": "Fächer",
+  "article": "der",
+  "gender": "m",
+  "fa": "موضوعات",
+  "en": "fan, compartment, subject",
+  "rank": 4185
+ },
+ {
+  "word": "Gebirge",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کوه‌ها",
+  "en": "mountain range, mountains",
+  "rank": 4186
+ },
+ {
+  "word": "Hang",
+  "article": "der",
+  "gender": "m",
+  "fa": "شیب",
+  "en": "slope, inclination, tendency",
+  "rank": 4190
+ },
+ {
+  "word": "Karneval",
+  "article": "der",
+  "gender": "m",
+  "fa": "کارناوال",
+  "en": "carnival, Mardi Gras",
+  "rank": 4199
+ },
+ {
+  "word": "Krankenkasse",
+  "article": "die",
+  "gender": "f",
+  "fa": "بیمه درمانی",
+  "en": "health insurance fund",
+  "rank": 4203
+ },
+ {
+  "word": "Publikation",
+  "article": "die",
+  "gender": "f",
+  "fa": "انتشار",
+  "en": "publication",
+  "rank": 4207
+ },
+ {
+  "word": "Redakteur",
+  "article": "der",
+  "gender": "m",
+  "fa": "ویراستار",
+  "en": "editor",
+  "rank": 4209
+ },
+ {
+  "word": "Stärkung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تقویت",
+  "en": "strengthening, refreshment",
+  "rank": 4213
+ },
+ {
+  "word": "Anmerkung",
+  "article": "die",
+  "gender": "f",
+  "fa": "توجه",
+  "en": "note, remark",
+  "rank": 4224
+ },
+ {
+  "word": "Charme",
+  "article": "der",
+  "gender": "m",
+  "fa": "خوش‌یمنی",
+  "en": "charm",
+  "rank": 4233
+ },
+ {
+  "word": "Darsteller",
+  "article": "der",
+  "gender": "m",
+  "fa": "بازیگران",
+  "en": "actor, performer",
+  "rank": 4234
+ },
+ {
+  "word": "Heimspiel",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بازی خانگی",
+  "en": "home game",
+  "rank": 4248
+ },
+ {
+  "word": "Mühle",
+  "article": "die",
+  "gender": "f",
+  "fa": "آسیاب",
+  "en": "mill",
+  "rank": 4260
+ },
+ {
+  "word": "Puls",
+  "article": "der",
+  "gender": "m",
+  "fa": "نبض",
+  "en": "pulse",
+  "rank": 4264
+ },
+ {
+  "word": "Teen",
+  "article": "der",
+  "gender": "m",
+  "fa": "نوجوان",
+  "en": "teen",
+  "rank": 4274
+ },
+ {
+  "word": "Umweltschutz",
+  "article": "der",
+  "gender": "m",
+  "fa": "حفاظت از محیط زیست",
+  "en": "environmental protection",
+  "rank": 4277
+ },
+ {
+  "word": "Uniform",
+  "article": "die",
+  "gender": "f",
+  "fa": "یونیفرم",
+  "en": "uniform",
+  "rank": 4279
+ },
+ {
+  "word": "Agent",
+  "article": "der",
+  "gender": "m",
+  "fa": "نماینده",
+  "en": "agent",
+  "rank": 4288
+ },
+ {
+  "word": "Bundeskanzler",
+  "article": "der",
+  "gender": "m",
+  "fa": "صدراعظم",
+  "en": "Federal Chancellor",
+  "rank": 4301
+ },
+ {
+  "word": "Einzelhandel",
+  "article": "der",
+  "gender": "m",
+  "fa": "خرده‌فروشی",
+  "en": "retail",
+  "rank": 4306
+ },
+ {
+  "word": "Export",
+  "article": "der",
+  "gender": "m",
+  "fa": "صادرات",
+  "en": "export",
+  "rank": 4314
+ },
+ {
+  "word": "Glaube",
+  "article": "der",
+  "gender": "m",
+  "fa": "ایمان",
+  "en": "belief, faith",
+  "rank": 4317
+ },
+ {
+  "word": "Hacker",
+  "article": "der",
+  "gender": "m",
+  "fa": "هکر",
+  "en": "hacker",
+  "rank": 4320
+ },
+ {
+  "word": "Kram",
+  "article": "der",
+  "gender": "m",
+  "fa": "چیزها",
+  "en": "stuff, junk, odds and ends",
+  "rank": 4323
+ },
+ {
+  "word": "Punk",
+  "article": "der",
+  "gender": "m",
+  "fa": "پانک",
+  "en": "punk",
+  "rank": 4338
+ },
+ {
+  "word": "Schauspiel",
+  "article": "das",
+  "gender": "ne",
+  "fa": "درام",
+  "en": "play, spectacle",
+  "rank": 4345
+ },
+ {
+  "word": "Transfer",
+  "article": "der",
+  "gender": "m",
+  "fa": "انتقال",
+  "en": "transfer",
+  "rank": 4351
+ },
+ {
+  "word": "Anhang",
+  "article": "der",
+  "gender": "m",
+  "fa": "ضمیمه",
+  "en": "appendix, attachment, follower",
+  "rank": 4365
+ },
+ {
+  "word": "Country",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کشور",
+  "en": "country (music), countryside",
+  "rank": 4371
+ },
+ {
+  "word": "Dosis",
+  "article": "die",
+  "gender": "f",
+  "fa": "دُز",
+  "en": "dose",
+  "rank": 4375
+ },
+ {
+  "word": "Energy",
+  "article": "die",
+  "gender": "f",
+  "fa": "انرژی",
+  "en": "energy",
+  "rank": 4378
+ }
+]

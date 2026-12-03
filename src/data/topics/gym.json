@@ -12,7 +12,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 114,
-   "en": "game, play"
+   "en": "game, play",
+   "fa": "بازی"
   },
   {
    "id": 500,
@@ -21,7 +22,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 500,
-   "en": "sport"
+   "en": "sport",
+   "fa": "ورزش"
   },
   {
    "id": 847,
@@ -30,7 +32,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 847,
-   "en": "arm"
+   "en": "arm",
+   "fa": "بازو"
   },
   {
    "id": 1109,
@@ -39,7 +42,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1109,
-   "en": "break, pause"
+   "en": "break, pause",
+   "fa": "شکست"
   },
   {
    "id": 1232,
@@ -48,7 +52,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1232,
-   "en": "leg"
+   "en": "leg",
+   "fa": "پا"
   },
   {
    "id": 1791,
@@ -57,7 +62,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1791,
-   "en": "bottle"
+   "en": "bottle",
+   "fa": "شیشه"
   },
   {
    "id": 2525,
@@ -66,7 +72,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2525,
-   "en": "exercise, practice"
+   "en": "exercise, practice",
+   "fa": "تمرین"
   },
   {
    "id": 2535,
@@ -75,7 +82,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2535,
-   "en": "shower"
+   "en": "shower",
+   "fa": "دوش"
   },
   {
    "id": 5723,
@@ -84,7 +92,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 5723,
-   "en": "towel"
+   "en": "towel",
+   "fa": "حوله"
   },
   {
    "id": "x18",
@@ -94,7 +103,8 @@
    "level": "A1",
    "rank": 50018,
    "en": "football, soccer",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "فوتبال"
   },
   {
    "id": 281,
@@ -103,7 +113,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 281,
-   "en": "goal, destination, target"
+   "en": "goal, destination, target",
+   "fa": "هدف"
   },
   {
    "id": 402,
@@ -112,7 +123,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 402,
-   "en": "heart"
+   "en": "heart",
+   "fa": "قلب"
   },
   {
    "id": 542,
@@ -121,7 +133,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 542,
-   "en": "team, crew"
+   "en": "team, crew",
+   "fa": "تیم"
   },
   {
    "id": 547,
@@ -130,7 +143,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 547,
-   "en": "sentence, set, jump"
+   "en": "sentence, set, jump",
+   "fa": "جمله"
   },
   {
    "id": 726,
@@ -139,7 +153,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 726,
-   "en": "coach, trainer"
+   "en": "coach, trainer",
+   "fa": "مربی"
   },
   {
    "id": 761,
@@ -148,7 +163,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 761,
-   "en": "back (body part)"
+   "en": "back (body part)",
+   "fa": "بازگشت"
   },
   {
    "id": 987,
@@ -157,7 +173,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 987,
-   "en": "health"
+   "en": "health",
+   "fa": "سلامت"
   },
   {
    "id": 1062,
@@ -166,7 +183,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1062,
-   "en": "course (e.g., language course), rate (e.g., exchange rate)"
+   "en": "course (e.g., language course), rate (e.g., exchange rate)",
+   "fa": "دوره"
   },
   {
    "id": 1115,
@@ -175,7 +193,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1115,
-   "en": "training"
+   "en": "training",
+   "fa": "آموزش"
   },
   {
    "id": 1187,
@@ -184,7 +203,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1187,
-   "en": "device, appliance, tool"
+   "en": "device, appliance, tool",
+   "fa": "دستگاه"
   },
   {
    "id": 1917,
@@ -193,7 +213,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1917,
-   "en": "belly, stomach"
+   "en": "belly, stomach",
+   "fa": "معده"
   },
   {
    "id": 2009,
@@ -202,7 +223,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 2009,
-   "en": "knee"
+   "en": "knee",
+   "fa": "زانو"
   },
   {
    "id": 2302,
@@ -211,7 +233,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2302,
-   "en": "shoulder"
+   "en": "shoulder",
+   "fa": "شانه"
   },
   {
    "id": 3874,
@@ -220,7 +243,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3874,
-   "en": "repetition"
+   "en": "repetition",
+   "fa": "تکرار کن"
   },
   {
    "id": 4284,
@@ -229,7 +253,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 4284,
-   "en": "yoga"
+   "en": "yoga",
+   "fa": "یوگا"
   },
   {
    "id": 4373,
@@ -238,7 +263,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4373,
-   "en": "diet"
+   "en": "diet",
+   "fa": "رژیم غذایی"
   },
   {
    "id": 5045,
@@ -247,7 +273,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 5045,
-   "en": "swimming pool"
+   "en": "swimming pool",
+   "fa": "استخر شنا"
   },
   {
    "id": 7484,
@@ -256,7 +283,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 7484,
-   "en": "mat"
+   "en": "mat",
+   "fa": "تشک"
   },
   {
    "id": 10267,
@@ -265,7 +293,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 10267,
-   "en": "female trainer, coach"
+   "en": "female trainer, coach",
+   "fa": "مربی"
   },
   {
    "id": 12749,
@@ -274,7 +303,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 12749,
-   "en": "sneaker"
+   "en": "sneaker",
+   "fa": "مربیان"
   },
   {
    "id": 16262,
@@ -283,7 +313,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 16262,
-   "en": "changing room, locker room"
+   "en": "changing room, locker room",
+   "fa": "اتاق تعویض لباس"
   },
   {
    "id": 19106,
@@ -292,7 +323,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 19106,
-   "en": "sports shoe, sneaker"
+   "en": "sports shoe, sneaker",
+   "fa": "کفش ورزشی"
   },
   {
    "id": "x36",
@@ -302,7 +334,8 @@
    "level": "A2",
    "rank": 50036,
    "en": "changing room, fitting room",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "اتاق پرو، رختکن"
   },
   {
    "id": "x37",
@@ -312,7 +345,8 @@
    "level": "A2",
    "rank": 50037,
    "en": "gym",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "باشگاه بدنسازی"
   },
   {
    "id": "x41",
@@ -322,7 +356,8 @@
    "level": "A2",
    "rank": 50041,
    "en": "chest, breast",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "سینه"
   },
   {
    "id": 497,
@@ -331,7 +366,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 497,
-   "en": "strength, power, force"
+   "en": "strength, power, force",
+   "fa": "قدرت"
   },
   {
    "id": 565,
@@ -340,7 +376,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 565,
-   "en": "contribution"
+   "en": "contribution",
+   "fa": "ارسال"
   },
   {
    "id": 577,
@@ -349,7 +386,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 577,
-   "en": "movement"
+   "en": "movement",
+   "fa": "تمرین"
   },
   {
    "id": 633,
@@ -358,7 +396,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 633,
-   "en": "contract"
+   "en": "contract",
+   "fa": "قرارداد"
   },
   {
    "id": 966,
@@ -367,7 +406,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 966,
-   "en": "course"
+   "en": "course",
+   "fa": "دویدن"
   },
   {
    "id": 1257,
@@ -376,7 +416,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 1257,
-   "en": "weight"
+   "en": "weight",
+   "fa": "وزن"
   },
   {
    "id": 1824,
@@ -385,7 +426,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1824,
-   "en": "nutrition, diet"
+   "en": "nutrition, diet",
+   "fa": "تغذیه"
   },
   {
    "id": 2143,
@@ -394,7 +436,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 2143,
-   "en": "injury"
+   "en": "injury",
+   "fa": "آسیب"
   },
   {
    "id": 2586,
@@ -403,7 +446,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2586,
-   "en": "progress"
+   "en": "progress",
+   "fa": "پیشرفت"
   },
   {
    "id": 3249,
@@ -412,7 +456,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3249,
-   "en": "termination, notice"
+   "en": "termination, notice",
+   "fa": "اخراج"
   },
   {
    "id": 3300,
@@ -421,7 +466,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3300,
-   "en": "muscle"
+   "en": "muscle",
+   "fa": "عضله"
   },
   {
    "id": 3945,
@@ -430,7 +476,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 3945,
-   "en": "jersey, kit"
+   "en": "jersey, kit",
+   "fa": "پیراهن تیمی"
   },
   {
    "id": 4264,
@@ -439,7 +486,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 4264,
-   "en": "pulse"
+   "en": "pulse",
+   "fa": "نبض"
   },
   {
    "id": 5375,
@@ -448,7 +496,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 5375,
-   "en": "calorie"
+   "en": "calorie",
+   "fa": "کالری"
   },
   {
    "id": 5959,
@@ -457,7 +506,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 5959,
-   "en": "protein"
+   "en": "protein",
+   "fa": "پروتئین"
   },
   {
    "id": 6604,
@@ -466,7 +516,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 6604,
-   "en": "endurance, stamina, perseverance"
+   "en": "endurance, stamina, perseverance",
+   "fa": "استقامت"
   },
   {
    "id": 8403,
@@ -475,7 +526,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 8403,
-   "en": "breathing, respiration"
+   "en": "breathing, respiration",
+   "fa": "تنفس"
   },
   {
    "id": 16192,
@@ -484,7 +536,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 16192,
-   "en": "muscle soreness"
+   "en": "muscle soreness",
+   "fa": "عضلات دردناک"
   },
   {
    "id": 16689,
@@ -493,7 +546,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 16689,
-   "en": "treadmill"
+   "en": "treadmill",
+   "fa": "دویدن‌گردان"
   },
   {
    "id": "x38",
@@ -503,7 +557,8 @@
    "level": "B1",
    "rank": 50038,
    "en": "dumbbell",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "دمبل"
   },
   {
    "id": "x39",
@@ -513,7 +568,8 @@
    "level": "B1",
    "rank": 50039,
    "en": "locker",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "کمد (رختکن)"
   },
   {
    "id": "x40",
@@ -523,7 +579,8 @@
    "level": "B1",
    "rank": 50040,
    "en": "locker, safe-deposit box",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "صندوق امانات، کمد قفل‌دار"
   },
   {
    "id": "x42",
@@ -533,7 +590,8 @@
    "level": "B1",
    "rank": 50042,
    "en": "sweat",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "عرق"
   },
   {
    "id": "x43",
@@ -543,7 +601,8 @@
    "level": "B1",
    "rank": 50043,
    "en": "warm-up",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "گرم کردن"
   },
   {
    "id": 2892,
@@ -552,7 +611,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 2892,
-   "en": "membership"
+   "en": "membership",
+   "fa": "عضویت"
   }
  ]
 }

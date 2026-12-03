@@ -12,7 +12,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 3677,
-   "en": "juice"
+   "en": "juice",
+   "fa": "آب‌میوه"
   },
   {
    "id": 1977,
@@ -21,7 +22,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1977,
-   "en": "recipe"
+   "en": "recipe",
+   "fa": "دستور پخت"
   },
   {
    "id": 2368,
@@ -30,7 +32,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 2368,
-   "en": "medication, medicine"
+   "en": "medication, medicine",
+   "fa": "دارو"
   },
   {
    "id": 3455,
@@ -39,7 +42,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3455,
-   "en": "pharmacy"
+   "en": "pharmacy",
+   "fa": "داروخانه"
   },
   {
    "id": 3661,
@@ -48,7 +52,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3661,
-   "en": "headache"
+   "en": "headache",
+   "fa": "سردرد"
   },
   {
    "id": 4504,
@@ -57,7 +62,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4504,
-   "en": "tablet, pill"
+   "en": "tablet, pill",
+   "fa": "تبلت"
   },
   {
    "id": 4694,
@@ -66,7 +72,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4694,
-   "en": "package, pack"
+   "en": "package, pack",
+   "fa": "بسته"
   },
   {
    "id": 4716,
@@ -75,7 +82,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 4716,
-   "en": "vitamin"
+   "en": "vitamin",
+   "fa": "ویتامین"
   },
   {
    "id": 5160,
@@ -84,7 +92,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 5160,
-   "en": "pharmacist (male)"
+   "en": "pharmacist (male)",
+   "fa": "داروساز"
   },
   {
    "id": 6096,
@@ -93,7 +102,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 6096,
-   "en": "cream"
+   "en": "cream",
+   "fa": "خامه"
   },
   {
    "id": 6403,
@@ -102,7 +112,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 6403,
-   "en": "cold (illness)"
+   "en": "cold (illness)",
+   "fa": "سرد"
   },
   {
    "id": 9109,
@@ -111,7 +122,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 9109,
-   "en": "allergy"
+   "en": "allergy",
+   "fa": "آلرژی"
   },
   {
    "id": 10745,
@@ -120,7 +132,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 10745,
-   "en": "thermometer"
+   "en": "thermometer",
+   "fa": "دماسنج"
   },
   {
    "id": 19853,
@@ -129,7 +142,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 19853,
-   "en": "sore throat"
+   "en": "sore throat",
+   "fa": "گلو درد"
   },
   {
    "id": "x48",
@@ -139,7 +153,8 @@
    "level": "A2",
    "rank": 50048,
    "en": "cough syrup",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "شربت سرفه"
   },
   {
    "id": "x49",
@@ -149,7 +164,8 @@
    "level": "A2",
    "rank": 50049,
    "en": "nasal spray",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "اسپری بینی"
   },
   {
    "id": "x51",
@@ -159,7 +175,8 @@
    "level": "A2",
    "rank": 50051,
    "en": "pharmacist (female)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "داروساز (زن)"
   },
   {
    "id": 916,
@@ -168,7 +185,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 916,
-   "en": "effect, impact"
+   "en": "effect, impact",
+   "fa": "اثر"
   },
   {
    "id": 1962,
@@ -177,7 +195,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1962,
-   "en": "consultation, advice"
+   "en": "consultation, advice",
+   "fa": "مشاوره"
   },
   {
    "id": 2913,
@@ -186,7 +205,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2913,
-   "en": "drop"
+   "en": "drop",
+   "fa": "قطره ها"
   },
   {
    "id": 4375,
@@ -195,7 +215,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 4375,
-   "en": "dose"
+   "en": "dose",
+   "fa": "دُز"
   },
   {
    "id": 4618,
@@ -204,7 +225,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 4618,
-   "en": "side effect"
+   "en": "side effect",
+   "fa": "عوارض جانبی"
   },
   {
    "id": 5838,
@@ -213,7 +235,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 5838,
-   "en": "plaster, bandage (medical), pavement, cobblestone (street)"
+   "en": "plaster, bandage (medical), pavement, cobblestone (street)",
+   "fa": "گچ"
   },
   {
    "id": 7608,
@@ -222,7 +245,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 7608,
-   "en": "capsule, pod"
+   "en": "capsule, pod",
+   "fa": "کپسول"
   },
   {
    "id": 9352,
@@ -231,7 +255,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 9352,
-   "en": "painkiller, analgesic"
+   "en": "painkiller, analgesic",
+   "fa": "مسکن‌ها"
   },
   {
    "id": 10714,
@@ -240,7 +265,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 10714,
-   "en": "ointment, salve"
+   "en": "ointment, salve",
+   "fa": "مَرهَم"
   },
   {
    "id": 11637,
@@ -249,7 +275,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 11637,
-   "en": "spray"
+   "en": "spray",
+   "fa": "پاشش"
   },
   {
    "id": 14687,
@@ -258,7 +285,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 14687,
-   "en": "emergency service"
+   "en": "emergency service",
+   "fa": "خدمات اضطراری"
   },
   {
    "id": "x50",
@@ -268,7 +296,8 @@
    "level": "B1",
    "rank": 50050,
    "en": "fever thermometer",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "دماسنج تب"
   },
   {
    "id": "x52",
@@ -278,7 +307,8 @@
    "level": "B1",
    "rank": 50052,
    "en": "bandage",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "باند زخم"
   },
   {
    "id": "x53",
@@ -288,7 +318,8 @@
    "level": "B1",
    "rank": 50053,
    "en": "package insert, leaflet",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "بروشور دارو"
   },
   {
    "id": "x54",
@@ -298,7 +329,8 @@
    "level": "B1",
    "rank": 50054,
    "en": "co-payment",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "سهم پرداختی بیمار"
   },
   {
    "id": 2191,
@@ -307,7 +339,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 2191,
-   "en": "income, revenue, taking in"
+   "en": "income, revenue, taking in",
+   "fa": "ورودی"
   },
   {
    "id": 6175,
@@ -316,7 +349,8 @@
    "gender": "ne",
    "level": "B2",
    "rank": 6175,
-   "en": "medicine"
+   "en": "medicine",
+   "fa": "داروها"
   }
  ]
 }

@@ -12,7 +12,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 921,
-   "en": "letter"
+   "en": "letter",
+   "fa": "نامه"
   },
   {
    "id": 1278,
@@ -21,7 +22,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1278,
-   "en": "address"
+   "en": "address",
+   "fa": "آدرس"
   },
   {
    "id": 14308,
@@ -30,7 +32,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 14308,
-   "en": "language course"
+   "en": "language course",
+   "fa": "دوره زبان"
   },
   {
    "id": "x5",
@@ -40,7 +43,8 @@
    "level": "A1",
    "rank": 50005,
    "en": "passport",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "پاسپورت"
   },
   {
    "id": "x7",
@@ -50,7 +54,8 @@
    "level": "A1",
    "rank": 50007,
    "en": "form (document)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "فرم"
   },
   {
    "id": 1195,
@@ -59,7 +64,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1195,
-   "en": "appointment, deadline"
+   "en": "appointment, deadline",
+   "fa": "تاریخ"
   },
   {
    "id": 2022,
@@ -68,7 +74,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 2022,
-   "en": "town hall"
+   "en": "town hall",
+   "fa": "جلسه عمومی"
   },
   {
    "id": 2672,
@@ -77,7 +84,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2672,
-   "en": "registration"
+   "en": "registration",
+   "fa": "ثبت‌نام"
   },
   {
    "id": 3418,
@@ -86,7 +94,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3418,
-   "en": "copy"
+   "en": "copy",
+   "fa": "کپی"
   },
   {
    "id": 4028,
@@ -95,7 +104,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4028,
-   "en": "ID card, identification"
+   "en": "ID card, identification",
+   "fa": "کارت شناسایی"
   },
   {
    "id": 4956,
@@ -104,7 +114,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4956,
-   "en": "switch, counter (e.g., at a bank)"
+   "en": "switch, counter (e.g., at a bank)",
+   "fa": "سوئیچ"
   },
   {
    "id": 10080,
@@ -113,7 +124,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 10080,
-   "en": "identity card"
+   "en": "identity card",
+   "fa": "کارت شناسایی"
   },
   {
    "id": "x6",
@@ -123,7 +135,8 @@
    "level": "A2",
    "rank": 50006,
    "en": "passport",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "گذرنامه"
   },
   {
    "id": "x68",
@@ -133,7 +146,8 @@
    "level": "A2",
    "rank": 50068,
    "en": "document",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "سند، مدرک"
   },
   {
    "id": "x69",
@@ -143,7 +157,8 @@
    "level": "A2",
    "rank": 50069,
    "en": "citizens' office",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "اداره ثبت احوال (شهرداری)"
   },
   {
    "id": "x77",
@@ -153,7 +168,8 @@
    "level": "A2",
    "rank": 50077,
    "en": "integration course",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "دوره ادغام"
   },
   {
    "id": "x78",
@@ -163,7 +179,8 @@
    "level": "A2",
    "rank": 50078,
    "en": "queue number",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "شماره نوبت"
   },
   {
    "id": 692,
@@ -172,7 +189,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 692,
-   "en": "office"
+   "en": "office",
+   "fa": "دفتر"
   },
   {
    "id": 1128,
@@ -181,7 +199,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 1128,
-   "en": "application, request"
+   "en": "application, request",
+   "fa": "حرکت"
   },
   {
    "id": 1145,
@@ -190,7 +209,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1145,
-   "en": "tax"
+   "en": "tax",
+   "fa": "مالیات"
   },
   {
    "id": 1620,
@@ -199,7 +219,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 1620,
-   "en": "information"
+   "en": "information",
+   "fa": "اطلاعیه"
   },
   {
    "id": 1900,
@@ -208,7 +229,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1900,
-   "en": "pension"
+   "en": "pension",
+   "fa": "حقوق بازنشستگی"
   },
   {
    "id": 1907,
@@ -217,7 +239,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1907,
-   "en": "insurance"
+   "en": "insurance",
+   "fa": "بیمه"
   },
   {
    "id": 2442,
@@ -226,7 +249,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 2442,
-   "en": "fee"
+   "en": "fee",
+   "fa": "هزینه"
   },
   {
    "id": 3045,
@@ -235,7 +259,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3045,
-   "en": "permission"
+   "en": "permission",
+   "fa": "اجازه"
   },
   {
    "id": 3804,
@@ -244,7 +269,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3804,
-   "en": "signature"
+   "en": "signature",
+   "fa": "امضا"
   },
   {
    "id": 4671,
@@ -253,7 +279,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 4671,
-   "en": "tax office"
+   "en": "tax office",
+   "fa": "اداره مالیات"
   },
   {
    "id": 5773,
@@ -262,7 +289,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 5773,
-   "en": "visa"
+   "en": "visa",
+   "fa": "ویزا"
   },
   {
    "id": 5932,
@@ -271,7 +299,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 5932,
-   "en": "job center"
+   "en": "job center",
+   "fa": "مرکز کاریابی"
   },
   {
    "id": 7419,
@@ -280,7 +309,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 7419,
-   "en": "certificate"
+   "en": "certificate",
+   "fa": "گواهی‌نامه"
   },
   {
    "id": 7851,
@@ -289,7 +319,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 7851,
-   "en": "child benefit, child allowance"
+   "en": "child benefit, child allowance",
+   "fa": "کمک‌هزینه کودک"
   },
   {
    "id": 8466,
@@ -298,7 +329,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 8466,
-   "en": "clerk, administrator, case worker"
+   "en": "clerk, administrator, case worker",
+   "fa": "فروشنده"
   },
   {
    "id": 11325,
@@ -307,7 +339,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 11325,
-   "en": "employment office"
+   "en": "employment office",
+   "fa": "مرکز کاریابی"
   },
   {
    "id": 11477,
@@ -316,7 +349,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 11477,
-   "en": "registry office, civil registry"
+   "en": "registry office, civil registry",
+   "fa": "اداره ثبت احوال"
   },
   {
    "id": 11532,
@@ -325,7 +359,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 11532,
-   "en": "certificate"
+   "en": "certificate",
+   "fa": "گواهی‌نامه"
   },
   {
    "id": 15267,
@@ -334,7 +369,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 15267,
-   "en": "birth certificate"
+   "en": "birth certificate",
+   "fa": "گواهی تولد"
   },
   {
    "id": 17349,
@@ -343,7 +379,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 17349,
-   "en": "immigration office, foreigners' authority"
+   "en": "immigration office, foreigners' authority",
+   "fa": "اداره مهاجرت"
   },
   {
    "id": "x67",
@@ -353,7 +390,8 @@
    "level": "B1",
    "rank": 50067,
    "en": "document (papers)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "مدرک، مدارک"
   },
   {
    "id": "x70",
@@ -363,7 +401,8 @@
    "level": "B1",
    "rank": 50070,
    "en": "deregistration (of address)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "لغو ثبت نشانی"
   },
   {
    "id": "x71",
@@ -373,7 +412,8 @@
    "level": "B1",
    "rank": 50071,
    "en": "certificate of registration",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "گواهی ثبت نشانی"
   },
   {
    "id": "x72",
@@ -383,7 +423,8 @@
    "level": "B1",
    "rank": 50072,
    "en": "residence permit",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "اجازه اقامت"
   },
   {
    "id": "x73",
@@ -393,7 +434,8 @@
    "level": "B1",
    "rank": 50073,
    "en": "certificate (official)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "سند رسمی"
   },
   {
    "id": "x74",
@@ -403,7 +445,8 @@
    "level": "B1",
    "rank": 50074,
    "en": "tax number",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "شماره مالیاتی"
   },
   {
    "id": "x76",
@@ -413,7 +456,8 @@
    "level": "B1",
    "rank": 50076,
    "en": "clerk, case worker (female)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "کارمند پرونده (زن)"
   },
   {
    "id": 1151,
@@ -422,7 +466,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 1151,
-   "en": "authority"
+   "en": "authority",
+   "fa": "مرجعیت"
   },
   {
    "id": 2267,
@@ -431,7 +476,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 2267,
-   "en": "contradiction, objection"
+   "en": "contradiction, objection",
+   "fa": "اعتراض"
   },
   {
    "id": 2443,
@@ -440,7 +486,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 2443,
-   "en": "permission"
+   "en": "permission",
+   "fa": "تأیید"
   },
   {
    "id": 3119,
@@ -449,7 +496,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 3119,
-   "en": "proof, evidence, verification"
+   "en": "proof, evidence, verification",
+   "fa": "دلیل، مدرک"
   },
   {
    "id": 3169,
@@ -458,7 +506,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 3169,
-   "en": "deadline, period"
+   "en": "deadline, period",
+   "fa": "مهلت"
   },
   {
    "id": 4807,
@@ -467,7 +516,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 4807,
-   "en": "residence"
+   "en": "residence",
+   "fa": "محل اقامت"
   },
   {
    "id": 6658,
@@ -476,7 +526,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 6658,
-   "en": "nationality, citizenship"
+   "en": "nationality, citizenship",
+   "fa": "تابعیت"
   },
   {
    "id": 15670,
@@ -485,7 +536,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 15670,
-   "en": "Naturalization, citizenship"
+   "en": "Naturalization, citizenship",
+   "fa": "تطبیق فرهنگی"
   },
   {
    "id": 20076,
@@ -494,7 +546,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 20076,
-   "en": "residence permit"
+   "en": "residence permit",
+   "fa": "مجوز اقامت"
   },
   {
    "id": "x75",
@@ -504,7 +557,8 @@
    "level": "B2",
    "rank": 50075,
    "en": "tax ID number",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "شناسه مالیاتی"
   }
  ]
 }

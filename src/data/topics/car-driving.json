@@ -13,7 +13,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 148,
-   "en": "police"
+   "en": "police",
+   "fa": "پلیس"
   },
   {
    "id": 190,
@@ -22,7 +23,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 190,
-   "en": "car"
+   "en": "car",
+   "fa": "ماشین"
   },
   {
    "id": 461,
@@ -31,7 +33,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 461,
-   "en": "light"
+   "en": "light",
+   "fa": "سبک"
   },
   {
    "id": 983,
@@ -40,7 +43,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 983,
-   "en": "driver"
+   "en": "driver",
+   "fa": "راننده"
   },
   {
    "id": 3837,
@@ -49,7 +53,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3837,
-   "en": "bus stop"
+   "en": "bus stop",
+   "fa": "ایستگاه اتوبوس"
   },
   {
    "id": 3960,
@@ -58,7 +63,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3960,
-   "en": "traffic light"
+   "en": "traffic light",
+   "fa": "چراغ‌های راهنمایی"
   },
   {
    "id": 15782,
@@ -67,7 +73,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 15782,
-   "en": "school bus"
+   "en": "school bus",
+   "fa": "اتوبوس مدرسه"
   },
   {
    "id": "x0",
@@ -77,7 +84,8 @@
    "level": "A1",
    "rank": 50000,
    "en": "street, road",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "خیابان"
   },
   {
    "id": 841,
@@ -86,7 +94,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 841,
-   "en": "traffic"
+   "en": "traffic",
+   "fa": "ترافیک"
   },
   {
    "id": 869,
@@ -95,7 +104,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 869,
-   "en": "mirror"
+   "en": "mirror",
+   "fa": "آینه"
   },
   {
    "id": 952,
@@ -104,7 +114,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 952,
-   "en": "accident"
+   "en": "accident",
+   "fa": "حادثه"
   },
   {
    "id": 1111,
@@ -113,7 +124,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1111,
-   "en": "exam"
+   "en": "exam",
+   "fa": "امتحان"
   },
   {
    "id": 1331,
@@ -122,7 +134,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1331,
-   "en": "vehicle"
+   "en": "vehicle",
+   "fa": "وسیله نقلیه"
   },
   {
    "id": 1490,
@@ -131,7 +144,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1490,
-   "en": "fire department"
+   "en": "fire department",
+   "fa": "آتش‌نشانی"
   },
   {
    "id": 1558,
@@ -140,7 +154,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1558,
-   "en": "engine, motor"
+   "en": "engine, motor",
+   "fa": "موتور"
   },
   {
    "id": 1705,
@@ -149,7 +164,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1705,
-   "en": "highway"
+   "en": "highway",
+   "fa": "بزرگراه"
   },
   {
    "id": 1770,
@@ -158,7 +174,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1770,
-   "en": "wheel"
+   "en": "wheel",
+   "fa": "چرخ"
   },
   {
    "id": 2253,
@@ -167,7 +184,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2253,
-   "en": "parking space"
+   "en": "parking space",
+   "fa": "پارکینگ"
   },
   {
    "id": 2368,
@@ -176,7 +194,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 2368,
-   "en": "medication, medicine"
+   "en": "medication, medicine",
+   "fa": "دارو"
   },
   {
    "id": 2375,
@@ -185,7 +204,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 2375,
-   "en": "sign"
+   "en": "sign",
+   "fa": "امضا"
   },
   {
    "id": 2425,
@@ -194,7 +214,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2425,
-   "en": "workshop"
+   "en": "workshop",
+   "fa": "کارگاه"
   },
   {
    "id": 2518,
@@ -203,7 +224,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2518,
-   "en": "tunnel"
+   "en": "tunnel",
+   "fa": "تونل"
   },
   {
    "id": 2532,
@@ -212,7 +234,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2532,
-   "en": "diesel (fuel)"
+   "en": "diesel (fuel)",
+   "fa": "دیزل"
   },
   {
    "id": 2691,
@@ -221,7 +244,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2691,
-   "en": "driving license"
+   "en": "driving license",
+   "fa": "گواهینامه رانندگی"
   },
   {
    "id": 2981,
@@ -230,7 +254,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 2981,
-   "en": "gasoline, petrol"
+   "en": "gasoline, petrol",
+   "fa": "بنزین"
   },
   {
    "id": 3293,
@@ -239,7 +264,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3293,
-   "en": "curve"
+   "en": "curve",
+   "fa": "منحنی"
   },
   {
    "id": 3517,
@@ -248,7 +274,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3517,
-   "en": "construction site"
+   "en": "construction site",
+   "fa": "محل ساخت‌وساز"
   },
   {
    "id": 4140,
@@ -257,7 +284,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4140,
-   "en": "traffic jam"
+   "en": "traffic jam",
+   "fa": "ترافیک سنگین"
   },
   {
    "id": 4164,
@@ -266,7 +294,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4164,
-   "en": "battery"
+   "en": "battery",
+   "fa": "باتری"
   },
   {
    "id": 4710,
@@ -275,7 +304,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4710,
-   "en": "gas station, petrol station"
+   "en": "gas station, petrol station",
+   "fa": "پمپ بنزین"
   },
   {
    "id": 5556,
@@ -284,7 +314,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5556,
-   "en": "air conditioning"
+   "en": "air conditioning",
+   "fa": "تهویه مطبوع"
   },
   {
    "id": 6527,
@@ -293,7 +324,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 6527,
-   "en": "car boot, trunk"
+   "en": "car boot, trunk",
+   "fa": "راه‌اندازی"
   },
   {
    "id": 6761,
@@ -302,7 +334,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 6761,
-   "en": "parking garage"
+   "en": "parking garage",
+   "fa": "پارکینگ چندطبقه"
   },
   {
    "id": 8840,
@@ -311,7 +344,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 8840,
-   "en": "driving school"
+   "en": "driving school",
+   "fa": "مدرسهٔ رانندگی"
   },
   {
    "id": 10080,
@@ -320,7 +354,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 10080,
-   "en": "identity card"
+   "en": "identity card",
+   "fa": "کارت شناسایی"
   },
   {
    "id": 11737,
@@ -329,7 +364,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 11737,
-   "en": "belt, strap"
+   "en": "belt, strap",
+   "fa": "قید، بند، تسمه"
   },
   {
    "id": 13212,
@@ -338,7 +374,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 13212,
-   "en": "female driver"
+   "en": "female driver",
+   "fa": "راننده زن"
   },
   {
    "id": 13528,
@@ -347,7 +384,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 13528,
-   "en": "speed limit"
+   "en": "speed limit",
+   "fa": "محدودیت سرعت"
   },
   {
    "id": 13996,
@@ -356,7 +394,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 13996,
-   "en": "turn signal"
+   "en": "turn signal",
+   "fa": "نشانه"
   },
   {
    "id": 15192,
@@ -365,7 +404,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 15192,
-   "en": "zebra crossing"
+   "en": "zebra crossing",
+   "fa": "عبورگاه عابر پیاده"
   },
   {
    "id": 15974,
@@ -374,7 +414,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 15974,
-   "en": "moped"
+   "en": "moped",
+   "fa": "موتوری کوچک"
   },
   {
    "id": 16623,
@@ -383,7 +424,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 16623,
-   "en": "driving instructor"
+   "en": "driving instructor",
+   "fa": "مربی رانندگی"
   },
   {
    "id": 17826,
@@ -392,7 +434,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 17826,
-   "en": "traffic sign"
+   "en": "traffic sign",
+   "fa": "تابلوهای راهنمایی و رانندگی"
   },
   {
    "id": 18162,
@@ -401,7 +444,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 18162,
-   "en": "accelerator pedal"
+   "en": "accelerator pedal",
+   "fa": "پدال گاز"
   },
   {
    "id": "x84",
@@ -411,7 +455,8 @@
    "level": "A2",
    "rank": 50084,
    "en": "car; train carriage",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "ماشین؛ واگن"
   },
   {
    "id": "x92",
@@ -421,7 +466,8 @@
    "level": "A2",
    "rank": 50092,
    "en": "tyre",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "لاستیک"
   },
   {
    "id": "x94",
@@ -431,7 +477,8 @@
    "level": "A2",
    "rank": 50094,
    "en": "pedestrian",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "عابر پیاده"
   },
   {
    "id": 766,
@@ -440,7 +487,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 766,
-   "en": "state, condition"
+   "en": "state, condition",
+   "fa": "وضعیت"
   },
   {
    "id": 1071,
@@ -449,7 +497,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1071,
-   "en": "attention"
+   "en": "attention",
+   "fa": "توجه"
   },
   {
    "id": 1125,
@@ -458,7 +507,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 1125,
-   "en": "distance, gap"
+   "en": "distance, gap",
+   "fa": "فاصله"
   },
   {
    "id": 1249,
@@ -467,7 +517,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 1249,
-   "en": "follower, supporter, trailer"
+   "en": "follower, supporter, trailer",
+   "fa": "تریلر"
   },
   {
    "id": 1377,
@@ -476,7 +527,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1377,
-   "en": "trace"
+   "en": "trace",
+   "fa": "مسیر"
   },
   {
    "id": 1432,
@@ -485,7 +537,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1432,
-   "en": "punishment, penalty"
+   "en": "punishment, penalty",
+   "fa": "جریمه"
   },
   {
    "id": 1528,
@@ -494,7 +547,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1528,
-   "en": "speed"
+   "en": "speed",
+   "fa": "سرعت"
   },
   {
    "id": 1907,
@@ -503,7 +557,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1907,
-   "en": "insurance"
+   "en": "insurance",
+   "fa": "بیمه"
   },
   {
    "id": 2367,
@@ -512,7 +567,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2367,
-   "en": "lack, shortage"
+   "en": "lack, shortage",
+   "fa": "کمبود"
   },
   {
    "id": 2707,
@@ -521,7 +577,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2707,
-   "en": "cyclist"
+   "en": "cyclist",
+   "fa": "دوچرخه‌سواران"
   },
   {
    "id": 2745,
@@ -530,7 +587,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 2745,
-   "en": "concentration"
+   "en": "concentration",
+   "fa": "تمرکز"
   },
   {
    "id": 3062,
@@ -539,7 +597,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3062,
-   "en": "fog, mist"
+   "en": "fog, mist",
+   "fa": "مه"
   },
   {
    "id": 3162,
@@ -548,7 +607,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3162,
-   "en": "darkness"
+   "en": "darkness",
+   "fa": "تاریکی"
   },
   {
    "id": 3518,
@@ -557,7 +617,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3518,
-   "en": "lighting, illumination"
+   "en": "lighting, illumination",
+   "fa": "نورپردازی"
   },
   {
    "id": 3788,
@@ -566,7 +627,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3788,
-   "en": "intersection"
+   "en": "intersection",
+   "fa": "اتصال، محل اتصال، محل پیوستن، محل تلاقی، محل تقاطع"
   },
   {
    "id": 4878,
@@ -575,7 +637,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 4878,
-   "en": "repair"
+   "en": "repair",
+   "fa": "تعمیر"
   },
   {
    "id": 5656,
@@ -584,7 +647,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 5656,
-   "en": "emergency call"
+   "en": "emergency call",
+   "fa": "تماس اضطراری"
   },
   {
    "id": 5987,
@@ -593,7 +657,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 5987,
-   "en": "distraction, diversion"
+   "en": "distraction, diversion",
+   "fa": "حواس‌پرتی"
   },
   {
    "id": 6299,
@@ -602,7 +667,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 6299,
-   "en": "brake"
+   "en": "brake",
+   "fa": "ترمز"
   },
   {
    "id": 6583,
@@ -611,7 +677,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 6583,
-   "en": "maintenance"
+   "en": "maintenance",
+   "fa": "نگهداری"
   },
   {
    "id": 6947,
@@ -620,7 +687,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 6947,
-   "en": "tiredness, fatigue"
+   "en": "tiredness, fatigue",
+   "fa": "خستگی"
   },
   {
    "id": 7381,
@@ -629,7 +697,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 7381,
-   "en": "headlight, spotlight"
+   "en": "headlight, spotlight",
+   "fa": "پرتو نور"
   },
   {
    "id": 7615,
@@ -638,7 +707,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 7615,
-   "en": "steering wheel"
+   "en": "steering wheel",
+   "fa": "فرمان"
   },
   {
    "id": 7906,
@@ -647,7 +717,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 7906,
-   "en": "motorhome"
+   "en": "motorhome",
+   "fa": "کاروان مسافرتی"
   },
   {
    "id": 7926,
@@ -656,7 +727,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 7926,
-   "en": "twilight, dusk"
+   "en": "twilight, dusk",
+   "fa": "مغرب، شامگاه، غروب آفتاب"
   },
   {
    "id": 7955,
@@ -665,7 +737,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 7955,
-   "en": "inspection"
+   "en": "inspection",
+   "fa": "بازرسی"
   },
   {
    "id": 8131,
@@ -674,7 +747,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 8131,
-   "en": "road user, participant in traffic"
+   "en": "road user, participant in traffic",
+   "fa": "کاربران جاده"
   },
   {
    "id": 9387,
@@ -683,7 +757,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 9387,
-   "en": "right of way"
+   "en": "right of way",
+   "fa": "حق عبور"
   },
   {
    "id": 9500,
@@ -692,7 +767,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 9500,
-   "en": "dead end"
+   "en": "dead end",
+   "fa": "بن‌بست"
   },
   {
    "id": 10212,
@@ -701,7 +777,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 10212,
-   "en": "roundabout"
+   "en": "roundabout",
+   "fa": "گردان"
   },
   {
    "id": 10534,
@@ -710,7 +787,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 10534,
-   "en": "car bonnet, hood (of a car)"
+   "en": "car bonnet, hood (of a car)",
+   "fa": "کاپوت"
   },
   {
    "id": 10677,
@@ -719,7 +797,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 10677,
-   "en": "fuel"
+   "en": "fuel",
+   "fa": "سوخت"
   },
   {
    "id": 11225,
@@ -728,7 +807,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 11225,
-   "en": "air pressure"
+   "en": "air pressure",
+   "fa": "فشار هوا"
   },
   {
    "id": 11532,
@@ -737,7 +817,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 11532,
-   "en": "certificate"
+   "en": "certificate",
+   "fa": "گواهی‌نامه"
   },
   {
    "id": 11718,
@@ -746,7 +827,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 11718,
-   "en": "driving license, driver's permit"
+   "en": "driving license, driver's permit",
+   "fa": "گواهینامه رانندگی"
   },
   {
    "id": 12333,
@@ -755,7 +837,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 12333,
-   "en": "probation period"
+   "en": "probation period",
+   "fa": "دورهٔ آزمایشی"
   },
   {
    "id": 13144,
@@ -764,7 +847,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 13144,
-   "en": "windshield"
+   "en": "windshield",
+   "fa": "شیشه جلو"
   },
   {
    "id": 13216,
@@ -773,7 +857,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 13216,
-   "en": "fire extinguisher"
+   "en": "fire extinguisher",
+   "fa": "آتش‌نشان"
   },
   {
    "id": 13434,
@@ -782,7 +867,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 13434,
-   "en": "oncoming traffic"
+   "en": "oncoming traffic",
+   "fa": "ترافیک روبه‌رو"
   },
   {
    "id": 14134,
@@ -791,7 +877,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 14134,
-   "en": "accident site"
+   "en": "accident site",
+   "fa": "صحنهٔ تصادف"
   },
   {
    "id": 14499,
@@ -800,7 +887,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 14499,
-   "en": "parking ticket"
+   "en": "parking ticket",
+   "fa": "جریمه رانندگی"
   },
   {
    "id": 14631,
@@ -809,7 +897,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 14631,
-   "en": "total weight"
+   "en": "total weight",
+   "fa": "وزن کل"
   },
   {
    "id": 14892,
@@ -818,7 +907,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 14892,
-   "en": "bus"
+   "en": "bus",
+   "fa": "اتوبوس"
   },
   {
    "id": 14974,
@@ -827,7 +917,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 14974,
-   "en": "winter tires"
+   "en": "winter tires",
+   "fa": "لاستیک‌های زمستانی"
   },
   {
    "id": 15321,
@@ -836,7 +927,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 15321,
-   "en": "emergency brake"
+   "en": "emergency brake",
+   "fa": "ترمز دستی اضطراری"
   },
   {
    "id": 15567,
@@ -845,7 +937,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 15567,
-   "en": "rearview mirror"
+   "en": "rearview mirror",
+   "fa": "آینه عقب"
   },
   {
    "id": 15652,
@@ -854,7 +947,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 15652,
-   "en": "railway crossing, level crossing"
+   "en": "railway crossing, level crossing",
+   "fa": "عبورگاه سطحی"
   },
   {
    "id": 15661,
@@ -863,7 +957,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 15661,
-   "en": "rush hour traffic"
+   "en": "rush hour traffic",
+   "fa": "ساعت شلوغی"
   },
   {
    "id": 15712,
@@ -872,7 +967,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 15712,
-   "en": "horn (vehicle)"
+   "en": "horn (vehicle)",
+   "fa": "شاخ"
   },
   {
    "id": 15769,
@@ -881,7 +977,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 15769,
-   "en": "rest stop, service area"
+   "en": "rest stop, service area",
+   "fa": "ایستگاه خدمات بزرگراه"
   },
   {
    "id": 17065,
@@ -890,7 +987,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 17065,
-   "en": "airbag"
+   "en": "airbag",
+   "fa": "کیسه هوا"
   },
   {
    "id": 17162,
@@ -899,7 +997,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 17162,
-   "en": "handbrake"
+   "en": "handbrake",
+   "fa": "دسته ترمز دستی"
   },
   {
    "id": 17529,
@@ -908,7 +1007,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 17529,
-   "en": "windshield wiper"
+   "en": "windshield wiper",
+   "fa": "برف‌پاک‌کن‌های شیشه جلو"
   },
   {
    "id": 18358,
@@ -917,7 +1017,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 18358,
-   "en": "dashboard"
+   "en": "dashboard",
+   "fa": "داشبورد"
   },
   {
    "id": 19085,
@@ -926,7 +1027,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 19085,
-   "en": "emergency lane (for emergency vehicles)"
+   "en": "emergency lane (for emergency vehicles)",
+   "fa": "مسیر اضطراری"
   },
   {
    "id": 19327,
@@ -935,7 +1037,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 19327,
-   "en": "noise nuisance"
+   "en": "noise nuisance",
+   "fa": "آلودگی صوتی"
   },
   {
    "id": 19530,
@@ -944,7 +1047,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 19530,
-   "en": "electric vehicle"
+   "en": "electric vehicle",
+   "fa": "خودروی برقی"
   },
   {
    "id": 19676,
@@ -953,7 +1057,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 19676,
-   "en": "safety distance"
+   "en": "safety distance",
+   "fa": "فاصلهٔ ایمن"
   },
   {
    "id": "x93",
@@ -963,7 +1068,8 @@
    "level": "B1",
    "rank": 50093,
    "en": "fine (penalty)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "جریمه"
   },
   {
    "id": 1695,
@@ -972,7 +1078,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 1695,
-   "en": "prerequisite"
+   "en": "prerequisite",
+   "fa": "نیازمندی"
   },
   {
    "id": 6613,
@@ -981,7 +1088,8 @@
    "gender": "ne",
    "level": "B2",
    "rank": 6613,
-   "en": "agreement, consent"
+   "en": "agreement, consent",
+   "fa": "رضایت"
   },
   {
    "id": 7104,
@@ -990,7 +1098,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 7104,
-   "en": "acceleration"
+   "en": "acceleration",
+   "fa": "شتاب"
   },
   {
    "id": 8575,
@@ -999,7 +1108,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 8575,
-   "en": "maximum speed"
+   "en": "maximum speed",
+   "fa": "حداکثر سرعت"
   },
   {
    "id": 8833,
@@ -1008,7 +1118,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 8833,
-   "en": "junction, confluence, mouth (of a river)"
+   "en": "junction, confluence, mouth (of a river)",
+   "fa": "اتصال، محل اتصال، محل پیوستن، محل تلاقی، محل تقاطع"
   },
   {
    "id": 10255,
@@ -1017,7 +1128,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 10255,
-   "en": "visibility range, line of sight"
+   "en": "visibility range, line of sight",
+   "fa": "دید"
   },
   {
    "id": 11461,
@@ -1026,7 +1138,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 11461,
-   "en": "pollutant"
+   "en": "pollutant",
+   "fa": "آلاینده"
   },
   {
    "id": 11594,
@@ -1035,7 +1148,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 11594,
-   "en": "clutch (vehicle), coupling"
+   "en": "clutch (vehicle), coupling",
+   "fa": "کلاچ"
   },
   {
    "id": 14388,
@@ -1044,7 +1158,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 14388,
-   "en": "drug consumption"
+   "en": "drug consumption",
+   "fa": "مصرف مواد مخدر"
   },
   {
    "id": 15302,
@@ -1053,7 +1168,8 @@
    "gender": "ne",
    "level": "B2",
    "rank": 15302,
-   "en": "motor vehicle"
+   "en": "motor vehicle",
+   "fa": "وسایل نقلیه موتوری"
   },
   {
    "id": 17516,
@@ -1062,7 +1178,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 17516,
-   "en": "reaction time"
+   "en": "reaction time",
+   "fa": "زمان پاسخ‌گویی"
   },
   {
    "id": 18320,
@@ -1071,7 +1188,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 18320,
-   "en": "emergency stop"
+   "en": "emergency stop",
+   "fa": "ایست اضطراری"
   },
   {
    "id": 19348,
@@ -1080,7 +1198,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 19348,
-   "en": "payload"
+   "en": "payload",
+   "fa": "بار مفید"
   },
   {
    "id": 19771,
@@ -1089,7 +1208,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 19771,
-   "en": "alcohol content"
+   "en": "alcohol content",
+   "fa": "محتوای الکل"
   },
   {
    "id": 12113,
@@ -1098,7 +1218,8 @@
    "gender": "m",
    "level": "C1",
    "rank": 12113,
-   "en": "catalyst"
+   "en": "catalyst",
+   "fa": "کاتالیزور"
   },
   {
    "id": 14626,
@@ -1107,7 +1228,8 @@
    "gender": "m",
    "level": "C1",
    "rank": 14626,
-   "en": "scope"
+   "en": "scope",
+   "fa": "دامنه"
   },
   {
    "id": 16953,
@@ -1116,7 +1238,8 @@
    "gender": "f",
    "level": "C1",
    "rank": 16953,
-   "en": "administrative offense, minor infraction"
+   "en": "administrative offense, minor infraction",
+   "fa": "جرم اداری"
   }
  ]
 }

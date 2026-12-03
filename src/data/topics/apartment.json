@@ -13,7 +13,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 358,
-   "en": "apartment"
+   "en": "apartment",
+   "fa": "صاف"
   },
   {
    "id": 368,
@@ -22,7 +23,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 368,
-   "en": "bath, bathroom"
+   "en": "bath, bathroom",
+   "fa": "حمام"
   },
   {
    "id": 501,
@@ -31,7 +33,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 501,
-   "en": "room"
+   "en": "room",
+   "fa": "اتاق"
   },
   {
    "id": 528,
@@ -40,7 +43,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 528,
-   "en": "bed"
+   "en": "bed",
+   "fa": "تختخواب"
   },
   {
    "id": 591,
@@ -49,7 +53,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 591,
-   "en": "door"
+   "en": "door",
+   "fa": "در"
   },
   {
    "id": 612,
@@ -58,7 +63,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 612,
-   "en": "window"
+   "en": "window",
+   "fa": "پنجره"
   },
   {
    "id": 687,
@@ -67,7 +73,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 687,
-   "en": "table"
+   "en": "table",
+   "fa": "جدول"
   },
   {
    "id": 885,
@@ -76,7 +83,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 885,
-   "en": "garden"
+   "en": "garden",
+   "fa": "باغ"
   },
   {
    "id": 912,
@@ -85,7 +93,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 912,
-   "en": "park"
+   "en": "park",
+   "fa": "پارک"
   },
   {
    "id": 1006,
@@ -94,7 +103,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1006,
-   "en": "train station"
+   "en": "train station",
+   "fa": "ایستگاه قطار"
   },
   {
    "id": 1015,
@@ -103,7 +113,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1015,
-   "en": "kitchen"
+   "en": "kitchen",
+   "fa": "آشپزخانه"
   },
   {
    "id": 1163,
@@ -112,7 +123,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1163,
-   "en": "neighbor"
+   "en": "neighbor",
+   "fa": "همسایه"
   },
   {
    "id": 1771,
@@ -121,7 +133,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1771,
-   "en": "key"
+   "en": "key",
+   "fa": "کلید"
   },
   {
    "id": 1967,
@@ -130,7 +143,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1967,
-   "en": "blanket"
+   "en": "blanket",
+   "fa": "پتو"
   },
   {
    "id": 2305,
@@ -139,7 +153,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2305,
-   "en": "chair"
+   "en": "chair",
+   "fa": "صندلی"
   },
   {
    "id": 2667,
@@ -148,7 +163,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2667,
-   "en": "living room"
+   "en": "living room",
+   "fa": "اتاق نشیمن"
   },
   {
    "id": 2710,
@@ -157,7 +173,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2710,
-   "en": "bedroom"
+   "en": "bedroom",
+   "fa": "اتاق خواب"
   },
   {
    "id": 2801,
@@ -166,7 +183,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2801,
-   "en": "supermarket"
+   "en": "supermarket",
+   "fa": "سوپرمارکت"
   },
   {
    "id": 2961,
@@ -175,7 +193,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2961,
-   "en": "cupboard, wardrobe"
+   "en": "cupboard, wardrobe",
+   "fa": "کمد"
   },
   {
    "id": 3020,
@@ -184,7 +203,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3020,
-   "en": "toilet, restroom"
+   "en": "toilet, restroom",
+   "fa": "توالت"
   },
   {
    "id": 3475,
@@ -193,7 +213,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3475,
-   "en": "garage"
+   "en": "garage",
+   "fa": "گараژ"
   },
   {
    "id": 3837,
@@ -202,7 +223,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3837,
-   "en": "bus stop"
+   "en": "bus stop",
+   "fa": "ایستگاه اتوبوس"
   },
   {
    "id": 3847,
@@ -211,7 +233,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3847,
-   "en": "lamp"
+   "en": "lamp",
+   "fa": "لامپ"
   },
   {
    "id": 4454,
@@ -220,7 +243,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 4454,
-   "en": "bathroom"
+   "en": "bathroom",
+   "fa": "حمام"
   },
   {
    "id": 6928,
@@ -229,7 +253,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 6928,
-   "en": "pet"
+   "en": "pet",
+   "fa": "حیوان خانگی"
   },
   {
    "id": "x59",
@@ -239,7 +264,8 @@
    "level": "A1",
    "rank": 50059,
    "en": "neighbour (female)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "همسایه (زن)"
   },
   {
    "id": 422,
@@ -248,7 +274,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 422,
-   "en": "floor, ground"
+   "en": "floor, ground",
+   "fa": "کف"
   },
   {
    "id": 869,
@@ -257,7 +284,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 869,
-   "en": "mirror"
+   "en": "mirror",
+   "fa": "آینه"
   },
   {
    "id": 1002,
@@ -266,7 +294,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1002,
-   "en": "wall"
+   "en": "wall",
+   "fa": "دیوار"
   },
   {
    "id": 1798,
@@ -275,7 +304,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1798,
-   "en": "trash"
+   "en": "trash",
+   "fa": "زباله"
   },
   {
    "id": 2016,
@@ -284,7 +314,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2016,
-   "en": "rent"
+   "en": "rent",
+   "fa": "اجاره"
   },
   {
    "id": 2060,
@@ -293,7 +324,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2060,
-   "en": "stick"
+   "en": "stick",
+   "fa": "کف"
   },
   {
    "id": 2598,
@@ -302,7 +334,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2598,
-   "en": "refrigerator"
+   "en": "refrigerator",
+   "fa": "یخچال"
   },
   {
    "id": 2672,
@@ -311,7 +344,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2672,
-   "en": "registration"
+   "en": "registration",
+   "fa": "ثبت‌نام"
   },
   {
    "id": 2676,
@@ -320,7 +354,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 2676,
-   "en": "balcony"
+   "en": "balcony",
+   "fa": "بالکن"
   },
   {
    "id": 2714,
@@ -329,7 +364,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2714,
-   "en": "stairs"
+   "en": "stairs",
+   "fa": "پله"
   },
   {
    "id": 2908,
@@ -338,7 +374,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 2908,
-   "en": "sofa"
+   "en": "sofa",
+   "fa": "مبل"
   },
   {
    "id": 3058,
@@ -347,7 +384,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3058,
-   "en": "noise"
+   "en": "noise",
+   "fa": "سر و صدا"
   },
   {
    "id": 3133,
@@ -356,7 +394,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3133,
-   "en": "carpet, rug"
+   "en": "carpet, rug",
+   "fa": "فرش"
   },
   {
    "id": 3369,
@@ -365,7 +404,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 3369,
-   "en": "furniture"
+   "en": "furniture",
+   "fa": "مبلمان"
   },
   {
    "id": 3532,
@@ -374,7 +414,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3532,
-   "en": "hallway"
+   "en": "hallway",
+   "fa": "راهرو"
   },
   {
    "id": 3717,
@@ -383,7 +424,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3717,
-   "en": "heating"
+   "en": "heating",
+   "fa": "گرمایش"
   },
   {
    "id": 4114,
@@ -392,7 +434,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 4114,
-   "en": "ground floor"
+   "en": "ground floor",
+   "fa": "طبقه همکف"
   },
   {
    "id": 4431,
@@ -401,7 +444,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4431,
-   "en": "terrace, patio"
+   "en": "terrace, patio",
+   "fa": "ایوان"
   },
   {
    "id": 4678,
@@ -410,7 +454,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4678,
-   "en": "stove"
+   "en": "stove",
+   "fa": "اجاق گاز"
   },
   {
    "id": 4792,
@@ -419,7 +464,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4792,
-   "en": "playground"
+   "en": "playground",
+   "fa": "محوطهٔ بازی"
   },
   {
    "id": 4822,
@@ -428,7 +474,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4822,
-   "en": "elevator, lift"
+   "en": "elevator, lift",
+   "fa": "بالابر"
   },
   {
    "id": 5143,
@@ -437,7 +484,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 5143,
-   "en": "curtain"
+   "en": "curtain",
+   "fa": "پرده"
   },
   {
    "id": 5179,
@@ -446,7 +494,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5179,
-   "en": "floor, story (of a building)"
+   "en": "floor, story (of a building)",
+   "fa": "کف"
   },
   {
    "id": 5620,
@@ -455,7 +504,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 5620,
-   "en": "mailbox"
+   "en": "mailbox",
+   "fa": "صندوق پستی"
   },
   {
    "id": 5627,
@@ -464,7 +514,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 5627,
-   "en": "shopping center"
+   "en": "shopping center",
+   "fa": "مرکز خرید"
   },
   {
    "id": 5680,
@@ -473,7 +524,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5680,
-   "en": "washing machine"
+   "en": "washing machine",
+   "fa": "ماشین لباسشویی"
   },
   {
    "id": 6522,
@@ -482,7 +534,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 6522,
-   "en": "caretaker, janitor"
+   "en": "caretaker, janitor",
+   "fa": "مراقب"
   },
   {
    "id": 7578,
@@ -491,7 +544,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 7578,
-   "en": "detached house"
+   "en": "detached house",
+   "fa": "خانهٔ مستقل"
   },
   {
    "id": 8198,
@@ -500,7 +554,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 8198,
-   "en": "children's room"
+   "en": "children's room",
+   "fa": "اتاق خواب کودکان"
   },
   {
    "id": 8416,
@@ -509,7 +564,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 8416,
-   "en": "attic, loft"
+   "en": "attic, loft",
+   "fa": "زیرشیروانی"
   },
   {
    "id": 8572,
@@ -518,7 +574,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 8572,
-   "en": "high-rise building, skyscraper"
+   "en": "high-rise building, skyscraper",
+   "fa": "آسمان‌خراش"
   },
   {
    "id": 8736,
@@ -527,7 +584,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 8736,
-   "en": "deposit (for bottles)"
+   "en": "deposit (for bottles)",
+   "fa": "سپرده‌گذاری"
   },
   {
    "id": 8983,
@@ -536,7 +594,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 8983,
-   "en": "holiday apartment"
+   "en": "holiday apartment",
+   "fa": "آپارتمان تعطیلات"
   },
   {
    "id": 9706,
@@ -545,7 +604,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 9706,
-   "en": "study, home office"
+   "en": "study, home office",
+   "fa": "مطالعه"
   },
   {
    "id": 10060,
@@ -554,7 +614,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 10060,
-   "en": "bell"
+   "en": "bell",
+   "fa": "زنگ در"
   },
   {
    "id": 11236,
@@ -563,7 +624,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 11236,
-   "en": "garbage can, dumpster"
+   "en": "garbage can, dumpster",
+   "fa": "دبلیو زباله"
   },
   {
    "id": 11984,
@@ -572,7 +634,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 11984,
-   "en": "dishwasher"
+   "en": "dishwasher",
+   "fa": "ماشین ظرفشویی"
   },
   {
    "id": 13923,
@@ -581,7 +644,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 13923,
-   "en": "wallpaper"
+   "en": "wallpaper",
+   "fa": "پس‌زمینه"
   },
   {
    "id": 15155,
@@ -590,7 +654,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 15155,
-   "en": "electricity costs"
+   "en": "electricity costs",
+   "fa": "هزینه‌های برق"
   },
   {
    "id": 15576,
@@ -599,7 +664,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 15576,
-   "en": "way to school"
+   "en": "way to school",
+   "fa": "سفر به مدرسه"
   },
   {
    "id": 18460,
@@ -608,7 +674,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 18460,
-   "en": "internet connection"
+   "en": "internet connection",
+   "fa": "اتصال اینترنت"
   },
   {
    "id": 19654,
@@ -617,7 +684,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 19654,
-   "en": "terraced house"
+   "en": "terraced house",
+   "fa": "خانهٔ ویلایی"
   },
   {
    "id": "x60",
@@ -627,7 +695,8 @@
    "level": "A2",
    "rank": 50060,
    "en": "basement, cellar",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "زیرزمین"
   },
   {
    "id": "x61",
@@ -637,7 +706,8 @@
    "level": "A2",
    "rank": 50061,
    "en": "ad, listing",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "آگهی"
   },
   {
    "id": 288,
@@ -646,7 +716,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 288,
-   "en": "situation"
+   "en": "situation",
+   "fa": "مکان"
   },
   {
    "id": 401,
@@ -655,7 +726,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 401,
-   "en": "community, municipality"
+   "en": "community, municipality",
+   "fa": "پاریش"
   },
   {
    "id": 742,
@@ -664,7 +736,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 742,
-   "en": "damage"
+   "en": "damage",
+   "fa": "آسیب"
   },
   {
    "id": 766,
@@ -673,7 +746,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 766,
-   "en": "state, condition"
+   "en": "state, condition",
+   "fa": "وضعیت"
   },
   {
    "id": 950,
@@ -682,7 +756,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 950,
-   "en": "current, electricity, river"
+   "en": "current, electricity, river",
+   "fa": "برق"
   },
   {
    "id": 959,
@@ -691,7 +766,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 959,
-   "en": "peace"
+   "en": "peace",
+   "fa": "صلح"
   },
   {
    "id": 1125,
@@ -700,7 +776,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 1125,
-   "en": "distance, gap"
+   "en": "distance, gap",
+   "fa": "فاصله"
   },
   {
    "id": 1170,
@@ -709,7 +786,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 1170,
-   "en": "standard"
+   "en": "standard",
+   "fa": "استاندارد"
   },
   {
    "id": 1204,
@@ -718,7 +796,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1204,
-   "en": "facility, institution, furnishing"
+   "en": "facility, institution, furnishing",
+   "fa": "مبلمان"
   },
   {
    "id": 1262,
@@ -727,7 +806,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 1262,
-   "en": "level"
+   "en": "level",
+   "fa": "سطح"
   },
   {
    "id": 1415,
@@ -736,7 +816,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 1415,
-   "en": "lawyer"
+   "en": "lawyer",
+   "fa": "وکیل"
   },
   {
    "id": 1916,
@@ -745,7 +826,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1916,
-   "en": "view, prospect"
+   "en": "view, prospect",
+   "fa": "مشاهده"
   },
   {
    "id": 2002,
@@ -754,7 +836,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2002,
-   "en": "use, usage"
+   "en": "use, usage",
+   "fa": "مصرف"
   },
   {
    "id": 2367,
@@ -763,7 +846,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2367,
-   "en": "lack, shortage"
+   "en": "lack, shortage",
+   "fa": "کمبود"
   },
   {
    "id": 2519,
@@ -772,7 +856,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 2519,
-   "en": "extension, prolongation, overtime"
+   "en": "extension, prolongation, overtime",
+   "fa": "تلفن داخلی"
   },
   {
    "id": 2609,
@@ -781,7 +866,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2609,
-   "en": "move (relocation)"
+   "en": "move (relocation)",
+   "fa": "خروج از منزل"
   },
   {
    "id": 2790,
@@ -790,7 +876,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2790,
-   "en": "tenant"
+   "en": "tenant",
+   "fa": "مستأجر"
   },
   {
    "id": 3007,
@@ -799,7 +886,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3007,
-   "en": "neighborhood, vicinity"
+   "en": "neighborhood, vicinity",
+   "fa": "محله"
   },
   {
    "id": 3249,
@@ -808,7 +896,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3249,
-   "en": "termination, notice"
+   "en": "termination, notice",
+   "fa": "اخراج"
   },
   {
    "id": 3382,
@@ -817,7 +906,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3382,
-   "en": "landlord"
+   "en": "landlord",
+   "fa": "مالک خانه"
   },
   {
    "id": 3527,
@@ -826,7 +916,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3527,
-   "en": "burglary"
+   "en": "burglary",
+   "fa": "سرقت با شکستن"
   },
   {
    "id": 3939,
@@ -835,7 +926,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3939,
-   "en": "storage, memory, attic"
+   "en": "storage, memory, attic",
+   "fa": "انبار"
   },
   {
    "id": 4011,
@@ -844,7 +936,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 4011,
-   "en": "living space"
+   "en": "living space",
+   "fa": "فضای زندگی"
   },
   {
    "id": 4634,
@@ -853,7 +946,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 4634,
-   "en": "settlement, housing estate"
+   "en": "settlement, housing estate",
+   "fa": "محله مسکونی"
   },
   {
    "id": 4781,
@@ -862,7 +956,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 4781,
-   "en": "quarter"
+   "en": "quarter",
+   "fa": "محله"
   },
   {
    "id": 4878,
@@ -871,7 +966,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 4878,
-   "en": "repair"
+   "en": "repair",
+   "fa": "تعمیر"
   },
   {
    "id": 5037,
@@ -880,7 +976,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 5037,
-   "en": "square meter"
+   "en": "square meter",
+   "fa": "متر مربع"
   },
   {
    "id": 5315,
@@ -889,7 +986,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 5315,
-   "en": "city administration"
+   "en": "city administration",
+   "fa": "شورای شهر"
   },
   {
    "id": 5932,
@@ -898,7 +996,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 5932,
-   "en": "job center"
+   "en": "job center",
+   "fa": "مرکز کاریابی"
   },
   {
    "id": 6297,
@@ -907,7 +1006,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 6297,
-   "en": "viewing"
+   "en": "viewing",
+   "fa": "تور"
   },
   {
    "id": 6329,
@@ -916,7 +1016,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 6329,
-   "en": "broker, agent"
+   "en": "broker, agent",
+   "fa": "آژانس املاک"
   },
   {
    "id": 6520,
@@ -925,7 +1026,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 6520,
-   "en": "floor plan, layout"
+   "en": "floor plan, layout",
+   "fa": "پلان طبقه"
   },
   {
    "id": 7266,
@@ -934,7 +1036,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 7266,
-   "en": "plaster"
+   "en": "plaster",
+   "fa": "گچ"
   },
   {
    "id": 7753,
@@ -943,7 +1046,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 7753,
-   "en": "rental agreement"
+   "en": "rental agreement",
+   "fa": "قرارداد اجاره"
   },
   {
    "id": 8226,
@@ -952,7 +1056,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 8226,
-   "en": "mold, white horse"
+   "en": "mold, white horse",
+   "fa": "قالب"
   },
   {
    "id": 8458,
@@ -961,7 +1066,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 8458,
-   "en": "parquet (floor), stalls (theatre)"
+   "en": "parquet (floor), stalls (theatre)",
+   "fa": "کفپوش پارکت"
   },
   {
    "id": 9107,
@@ -970,7 +1076,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 9107,
-   "en": "wastewater, sewage"
+   "en": "wastewater, sewage",
+   "fa": "آب‌های فاضلاب"
   },
   {
    "id": 9513,
@@ -979,7 +1086,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 9513,
-   "en": "underground car park"
+   "en": "underground car park",
+   "fa": "پارکینگ زیرزمینی"
   },
   {
    "id": 9999,
@@ -988,7 +1096,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 9999,
-   "en": "employment contract"
+   "en": "employment contract",
+   "fa": "قرارداد استخدامی"
   },
   {
    "id": 10700,
@@ -997,7 +1106,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 10700,
-   "en": "incidental expenses, utility costs"
+   "en": "incidental expenses, utility costs",
+   "fa": "هزینه‌های خدمات"
   },
   {
    "id": 11125,
@@ -1006,7 +1116,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 11125,
-   "en": "housing market"
+   "en": "housing market",
+   "fa": "بازار مسکن"
   },
   {
    "id": 11411,
@@ -1015,7 +1126,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 11411,
-   "en": "industrial area"
+   "en": "industrial area",
+   "fa": "منطقهٔ صنعتی"
   },
   {
    "id": 11419,
@@ -1024,7 +1136,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 11419,
-   "en": "purchase agreement, sales contract"
+   "en": "purchase agreement, sales contract",
+   "fa": "قرارداد فروش"
   },
   {
    "id": 12127,
@@ -1033,7 +1146,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 12127,
-   "en": "apartment building, multi-family house"
+   "en": "apartment building, multi-family house",
+   "fa": "بلوک آپارتمانی"
   },
   {
    "id": 12926,
@@ -1042,7 +1156,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 12926,
-   "en": "parking space"
+   "en": "parking space",
+   "fa": "فضای پارک"
   },
   {
    "id": 13307,
@@ -1051,7 +1166,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 13307,
-   "en": "bulky waste, refuse"
+   "en": "bulky waste, refuse",
+   "fa": "پسماند حجیم"
   },
   {
    "id": 13548,
@@ -1060,7 +1176,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 13548,
-   "en": "edge of the forest"
+   "en": "edge of the forest",
+   "fa": "لبهٔ جنگل"
   },
   {
    "id": 13694,
@@ -1069,7 +1186,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 13694,
-   "en": "garbage collection"
+   "en": "garbage collection",
+   "fa": "جمع‌آوری زباله"
   },
   {
    "id": 14273,
@@ -1078,7 +1196,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 14273,
-   "en": "night rest"
+   "en": "night rest",
+   "fa": "خوابی آرام و خوش"
   },
   {
    "id": 14305,
@@ -1087,7 +1206,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 14305,
-   "en": "social welfare office"
+   "en": "social welfare office",
+   "fa": "خدمات اجتماعی"
   },
   {
    "id": 14447,
@@ -1096,7 +1216,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 14447,
-   "en": "notice period"
+   "en": "notice period",
+   "fa": "دوره اطلاع‌رسانی"
   },
   {
    "id": 14687,
@@ -1105,7 +1226,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 14687,
-   "en": "emergency service"
+   "en": "emergency service",
+   "fa": "خدمات اضطراری"
   },
   {
    "id": 14977,
@@ -1114,7 +1236,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 14977,
-   "en": "living space, floor area"
+   "en": "living space, floor area",
+   "fa": "فضای زندگی"
   },
   {
    "id": 15131,
@@ -1123,7 +1246,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 15131,
-   "en": "broadcasting fee"
+   "en": "broadcasting fee",
+   "fa": "هزینه مجوز پخش"
   },
   {
    "id": 15506,
@@ -1132,7 +1256,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 15506,
-   "en": "heating costs"
+   "en": "heating costs",
+   "fa": "هزینه‌های گرمایش"
   },
   {
    "id": 17110,
@@ -1141,7 +1266,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 17110,
-   "en": "roof terrace"
+   "en": "roof terrace",
+   "fa": "تراس پشت‌بام"
   },
   {
    "id": 17938,
@@ -1150,7 +1276,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 17938,
-   "en": "green space"
+   "en": "green space",
+   "fa": "فضای سبز"
   },
   {
    "id": 18390,
@@ -1159,7 +1286,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 18390,
-   "en": "hallway"
+   "en": "hallway",
+   "fa": "راهرو"
   },
   {
    "id": 18449,
@@ -1168,7 +1296,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 18449,
-   "en": "cardinal direction"
+   "en": "cardinal direction",
+   "fa": "جهت اصلی"
   },
   {
    "id": 20160,
@@ -1177,7 +1306,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 20160,
-   "en": "house rules, building regulations"
+   "en": "house rules, building regulations",
+   "fa": "قوانین خانه"
   },
   {
    "id": "x55",
@@ -1187,7 +1317,8 @@
    "level": "B1",
    "rank": 50055,
    "en": "rent without utilities",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "اجاره بدون هزینه‌های جانبی"
   },
   {
    "id": "x56",
@@ -1197,7 +1328,8 @@
    "level": "B1",
    "rank": 50056,
    "en": "rent including utilities",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "اجاره با هزینه‌های جانبی"
   },
   {
    "id": "x57",
@@ -1207,7 +1339,8 @@
    "level": "B1",
    "rank": 50057,
    "en": "landlady",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "صاحبخانه (زن)"
   },
   {
    "id": "x58",
@@ -1217,7 +1350,8 @@
    "level": "B1",
    "rank": 50058,
    "en": "tenant (female)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "مستأجر (زن)"
   },
   {
    "id": 1493,
@@ -1226,7 +1360,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 1493,
-   "en": "infrastructure"
+   "en": "infrastructure",
+   "fa": "زیرساخت"
   },
   {
    "id": 1857,
@@ -1235,7 +1370,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 1857,
-   "en": "financing, funding"
+   "en": "financing, funding",
+   "fa": "تأمین مالی"
   },
   {
    "id": 2164,
@@ -1244,7 +1380,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 2164,
-   "en": "complaint, lament, lawsuit"
+   "en": "complaint, lament, lawsuit",
+   "fa": "دعاوی حقوقی"
   },
   {
    "id": 2267,
@@ -1253,7 +1390,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 2267,
-   "en": "contradiction, objection"
+   "en": "contradiction, objection",
+   "fa": "اعتراض"
   },
   {
    "id": 2315,
@@ -1262,7 +1400,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 2315,
-   "en": "interest (financial)"
+   "en": "interest (financial)",
+   "fa": "سود"
   },
   {
    "id": 3042,
@@ -1271,7 +1410,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 3042,
-   "en": "entry, moving in"
+   "en": "entry, moving in",
+   "fa": "اسکان"
   },
   {
    "id": 3434,
@@ -1280,7 +1420,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 3434,
-   "en": "renovation, refurbishment"
+   "en": "renovation, refurbishment",
+   "fa": "تعمیر و نوسازی"
   },
   {
    "id": 3634,
@@ -1289,7 +1430,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 3634,
-   "en": "excerpt, extract, moving out"
+   "en": "excerpt, extract, moving out",
+   "fa": "گزیده"
   },
   {
    "id": 4039,
@@ -1298,7 +1440,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 4039,
-   "en": "agreement, settlement"
+   "en": "agreement, settlement",
+   "fa": "توافق‌نامه"
   },
   {
    "id": 4056,
@@ -1307,7 +1450,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 4056,
-   "en": "climate protection"
+   "en": "climate protection",
+   "fa": "اقدام اقلیمی"
   },
   {
    "id": 4980,
@@ -1316,7 +1460,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 4980,
-   "en": "connection, integration"
+   "en": "connection, integration",
+   "fa": "اتصال"
   },
   {
    "id": 5172,
@@ -1325,7 +1470,8 @@
    "gender": "ne",
    "level": "B2",
    "rank": 5172,
-   "en": "loan"
+   "en": "loan",
+   "fa": "وام"
   },
   {
    "id": 5277,
@@ -1334,7 +1480,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 5277,
-   "en": "humidity, moisture"
+   "en": "humidity, moisture",
+   "fa": "رطوبت"
   },
   {
    "id": 5985,
@@ -1343,7 +1490,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 5985,
-   "en": "cylinder, top hat"
+   "en": "cylinder, top hat",
+   "fa": "سیلندر"
   },
   {
    "id": 6647,
@@ -1352,7 +1500,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 6647,
-   "en": "reference"
+   "en": "reference",
+   "fa": "منبع"
   },
   {
    "id": 6948,
@@ -1361,7 +1510,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 6948,
-   "en": "notary, public notary"
+   "en": "notary, public notary",
+   "fa": "مترجم"
   },
   {
    "id": 7475,
@@ -1370,7 +1520,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 7475,
-   "en": "bail, deposit"
+   "en": "bail, deposit",
+   "fa": "سپرده‌گذاری"
   },
   {
    "id": 7770,
@@ -1379,7 +1530,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 7770,
-   "en": "eviction, clearance"
+   "en": "eviction, clearance",
+   "fa": "اخراج"
   },
   {
    "id": 8320,
@@ -1388,7 +1540,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 8320,
-   "en": "maintenance"
+   "en": "maintenance",
+   "fa": "نگهداری"
   },
   {
    "id": 8671,
@@ -1397,7 +1550,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 8671,
-   "en": "operating costs, running costs"
+   "en": "operating costs, running costs",
+   "fa": "هزینه‌های عملیاتی"
   },
   {
    "id": 9462,
@@ -1406,7 +1560,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 9462,
-   "en": "neighborhood, district (esp. in Berlin)"
+   "en": "neighborhood, district (esp. in Berlin)",
+   "fa": "محله"
   },
   {
    "id": 9471,
@@ -1415,7 +1570,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 9471,
-   "en": "reminder, warning"
+   "en": "reminder, warning",
+   "fa": "یادآوری"
   },
   {
    "id": 10667,
@@ -1424,7 +1580,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 10667,
-   "en": "insulation"
+   "en": "insulation",
+   "fa": "عایق‌کاری"
   },
   {
    "id": 10840,
@@ -1433,7 +1590,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 10840,
-   "en": "mortgage"
+   "en": "mortgage",
+   "fa": "وام مسکن"
   },
   {
    "id": 11228,
@@ -1442,7 +1600,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 11228,
-   "en": "rent control"
+   "en": "rent control",
+   "fa": "کنترل اجاره"
   },
   {
    "id": 11255,
@@ -1451,7 +1610,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 11255,
-   "en": "legal protection"
+   "en": "legal protection",
+   "fa": "حمایت قانونی"
   },
   {
    "id": 11370,
@@ -1460,7 +1620,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 11370,
-   "en": "energy efficiency"
+   "en": "energy efficiency",
+   "fa": "کارایی انرژی"
   },
   {
    "id": 11782,
@@ -1469,7 +1630,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 11782,
-   "en": "police report"
+   "en": "police report",
+   "fa": "گزارش پلیس"
   },
   {
    "id": 13039,
@@ -1478,7 +1640,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 13039,
-   "en": "property tax, land tax"
+   "en": "property tax, land tax",
+   "fa": "مالیات بر املاک"
   },
   {
    "id": 13867,
@@ -1487,7 +1650,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 13867,
-   "en": "Vacancy"
+   "en": "Vacancy",
+   "fa": "واحد خالی"
   },
   {
    "id": 14175,
@@ -1496,7 +1660,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 14175,
-   "en": "compensation, relief, transfer fee"
+   "en": "compensation, relief, transfer fee",
+   "fa": "هزینه انتقال"
   },
   {
    "id": 14471,
@@ -1505,7 +1670,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 14471,
-   "en": "legal advice"
+   "en": "legal advice",
+   "fa": "مشاوره حقوقی"
   },
   {
    "id": 14637,
@@ -1514,7 +1680,8 @@
    "gender": "ne",
    "level": "B2",
    "rank": 14637,
-   "en": "land register"
+   "en": "land register",
+   "fa": "ثبت اسناد"
   },
   {
    "id": 14840,
@@ -1523,7 +1690,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 14840,
-   "en": "liability insurance"
+   "en": "liability insurance",
+   "fa": "بیمه مسئولیت شخص ثالث"
   },
   {
    "id": 15633,
@@ -1532,7 +1700,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 15633,
-   "en": "wear and tear"
+   "en": "wear and tear",
+   "fa": "سایش و فرسودگی"
   },
   {
    "id": 16080,
@@ -1541,7 +1710,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 16080,
-   "en": "limitation, fixed-term (contract)"
+   "en": "limitation, fixed-term (contract)",
+   "fa": "محدود به زمان"
   },
   {
    "id": 16238,
@@ -1550,7 +1720,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 16238,
-   "en": "social housing apartment"
+   "en": "social housing apartment",
+   "fa": "مسکن اجتماعی"
   },
   {
    "id": 16605,
@@ -1559,7 +1730,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 16605,
-   "en": "personal use, own needs"
+   "en": "personal use, own needs",
+   "fa": "برای استفاده شخصی"
   },
   {
    "id": 16863,
@@ -1568,7 +1740,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 16863,
-   "en": "district heating"
+   "en": "district heating",
+   "fa": "گرمایش منطقه‌ای"
   },
   {
    "id": 17089,
@@ -1577,7 +1750,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 17089,
-   "en": "property developer"
+   "en": "property developer",
+   "fa": "توسعه‌دهنده املاک"
   },
   {
    "id": 17382,
@@ -1586,7 +1760,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 17382,
-   "en": "insulation, damping"
+   "en": "insulation, damping",
+   "fa": "عایق‌کاری"
   },
   {
    "id": 17795,
@@ -1595,7 +1770,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 17795,
-   "en": "solar radiation, insolation"
+   "en": "solar radiation, insolation",
+   "fa": "نور خورشید"
   },
   {
    "id": 17920,
@@ -1604,7 +1780,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 17920,
-   "en": "aircraft noise"
+   "en": "aircraft noise",
+   "fa": "سر و صدای هواپیما"
   },
   {
    "id": 18217,
@@ -1613,7 +1790,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 18217,
-   "en": "rent index"
+   "en": "rent index",
+   "fa": "شاخص اجاره"
   },
   {
    "id": 2692,
@@ -1622,7 +1800,8 @@
    "gender": "ne",
    "level": "C1",
    "rank": 2692,
-   "en": "expert opinion, report"
+   "en": "expert opinion, report",
+   "fa": "گزارش کارشناس"
   },
   {
    "id": 4867,
@@ -1631,7 +1810,8 @@
    "gender": "f",
    "level": "C1",
    "rank": 4867,
-   "en": "modernization"
+   "en": "modernization",
+   "fa": "مدرنیزه‌سازی"
   },
   {
    "id": 7327,
@@ -1640,7 +1820,8 @@
    "gender": "m",
    "level": "C1",
    "rank": 7327,
-   "en": "monument protection, heritage protection"
+   "en": "monument protection, heritage protection",
+   "fa": "ساختمان‌های فهرست‌شده"
   },
   {
    "id": 10843,
@@ -1649,7 +1830,8 @@
    "gender": "f",
    "level": "C1",
    "rank": 10843,
-   "en": "repair, restoration"
+   "en": "repair, restoration",
+   "fa": "تعمیر"
   },
   {
    "id": 11817,
@@ -1658,7 +1840,8 @@
    "gender": "f",
    "level": "C1",
    "rank": 11817,
-   "en": "repayment, amortization, cancellation"
+   "en": "repayment, amortization, cancellation",
+   "fa": "بازپرداخت"
   },
   {
    "id": 13956,
@@ -1667,7 +1850,8 @@
    "gender": "f",
    "level": "C1",
    "rank": 13956,
-   "en": "housing shortage"
+   "en": "housing shortage",
+   "fa": "کمبود مسکن"
   },
   {
    "id": 14755,
@@ -1676,7 +1860,8 @@
    "gender": "f",
    "level": "C1",
    "rank": 14755,
-   "en": "enforcement"
+   "en": "enforcement",
+   "fa": "اجرا"
   },
   {
    "id": 14832,
@@ -1685,7 +1870,8 @@
    "gender": "m",
    "level": "C1",
    "rank": 14832,
-   "en": "bailiff"
+   "en": "bailiff",
+   "fa": "مأمور دادگاه"
   },
   {
    "id": 16398,
@@ -1694,7 +1880,8 @@
    "gender": "f",
    "level": "C1",
    "rank": 16398,
-   "en": "gentrification"
+   "en": "gentrification",
+   "fa": "جنتریفیکیشن"
   },
   {
    "id": 17743,
@@ -1703,7 +1890,8 @@
    "gender": "ne",
    "level": "C1",
    "rank": 17743,
-   "en": "tenancy law"
+   "en": "tenancy law",
+   "fa": "قانون اجاره"
   },
   {
    "id": 18347,
@@ -1712,7 +1900,8 @@
    "gender": "f",
    "level": "C1",
    "rank": 18347,
-   "en": "forced auction"
+   "en": "forced auction",
+   "fa": "سلب حق مالکیت"
   }
  ]
 }

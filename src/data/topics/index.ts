@@ -1,6 +1,7 @@
 // German vocabulary topic pages (/german-vocabulary/).
 // Word data comes from website-growth/topic-page-generator.py; regenerate the
-// JSON files there, then copy them here (without the "fa" fields).
+// JSON files there, then copy them here. The "fa" meanings are used by the
+// Persian topic pages (/fa/, see fa.ts).
 
 export interface TopicWord {
   id: number;
@@ -10,6 +11,7 @@ export interface TopicWord {
   level: string;
   rank: number;
   en: string;
+  fa: string;
 }
 
 export interface Topic {

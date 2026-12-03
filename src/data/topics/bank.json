@@ -12,7 +12,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 81,
-   "en": "money"
+   "en": "money",
+   "fa": "پول"
   },
   {
    "id": 134,
@@ -21,7 +22,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 134,
-   "en": "Euro"
+   "en": "Euro",
+   "fa": "یورو"
   },
   {
    "id": 564,
@@ -30,7 +32,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 564,
-   "en": "bench"
+   "en": "bench",
+   "fa": "بانک"
   },
   {
    "id": 653,
@@ -39,7 +42,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 653,
-   "en": "map, card, ticket"
+   "en": "map, card, ticket",
+   "fa": "نقشه"
   },
   {
    "id": 1918,
@@ -48,7 +52,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1918,
-   "en": "cent"
+   "en": "cent",
+   "fa": "سنت"
   },
   {
    "id": 1167,
@@ -57,7 +62,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1167,
-   "en": "bill, invoice"
+   "en": "bill, invoice",
+   "fa": "فاکتور"
   },
   {
    "id": 1195,
@@ -66,7 +72,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 1195,
-   "en": "appointment, deadline"
+   "en": "appointment, deadline",
+   "fa": "تاریخ"
   },
   {
    "id": 1678,
@@ -75,7 +82,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1678,
-   "en": "account"
+   "en": "account",
+   "fa": "حساب"
   },
   {
    "id": 3091,
@@ -84,7 +92,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 3091,
-   "en": "cash"
+   "en": "cash",
+   "fa": "نقد"
   },
   {
    "id": 3370,
@@ -93,7 +102,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3370,
-   "en": "coin"
+   "en": "coin",
+   "fa": "سکه"
   },
   {
    "id": 4028,
@@ -102,7 +112,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4028,
-   "en": "ID card, identification"
+   "en": "ID card, identification",
+   "fa": "کارت شناسایی"
   },
   {
    "id": 4485,
@@ -111,7 +122,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4485,
-   "en": "credit card"
+   "en": "credit card",
+   "fa": "کارت اعتباری"
   },
   {
    "id": 4827,
@@ -120,7 +132,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4827,
-   "en": "vending machine, automaton"
+   "en": "vending machine, automaton",
+   "fa": "دستگاه فروش خودکار"
   },
   {
    "id": 4956,
@@ -129,7 +142,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4956,
-   "en": "switch, counter (e.g., at a bank)"
+   "en": "switch, counter (e.g., at a bank)",
+   "fa": "سوئیچ"
   },
   {
    "id": 11555,
@@ -138,7 +152,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 11555,
-   "en": "ATM, cash machine"
+   "en": "ATM, cash machine",
+   "fa": "خودپرداز"
   },
   {
    "id": 16903,
@@ -147,7 +162,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 16903,
-   "en": "account number"
+   "en": "account number",
+   "fa": "شماره حساب"
   },
   {
    "id": "x80",
@@ -157,7 +173,8 @@
    "level": "A2",
    "rank": 50080,
    "en": "PIN",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "رمز کارت"
   },
   {
    "id": 633,
@@ -166,7 +183,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 633,
-   "en": "contract"
+   "en": "contract",
+   "fa": "قرارداد"
   },
   {
    "id": 918,
@@ -175,7 +193,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 918,
-   "en": "expense, edition, output"
+   "en": "expense, edition, output",
+   "fa": "مسئله"
   },
   {
    "id": 1145,
@@ -184,7 +203,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1145,
-   "en": "tax"
+   "en": "tax",
+   "fa": "مالیات"
   },
   {
    "id": 1642,
@@ -193,7 +213,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1642,
-   "en": "sum, total"
+   "en": "sum, total",
+   "fa": "مجموع"
   },
   {
    "id": 1893,
@@ -202,7 +223,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 1893,
-   "en": "salary"
+   "en": "salary",
+   "fa": "حقوق"
   },
   {
    "id": 1907,
@@ -211,7 +233,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1907,
-   "en": "insurance"
+   "en": "insurance",
+   "fa": "بیمه"
   },
   {
    "id": 1968,
@@ -220,7 +243,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 1968,
-   "en": "income"
+   "en": "income",
+   "fa": "درآمد"
   },
   {
    "id": 2116,
@@ -229,7 +253,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2116,
-   "en": "consultant, advisor"
+   "en": "consultant, advisor",
+   "fa": "مشاور"
   },
   {
    "id": 2117,
@@ -238,7 +263,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2117,
-   "en": "amount, sum"
+   "en": "amount, sum",
+   "fa": "مبلغ"
   },
   {
    "id": 2442,
@@ -247,7 +273,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 2442,
-   "en": "fee"
+   "en": "fee",
+   "fa": "هزینه"
   },
   {
    "id": 2596,
@@ -256,7 +283,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 2596,
-   "en": "credit, loan"
+   "en": "credit, loan",
+   "fa": "وام"
   },
   {
    "id": 3262,
@@ -265,7 +293,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3262,
-   "en": "savings bank"
+   "en": "savings bank",
+   "fa": "بانک پس‌انداز"
   },
   {
    "id": 3436,
@@ -274,7 +303,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3436,
-   "en": "shine, light, bill (money), certificate"
+   "en": "shine, light, bill (money), certificate",
+   "fa": "گواهی‌نامه"
   },
   {
    "id": 3804,
@@ -283,7 +313,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3804,
-   "en": "signature"
+   "en": "signature",
+   "fa": "امضا"
   },
   {
    "id": 3875,
@@ -292,7 +323,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3875,
-   "en": "currency"
+   "en": "currency",
+   "fa": "ارز"
   },
   {
    "id": 3974,
@@ -301,7 +333,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3974,
-   "en": "branch (of a company, store)"
+   "en": "branch (of a company, store)",
+   "fa": "شعبه"
   },
   {
    "id": 7548,
@@ -310,7 +343,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 7548,
-   "en": "bank transfer, referral (medical)"
+   "en": "bank transfer, referral (medical)",
+   "fa": "انتقال بانکی"
   },
   {
    "id": 10498,
@@ -319,7 +353,8 @@
    "gender": "ne",
    "level": "B1",
    "rank": 10498,
-   "en": "current account"
+   "en": "current account",
+   "fa": "حساب جاری"
   },
   {
    "id": 11177,
@@ -328,7 +363,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 11177,
-   "en": "saving"
+   "en": "saving",
+   "fa": "پس‌انداز"
   },
   {
    "id": 20183,
@@ -337,7 +373,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 20183,
-   "en": "bank statement"
+   "en": "bank statement",
+   "fa": "صورت‌حساب بانکی"
   },
   {
    "id": "x79",
@@ -347,7 +384,8 @@
    "level": "B1",
    "rank": 50079,
    "en": "standing order",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "دستور پرداخت دوره‌ای"
   },
   {
    "id": "x81",
@@ -357,7 +395,8 @@
    "level": "B1",
    "rank": 50081,
    "en": "debts",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "بدهی‌ها"
   },
   {
    "id": "x82",
@@ -367,7 +406,8 @@
    "level": "B1",
    "rank": 50082,
    "en": "savings book",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "دفترچه پس‌انداز"
   },
   {
    "id": "x83",
@@ -377,7 +417,8 @@
    "level": "B1",
    "rank": 50083,
    "en": "advisor (female)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "مشاور (زن)"
   },
   {
    "id": 2315,
@@ -386,7 +427,8 @@
    "gender": "m",
    "level": "B2",
    "rank": 2315,
-   "en": "interest (financial)"
+   "en": "interest (financial)",
+   "fa": "سود"
   },
   {
    "id": 19611,
@@ -395,7 +437,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 19611,
-   "en": "direct debit"
+   "en": "direct debit",
+   "fa": "برداشت مستقیم"
   }
  ]
 }

@@ -1,0 +1,189 @@
+---
+// English and German level list pages: /german-vocabulary/<level>/ and /de/wortschatz/<level>/.
+// The Persian version is FaLevelPage.astro.
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
+import LevelTable from "@/components/LevelTable.astro";
+import {
+  LEVELS,
+  levelWords,
+  levelTotals,
+  levelHref,
+  articleTally,
+  type Level,
+} from "@/data/levels";
+
+interface Props {
+  level: Level;
+  lang: "en" | "de";
+}
+const { level, lang } = Astro.props;
+
+const words = levelWords[level];
+const count = words.length;
+const total = levelTotals[level];
+const partial = count < total;
+const L = level.toUpperCase();
+const tally = articleTally(words);
+const fmt = (n: number) => n.toLocaleString(lang === "de" ? "de-DE" : "en-US");
+const other = lang === "en" ? "de" : "en";
+
+const about = {
+  en: {
+    a1: "A1 is the first level of the Common European Framework of Reference for Languages (CEFR). At A1 you can introduce yourself, go shopping, understand times and prices and say simple everyday sentences. Exams such as the Goethe-Zertifikat A1 (Start Deutsch 1) and telc Deutsch A1 test this level, and a visa to join your spouse in Germany usually needs an A1 certificate.",
+    a2: "At A2 you can handle routine tasks: you talk about your work, family and home, make appointments and understand short notices and letters. The Goethe-Zertifikat A2 and telc Deutsch A2 test this level. A2 is also the lower pass result of the DTZ (Deutsch-Test für Zuwanderer), the test at the end of the integration course.",
+    b1: "B1 is the first level of independent use: you understand the main points when people speak clearly about work, school and free time, you manage most situations when traveling and you can write simple connected texts. You need B1 for German citizenship and, in most cases, for a permanent residence permit (Niederlassungserlaubnis). The DTZ, the Goethe-Zertifikat B1 and telc Deutsch B1 test this level.",
+  },
+  de: {
+    a1: "A1 ist die erste Stufe des Gemeinsamen Europäischen Referenzrahmens (GER). Auf A1 kannst du dich vorstellen, einkaufen, Uhrzeiten und Preise verstehen und einfache Sätze im Alltag sagen. Prüfungen wie das Goethe-Zertifikat A1 (Start Deutsch 1) und telc Deutsch A1 testen diese Stufe. Für den Ehegattennachzug nach Deutschland braucht man meist ein A1-Zertifikat.",
+    a2: "Auf A2 kommst du in Routinesituationen zurecht: Du sprichst über Arbeit, Familie und Wohnung, vereinbarst Termine und verstehst kurze Mitteilungen und Briefe. Das Goethe-Zertifikat A2 und telc Deutsch A2 prüfen diese Stufe. Beim DTZ (Deutsch-Test für Zuwanderer) am Ende des Integrationskurses ist A2 das niedrigere Ergebnis.",
+    b1: "B1 ist die Stufe der selbstständigen Sprachverwendung: Du verstehst die Hauptpunkte, wenn klar über Arbeit, Schule und Freizeit gesprochen wird, kommst auf Reisen in den meisten Situationen zurecht und kannst einfache zusammenhängende Texte schreiben. B1 brauchst du für die Einbürgerung und meist auch für die Niederlassungserlaubnis. Geprüft wird B1 zum Beispiel im DTZ, im Goethe-Zertifikat B1 und in telc Deutsch B1.",
+  },
+}[lang][level];
+
+const t = {
+  en: {
+    title: partial
+      ? `German ${L} Vocabulary List: ${fmt(count)} Most Common Nouns With Articles`
+      : `German ${L} Vocabulary List With Articles (${fmt(count)} Nouns)`,
+    description: partial
+      ? `The ${fmt(count)} most common German ${L} nouns with der, die or das and English meanings, sorted by frequency. Free and printable.`
+      : `All ${fmt(count)} German ${L} nouns in Wortaso with der, die or das and English meanings, sorted by frequency. Free and printable.`,
+    crumbHub: "German vocabulary",
+    crumb: `${L} word list`,
+    intro: partial
+      ? `These are the ${fmt(count)} most frequent of the ${fmt(total)} ${L} nouns in the Wortaso app, sorted by how often they are used.`
+      : `This list has all ${fmt(count)} German nouns at level ${L} in the Wortaso app, sorted by how often they are used, so the most common words come first.`,
+    intro2: "Each word shows its article in color and its English meaning:",
+    levels: "Other levels:",
+    print: "Print this list",
+    aboutTitle: `What does ${L} mean?`,
+    learnTitle: "How to learn these words",
+    learn: [
+      "Always learn a noun together with its article: der Tag, not just Tag. Seeing the article in color helps it stick.",
+      "10 to 15 new words a day is enough. Reviewing them regularly matters more than the number.",
+      "Review each word right before you would forget it (spaced repetition), with flashcards or an app.",
+      "Make a short sentence with each new word, for example: Ich habe heute Zeit.",
+    ],
+    sourceTitle: "About this list",
+    source: `The words come from the Wortaso app's word data, where every noun has a CEFR level and a frequency rank. It is not the official Goethe-Institut or telc word list, and it only covers nouns. Plural-only nouns are marked (pl.). Printed, the page becomes a numbered list without menus and buttons.`,
+    printNote: "Word list from wortaso.app. Practice these words with spaced repetition in the free Wortaso app (Android).",
+    topics: "German vocabulary by topic",
+  },
+  de: {
+    title: partial
+      ? `Wortschatz ${L}: Die ${fmt(count)} häufigsten Nomen mit Artikel`
+      : `Wortschatz ${L}: Liste mit Artikel (${fmt(count)} Nomen)`,
+    description: partial
+      ? `Die ${fmt(count)} häufigsten deutschen Nomen auf ${L}, mit der, die oder das und englischer Bedeutung, nach Häufigkeit sortiert. Kostenlos und zum Ausdrucken.`
+      : `Alle ${fmt(count)} deutschen Nomen auf ${L} in Wortaso, mit der, die oder das und englischer Bedeutung, nach Häufigkeit sortiert. Kostenlos und zum Ausdrucken.`,
+    crumbHub: "Deutscher Wortschatz",
+    crumb: `Wortliste ${L}`,
+    intro: partial
+      ? `Das sind die ${fmt(count)} häufigsten der ${fmt(total)} Nomen auf ${L} in der Wortaso-App, sortiert danach, wie oft sie vorkommen.`
+      : `Diese Liste enthält alle ${fmt(count)} deutschen Nomen auf ${L} in der Wortaso-App, sortiert danach, wie oft sie vorkommen: Die häufigsten Wörter stehen oben.`,
+    intro2: "Jedes Wort steht mit seinem Artikel in Farbe und der englischen Bedeutung:",
+    levels: "Andere Niveaus:",
+    print: "Liste drucken",
+    aboutTitle: `Was bedeutet ${L}?`,
+    learnTitle: "So lernst du diese Wörter",
+    learn: [
+      "Lerne jedes Nomen immer mit seinem Artikel: der Tag, nicht nur Tag. Der farbige Artikel hilft dir, ihn zu behalten.",
+      "10 bis 15 neue Wörter am Tag reichen. Regelmäßiges Wiederholen ist wichtiger als die Menge.",
+      "Wiederhole jedes Wort kurz bevor du es vergessen würdest (Spaced Repetition), mit Karteikarten oder einer App.",
+      "Bilde mit jedem neuen Wort einen kurzen Satz, zum Beispiel: Ich habe heute Zeit.",
+    ],
+    sourceTitle: "Über diese Liste",
+    source: `Die Wörter stammen aus den Wortdaten der Wortaso-App, in denen jedes Nomen ein GER-Niveau und einen Häufigkeitsrang hat. Es ist nicht die offizielle Wortliste des Goethe-Instituts oder von telc, und sie enthält nur Nomen. Nomen, die es nur im Plural gibt, sind mit (Pl.) markiert. Ausgedruckt wird die Seite zu einer nummerierten Liste ohne Menüs und Buttons.`,
+    printNote: "Wortliste von wortaso.app. Übe diese Wörter mit Spaced Repetition in der kostenlosen Wortaso-App (Android).",
+    topics: "Deutscher Wortschatz nach Themen",
+  },
+}[lang];
+
+const hub = lang === "en" ? "/german-vocabulary/" : "/de/wortschatz/";
+const campaign = `${lang === "de" ? "de-" : ""}level-${level}`;
+
+const metadata = {
+  alternateHref: levelHref[other](level),
+  title: t.title,
+  description: t.description,
+};
+---
+
+<BaseLayout metadata={metadata}>
+  <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
+    <p class="no-print mb-4 text-sm text-muted-foreground">
+      <a href={hub} class="hover:text-foreground hover:underline">{t.crumbHub}</a>
+      <span aria-hidden="true"> › </span>{t.crumb}
+    </p>
+
+    <h1 class="text-3xl font-bold leading-tight tracking-tight mb-6 sm:text-4xl">{t.title}</h1>
+
+    <p class="text-lg text-muted-foreground mb-4">
+      {t.intro}
+      {t.intro2} <span class="art art-der">der</span>
+      {fmt(tally.der)}, <span class="art art-die">die</span>
+      {fmt(tally.die)}, <span class="art art-das">das</span>
+      {fmt(tally.das)}.
+    </p>
+
+    <div class="no-print mb-6 flex flex-wrap items-center gap-2 text-sm">
+      <span class="text-muted-foreground">{t.levels}</span>
+      {
+        LEVELS.map((l) =>
+          l === level ? (
+            <span class="rounded-md bg-primary px-2.5 py-1 font-semibold text-white" aria-current="page">
+              {l.toUpperCase()}
+            </span>
+          ) : (
+            <a
+              href={levelHref[lang](l)}
+              class="rounded-md border border-border px-2.5 py-1 font-semibold text-foreground hover:border-primary hover:text-primary"
+            >
+              {l.toUpperCase()}
+            </a>
+          ),
+        )
+      }
+      <button
+        type="button"
+        onclick="window.print()"
+        class="ms-auto rounded-md border border-border px-3 py-1 font-medium text-foreground hover:border-primary hover:text-primary cursor-pointer"
+      >
+        {t.print}
+      </button>
+    </div>
+
+    <DownloadBox lang={lang} campaign={campaign} />
+
+    <LevelTable words={words} lang={lang} />
+
+    <p class="hidden print:block mt-4 text-sm">{t.printNote}</p>
+
+    <div class="no-print">
+      <h2 class="mt-10 mb-3 text-2xl font-bold tracking-tight">{t.aboutTitle}</h2>
+      <p class="text-muted-foreground mb-4">{about}</p>
+
+      <h2 class="mt-8 mb-3 text-2xl font-bold tracking-tight">{t.learnTitle}</h2>
+      <ul class="mb-4 list-disc space-y-2 ps-6 text-muted-foreground">
+        {t.learn.map((item) => <li>{item}</li>)}
+      </ul>
+
+      <h2 class="mt-8 mb-3 text-2xl font-bold tracking-tight">{t.sourceTitle}</h2>
+      <p class="text-muted-foreground mb-4">{t.source}</p>
+    </div>
+
+    <DownloadBox lang={lang} campaign={campaign} />
+
+    <p class="no-print flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
+      {
+        LEVELS.filter((l) => l !== level).map((l) => (
+          <a href={levelHref[lang](l)} class="text-primary hover:underline">
+            {lang === "en" ? `German ${l.toUpperCase()} vocabulary list →` : `Wortschatz ${l.toUpperCase()} →`}
+          </a>
+        ))
+      }
+      <a href={hub} class="text-primary hover:underline">{t.topics} →</a>
+    </p>
+  </div>
+</BaseLayout>

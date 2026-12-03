@@ -12,7 +12,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 182,
-   "en": "water"
+   "en": "water",
+   "fa": "آب"
   },
   {
    "id": 296,
@@ -21,7 +22,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 296,
-   "en": "price, prize"
+   "en": "price, prize",
+   "fa": "قیمت"
   },
   {
    "id": 349,
@@ -30,7 +32,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 349,
-   "en": "piece, bit, item"
+   "en": "piece, bit, item",
+   "fa": "تکه"
   },
   {
    "id": 653,
@@ -39,7 +42,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 653,
-   "en": "map, card, ticket"
+   "en": "map, card, ticket",
+   "fa": "نقشه"
   },
   {
    "id": 666,
@@ -48,7 +52,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 666,
-   "en": "coffee"
+   "en": "coffee",
+   "fa": "قهوه"
   },
   {
    "id": 694,
@@ -57,7 +62,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 694,
-   "en": "beer"
+   "en": "beer",
+   "fa": "آبجو"
   },
   {
    "id": 1036,
@@ -66,7 +72,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1036,
-   "en": "meat"
+   "en": "meat",
+   "fa": "گوشت"
   },
   {
    "id": 1091,
@@ -75,7 +82,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1091,
-   "en": "wine"
+   "en": "wine",
+   "fa": "شراب"
   },
   {
    "id": 1359,
@@ -84,7 +92,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1359,
-   "en": "egg"
+   "en": "egg",
+   "fa": "یک تخم‌مرغ"
   },
   {
    "id": 1407,
@@ -93,7 +102,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1407,
-   "en": "bag"
+   "en": "bag",
+   "fa": "کیف"
   },
   {
    "id": 1428,
@@ -102,7 +112,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1428,
-   "en": "milk"
+   "en": "milk",
+   "fa": "شیر"
   },
   {
    "id": 1448,
@@ -111,7 +122,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1448,
-   "en": "bread"
+   "en": "bread",
+   "fa": "نان"
   },
   {
    "id": 1535,
@@ -120,7 +132,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1535,
-   "en": "cake"
+   "en": "cake",
+   "fa": "کیک"
   },
   {
    "id": 1643,
@@ -129,7 +142,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1643,
-   "en": "tea"
+   "en": "tea",
+   "fa": "چای"
   },
   {
    "id": 1745,
@@ -138,7 +152,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1745,
-   "en": "sugar"
+   "en": "sugar",
+   "fa": "شکر"
   },
   {
    "id": 1765,
@@ -147,7 +162,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1765,
-   "en": "liter"
+   "en": "liter",
+   "fa": "لیتر"
   },
   {
    "id": 1791,
@@ -156,7 +172,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1791,
-   "en": "bottle"
+   "en": "bottle",
+   "fa": "شیشه"
   },
   {
    "id": 2041,
@@ -165,7 +182,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2041,
-   "en": "fish"
+   "en": "fish",
+   "fa": "ماهی"
   },
   {
    "id": 2084,
@@ -174,7 +192,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2084,
-   "en": "vegetable(s)"
+   "en": "vegetable(s)",
+   "fa": "سبزیجات"
   },
   {
    "id": 2093,
@@ -183,7 +202,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2093,
-   "en": "cheese"
+   "en": "cheese",
+   "fa": "پنیر"
   },
   {
    "id": 2100,
@@ -192,7 +212,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2100,
-   "en": "salt"
+   "en": "salt",
+   "fa": "نمک"
   },
   {
    "id": 2501,
@@ -201,7 +222,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2501,
-   "en": "fruit"
+   "en": "fruit",
+   "fa": "میوه"
   },
   {
    "id": 2594,
@@ -210,7 +232,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2594,
-   "en": "kilogram, kilo"
+   "en": "kilogram, kilo",
+   "fa": "کیلو"
   },
   {
    "id": 2657,
@@ -219,7 +242,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2657,
-   "en": "chocolate"
+   "en": "chocolate",
+   "fa": "شکلات"
   },
   {
    "id": 2730,
@@ -228,7 +252,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2730,
-   "en": "butter"
+   "en": "butter",
+   "fa": "کره"
   },
   {
    "id": 2801,
@@ -237,7 +262,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2801,
-   "en": "supermarket"
+   "en": "supermarket",
+   "fa": "سوپرمارکت"
   },
   {
    "id": 2958,
@@ -246,7 +272,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2958,
-   "en": "rice"
+   "en": "rice",
+   "fa": "برنج"
   },
   {
    "id": 3050,
@@ -255,7 +282,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 3050,
-   "en": "gram"
+   "en": "gram",
+   "fa": "گرم"
   },
   {
    "id": 3055,
@@ -264,7 +292,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3055,
-   "en": "potato"
+   "en": "potato",
+   "fa": "سیب‌زمینی"
   },
   {
    "id": 3193,
@@ -273,7 +302,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 3193,
-   "en": "salad, lettuce"
+   "en": "salad, lettuce",
+   "fa": "سالاد"
   },
   {
    "id": 3210,
@@ -282,7 +312,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3210,
-   "en": "sausage"
+   "en": "sausage",
+   "fa": "کالباس"
   },
   {
    "id": 3241,
@@ -291,7 +322,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 3241,
-   "en": "drink, beverage"
+   "en": "drink, beverage",
+   "fa": "نوشیدنی"
   },
   {
    "id": 3574,
@@ -300,7 +332,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 3574,
-   "en": "apple"
+   "en": "apple",
+   "fa": "سیب"
   },
   {
    "id": 3677,
@@ -309,7 +342,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 3677,
-   "en": "juice"
+   "en": "juice",
+   "fa": "آب‌میوه"
   },
   {
    "id": 3699,
@@ -318,7 +352,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 3699,
-   "en": "roll (bread roll)"
+   "en": "roll (bread roll)",
+   "fa": "رول‌ها"
   },
   {
    "id": 4143,
@@ -327,7 +362,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 4143,
-   "en": "tomato"
+   "en": "tomato",
+   "fa": "گوجه‌فرنگی"
   },
   {
    "id": 4205,
@@ -336,7 +372,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 4205,
-   "en": "noodle"
+   "en": "noodle",
+   "fa": "پاستا"
   },
   {
    "id": 4627,
@@ -345,7 +382,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 4627,
-   "en": "shelf, bookcase"
+   "en": "shelf, bookcase",
+   "fa": "کِشوی"
   },
   {
    "id": 5901,
@@ -354,7 +392,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 5901,
-   "en": "banana"
+   "en": "banana",
+   "fa": "موز"
   },
   {
    "id": 6323,
@@ -363,7 +402,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 6323,
-   "en": "yogurt"
+   "en": "yogurt",
+   "fa": "ماست"
   },
   {
    "id": 7114,
@@ -372,7 +412,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 7114,
-   "en": "strawberry"
+   "en": "strawberry",
+   "fa": "توت‌فرنگی"
   },
   {
    "id": 7798,
@@ -381,7 +422,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 7798,
-   "en": "lemon"
+   "en": "lemon",
+   "fa": "لیمو"
   },
   {
    "id": 9602,
@@ -390,7 +432,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 9602,
-   "en": "chicken (food)"
+   "en": "chicken (food)",
+   "fa": "مرغ"
   },
   {
    "id": 11771,
@@ -399,7 +442,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 11771,
-   "en": "carrot"
+   "en": "carrot",
+   "fa": "هویج"
   },
   {
    "id": "x1",
@@ -409,7 +453,8 @@
    "level": "A1",
    "rank": 50001,
    "en": "glass, jar",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "لیوان، شیشه"
   },
   {
    "id": "x15",
@@ -419,7 +464,8 @@
    "level": "A1",
    "rank": 50015,
    "en": "orange (fruit)",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "پرتقال"
   },
   {
    "id": "x16",
@@ -429,7 +475,8 @@
    "level": "A1",
    "rank": 50016,
    "en": "cucumber",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "خیار"
   },
   {
    "id": 520,
@@ -438,7 +485,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 520,
-   "en": "customer"
+   "en": "customer",
+   "fa": "مشتری"
   },
   {
    "id": 527,
@@ -447,7 +495,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 527,
-   "en": "offer"
+   "en": "offer",
+   "fa": "پیشنهاد"
   },
   {
    "id": 1654,
@@ -456,7 +505,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1654,
-   "en": "oil"
+   "en": "oil",
+   "fa": "نفت"
   },
   {
    "id": 2286,
@@ -465,7 +515,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2286,
-   "en": "cash register"
+   "en": "cash register",
+   "fa": "تسویه‌حساب"
   },
   {
    "id": 3091,
@@ -474,7 +525,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 3091,
-   "en": "cash"
+   "en": "cash",
+   "fa": "نقد"
   },
   {
    "id": 3370,
@@ -483,7 +535,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3370,
-   "en": "coin"
+   "en": "coin",
+   "fa": "سکه"
   },
   {
    "id": 3430,
@@ -492,7 +545,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3430,
-   "en": "discount"
+   "en": "discount",
+   "fa": "تخفیف"
   },
   {
    "id": 3479,
@@ -501,7 +555,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3479,
-   "en": "honey"
+   "en": "honey",
+   "fa": "عسل"
   },
   {
    "id": 3774,
@@ -510,7 +565,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3774,
-   "en": "shopping"
+   "en": "shopping",
+   "fa": "خرید"
   },
   {
    "id": 4374,
@@ -519,7 +575,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4374,
-   "en": "can, tin"
+   "en": "can, tin",
+   "fa": "قوطی"
   },
   {
    "id": 4694,
@@ -528,7 +585,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4694,
-   "en": "package, pack"
+   "en": "package, pack",
+   "fa": "بسته"
   },
   {
    "id": 4699,
@@ -537,7 +595,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4699,
-   "en": "cream"
+   "en": "cream",
+   "fa": "خامه"
   },
   {
    "id": 4814,
@@ -546,7 +605,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4814,
-   "en": "opening hour"
+   "en": "opening hour",
+   "fa": "ساعات کاری"
   },
   {
    "id": 4889,
@@ -555,7 +615,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4889,
-   "en": "bag"
+   "en": "bag",
+   "fa": "کیف"
   },
   {
    "id": 5027,
@@ -564,7 +625,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 5027,
-   "en": "flour"
+   "en": "flour",
+   "fa": "آرد"
   },
   {
    "id": 5147,
@@ -573,7 +635,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5147,
-   "en": "onion"
+   "en": "onion",
+   "fa": "پیاز"
   },
   {
    "id": 5213,
@@ -582,7 +645,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 5213,
-   "en": "pepper"
+   "en": "pepper",
+   "fa": "فلفل"
   },
   {
    "id": 5377,
@@ -591,7 +655,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 5377,
-   "en": "biscuit, cookie"
+   "en": "biscuit, cookie",
+   "fa": "بیسکویت"
   },
   {
    "id": 5647,
@@ -600,7 +665,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 5647,
-   "en": "garlic"
+   "en": "garlic",
+   "fa": "سیر"
   },
   {
    "id": 7153,
@@ -609,7 +675,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 7153,
-   "en": "bell pepper"
+   "en": "bell pepper",
+   "fa": "پاپریکا"
   },
   {
    "id": 7280,
@@ -618,7 +685,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 7280,
-   "en": "grape, bunch of grapes"
+   "en": "grape, bunch of grapes",
+   "fa": "انگور"
   },
   {
    "id": 7620,
@@ -627,7 +695,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 7620,
-   "en": "jam, marmalade"
+   "en": "jam, marmalade",
+   "fa": "مربا"
   },
   {
    "id": 7637,
@@ -636,7 +705,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 7637,
-   "en": "quark (dairy product)"
+   "en": "quark (dairy product)",
+   "fa": "پنیر خامه‌ای"
   },
   {
    "id": 7715,
@@ -645,7 +715,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 7715,
-   "en": "vinegar"
+   "en": "vinegar",
+   "fa": "سرکه"
   },
   {
    "id": 8194,
@@ -654,7 +725,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 8194,
-   "en": "cashier (male)"
+   "en": "cashier (male)",
+   "fa": "صندوق‌دار"
   },
   {
    "id": 8736,
@@ -663,7 +735,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 8736,
-   "en": "deposit (for bottles)"
+   "en": "deposit (for bottles)",
+   "fa": "سپرده‌گذاری"
   },
   {
    "id": 9490,
@@ -672,7 +745,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 9490,
-   "en": "receipt"
+   "en": "receipt",
+   "fa": "رسید"
   },
   {
    "id": 9503,
@@ -681,7 +755,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 9503,
-   "en": "pork"
+   "en": "pork",
+   "fa": "گوشت خوک"
   },
   {
    "id": 9610,
@@ -690,7 +765,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 9610,
-   "en": "carrot"
+   "en": "carrot",
+   "fa": "هویج"
   },
   {
    "id": 9909,
@@ -699,7 +775,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 9909,
-   "en": "cashier (female)"
+   "en": "cashier (female)",
+   "fa": "صندوق‌دار"
   },
   {
    "id": 9944,
@@ -708,7 +785,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 9944,
-   "en": "beef"
+   "en": "beef",
+   "fa": "گوشت گاو"
   },
   {
    "id": 10321,
@@ -717,7 +795,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 10321,
-   "en": "shopping cart"
+   "en": "shopping cart",
+   "fa": "سبد خرید"
   },
   {
    "id": 11030,
@@ -726,7 +805,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 11030,
-   "en": "minced meat, ground meat"
+   "en": "minced meat, ground meat",
+   "fa": "گوشت چرخ‌کرده"
   },
   {
    "id": 13745,
@@ -735,7 +815,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 13745,
-   "en": "toilet paper"
+   "en": "toilet paper",
+   "fa": "کاغذ توالت"
   },
   {
    "id": 14757,
@@ -744,7 +825,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 14757,
-   "en": "detergent"
+   "en": "detergent",
+   "fa": "پودر لباسشویی"
   },
   {
    "id": 19159,
@@ -753,7 +835,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 19159,
-   "en": "Change (money)"
+   "en": "Change (money)",
+   "fa": "تغییر"
   },
   {
    "id": "x23",
@@ -763,7 +846,8 @@
    "level": "A2",
    "rank": 50023,
    "en": "shopping list",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "لیست خرید"
   },
   {
    "id": "x24",
@@ -773,7 +857,8 @@
    "level": "A2",
    "rank": 50024,
    "en": "shopping basket",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "سبد خرید"
   },
   {
    "id": "x25",
@@ -783,7 +868,8 @@
    "level": "A2",
    "rank": 50025,
    "en": "receipt",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "رسید خرید"
   },
   {
    "id": "x26",
@@ -793,7 +879,8 @@
    "level": "A2",
    "rank": 50026,
    "en": "ham",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "ژامبون"
   },
   {
    "id": "x27",
@@ -803,7 +890,8 @@
    "level": "A2",
    "rank": 50027,
    "en": "sweet, candy",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "شیرینی، آبنبات"
   },
   {
    "id": 1277,
@@ -812,7 +900,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 1277,
-   "en": "department"
+   "en": "department",
+   "fa": "بخش"
   },
   {
    "id": 3636,
@@ -821,7 +910,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3636,
-   "en": "receipt, proof"
+   "en": "receipt, proof",
+   "fa": "رسید"
   },
   {
    "id": 17973,
@@ -830,7 +920,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 17973,
-   "en": "canned food"
+   "en": "canned food",
+   "fa": "کنسرو"
   },
   {
    "id": "x97",
@@ -840,7 +931,8 @@
    "level": "B1",
    "rank": 50097,
    "en": "refrigerated shelf",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "قفسه یخچال‌دار"
   },
   {
    "id": "x98",
@@ -850,7 +942,8 @@
    "level": "B1",
    "rank": 50098,
    "en": "frozen food",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "غذای منجمد"
   }
  ]
 }

@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import DownloadBox from "@/components/DownloadBox.astro";
 import { publishedTopics } from "@/data/topics";
+import { LEVELS, levelWords, levelTotals, levelHref } from "@/data/levels";
 
 const metadata = {
   alternateHref: "/de/wortschatz/",
@@ -33,6 +34,27 @@ const metadata = {
               <strong class="block text-foreground">{topic.en}</strong>
               <span class="block text-sm text-muted-foreground">
                 {topic.de} · {topic.count} words
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h2 class="mt-12 mb-4 text-2xl font-bold tracking-tight">German vocabulary by level</h2>
+    <ul class="grid gap-3 sm:grid-cols-3">
+      {
+        LEVELS.map((l) => (
+          <li>
+            <a
+              href={levelHref.en(l)}
+              class="block h-full rounded-xl border border-border bg-card px-4 py-3.5 transition-colors hover:border-primary hover:bg-muted/50"
+            >
+              <strong class="block text-foreground">{l.toUpperCase()} word list</strong>
+              <span class="block text-sm text-muted-foreground">
+                {levelWords[l].length < levelTotals[l]
+                  ? `${levelWords[l].length.toLocaleString("en-US")} most common nouns`
+                  : `${levelWords[l].length.toLocaleString("en-US")} nouns`}
               </span>
             </a>
           </li>

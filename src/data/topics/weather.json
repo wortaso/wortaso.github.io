@@ -12,7 +12,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 355,
-   "en": "summer"
+   "en": "summer",
+   "fa": "تابستان"
   },
   {
    "id": 656,
@@ -21,7 +22,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 656,
-   "en": "sun"
+   "en": "sun",
+   "fa": "آفتاب"
   },
   {
    "id": 677,
@@ -30,7 +32,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 677,
-   "en": "winter"
+   "en": "winter",
+   "fa": "زمستان"
   },
   {
    "id": 821,
@@ -39,7 +42,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 821,
-   "en": "weather"
+   "en": "weather",
+   "fa": "هوای"
   },
   {
    "id": 1112,
@@ -48,7 +52,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1112,
-   "en": "rain"
+   "en": "rain",
+   "fa": "باران"
   },
   {
    "id": 1205,
@@ -57,7 +62,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1205,
-   "en": "ice, ice cream"
+   "en": "ice, ice cream",
+   "fa": "یخ"
   },
   {
    "id": 1638,
@@ -66,7 +72,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1638,
-   "en": "snow"
+   "en": "snow",
+   "fa": "برف"
   },
   {
    "id": 2402,
@@ -75,7 +82,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2402,
-   "en": "spring"
+   "en": "spring",
+   "fa": "بهار"
   },
   {
    "id": 2447,
@@ -84,7 +92,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2447,
-   "en": "jacket"
+   "en": "jacket",
+   "fa": "ژاکت"
   },
   {
    "id": 12338,
@@ -93,7 +102,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 12338,
-   "en": "umbrella"
+   "en": "umbrella",
+   "fa": "چتر"
   },
   {
    "id": 418,
@@ -102,7 +112,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 418,
-   "en": "air"
+   "en": "air",
+   "fa": "هوا"
   },
   {
    "id": 495,
@@ -111,7 +122,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 495,
-   "en": "degree"
+   "en": "degree",
+   "fa": "درجه"
   },
   {
    "id": 702,
@@ -120,7 +132,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 702,
-   "en": "sky, heaven"
+   "en": "sky, heaven",
+   "fa": "آسمان"
   },
   {
    "id": 858,
@@ -129,7 +142,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 858,
-   "en": "autumn, fall"
+   "en": "autumn, fall",
+   "fa": "پاییز"
   },
   {
    "id": 974,
@@ -138,7 +152,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 974,
-   "en": "wind"
+   "en": "wind",
+   "fa": "باد"
   },
   {
    "id": 1316,
@@ -147,7 +162,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1316,
-   "en": "temperature"
+   "en": "temperature",
+   "fa": "دما"
   },
   {
    "id": 1676,
@@ -156,7 +172,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 1676,
-   "en": "climate"
+   "en": "climate",
+   "fa": "اقلیم"
   },
   {
    "id": 2088,
@@ -165,7 +182,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2088,
-   "en": "heat"
+   "en": "heat",
+   "fa": "گرما"
   },
   {
    "id": 2813,
@@ -174,7 +192,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 2813,
-   "en": "cloud"
+   "en": "cloud",
+   "fa": "ابر"
   },
   {
    "id": 3543,
@@ -183,7 +202,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3543,
-   "en": "coat"
+   "en": "coat",
+   "fa": "پالتو"
   },
   {
    "id": 3890,
@@ -192,7 +212,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 3890,
-   "en": "lightning, flash"
+   "en": "lightning, flash",
+   "fa": "صاعقه"
   },
   {
    "id": 3905,
@@ -201,7 +222,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3905,
-   "en": "season (of the year)"
+   "en": "season (of the year)",
+   "fa": "فصل"
   },
   {
    "id": 4847,
@@ -210,7 +232,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 4847,
-   "en": "thunderstorm"
+   "en": "thunderstorm",
+   "fa": "رعد و برق"
   },
   {
    "id": 4879,
@@ -219,7 +242,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4879,
-   "en": "umbrella, screen"
+   "en": "umbrella, screen",
+   "fa": "چتر"
   },
   {
    "id": 7575,
@@ -228,7 +252,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 7575,
-   "en": "thunder"
+   "en": "thunder",
+   "fa": "رعد"
   },
   {
    "id": 13143,
@@ -237,7 +262,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 13143,
-   "en": "weather report"
+   "en": "weather report",
+   "fa": "پیش‌بینی هواشناسی"
   },
   {
    "id": "x89",
@@ -247,7 +273,8 @@
    "level": "A2",
    "rank": 50089,
    "en": "sunglasses",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "عینک آفتابی"
   },
   {
    "id": 1433,
@@ -256,7 +283,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 1433,
-   "en": "storm"
+   "en": "storm",
+   "fa": "طوفان"
   },
   {
    "id": 3062,
@@ -265,7 +293,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 3062,
-   "en": "fog, mist"
+   "en": "fog, mist",
+   "fa": "مه"
   },
   {
    "id": 3247,
@@ -274,7 +303,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 3247,
-   "en": "coldness"
+   "en": "coldness",
+   "fa": "سرد"
   },
   {
    "id": 9755,
@@ -283,7 +313,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 9755,
-   "en": "hail"
+   "en": "hail",
+   "fa": "درود"
   },
   {
    "id": 5277,
@@ -292,7 +323,8 @@
    "gender": "f",
    "level": "B2",
    "rank": 5277,
-   "en": "humidity, moisture"
+   "en": "humidity, moisture",
+   "fa": "رطوبت"
   }
  ]
 }

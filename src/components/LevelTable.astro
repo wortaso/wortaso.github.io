@@ -1,0 +1,201 @@
+---
+// Word table for the level lists (A1, A2, B1) in English, German and Persian.
+// The lists have up to 1,500 rows, so the rows carry short class names styled
+// below instead of utility classes (keeps the HTML about half the size).
+// It also carries the print stylesheet: printing a level page gives a clean
+// numbered list without menu, footer and download boxes (mark other parts of
+// the page that shouldn't print with "no-print").
+import type { LevelWord } from "@/data/levels";
+
+interface Props {
+  words: LevelWord[];
+  lang: "en" | "de" | "fa";
+}
+const { words, lang } = Astro.props;
+
+const labels = {
+  en: { word: "Word", meaning: "English", plural: "pl." },
+  de: { word: "Wort", meaning: "Englisch", plural: "Pl." },
+  fa: { word: "لغت آلمانی", meaning: "معنی فارسی", plural: "pl." },
+}[lang];
+
+const isFa = lang === "fa";
+const meaningLang = isFa ? "fa" : "en";
+const num = (n: number) => (isFa ? n.toLocaleString("fa-IR") : String(n));
+const articleClass = { m: "art-der", f: "art-die", pl: "art-die", ne: "art-das" };
+---
+
+<div class="level-table overflow-x-auto rounded-xl border border-border">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col" class="n">#</th>
+        <th scope="col">{labels.word}<span class="m-only"> / {labels.meaning}</span></th>
+        <th scope="col" class="mc">{labels.meaning}</th>
+        {isFa && <th scope="col" class="ec">English</th>}
+      </tr>
+    </thead>
+    <tbody>
+      {
+        words.map((w, i) => {
+          const meaning = isFa ? w.fa : w.en;
+          return (
+            <tr>
+              <td class="n">{num(i + 1)}</td>
+              <td>
+                <span class="w" lang="de" dir="ltr">
+                  <span class={`art ${articleClass[w.gender]}`}>{w.article}</span> <strong>{w.word}</strong>
+                  {w.gender === "pl" && <small> ({labels.plural})</small>}
+                </span>
+                <span class="m" lang={meaningLang}>{meaning}</span>
+              </td>
+              <td class="mc" lang={meaningLang}>{meaning}</td>
+              {isFa && <td class="ec" lang="en" dir="ltr">{w.en}</td>}
+            </tr>
+          );
+        })
+      }
+    </tbody>
+  </table>
+</div>
+
+<style is:global>
+  .level-table table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: start;
+  }
+  .level-table thead tr {
+    border-bottom: 1px solid var(--border);
+    background: color-mix(in oklab, var(--muted) 50%, transparent);
+  }
+  .level-table th {
+    padding: 0.75rem;
+    text-align: start;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--muted-foreground);
+  }
+  .level-table tbody tr {
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .level-table tbody tr:last-child {
+    border-bottom: 0;
+  }
+  .level-table td {
+    padding: 0.625rem 0.75rem;
+    overflow-wrap: anywhere;
+  }
+  .level-table .n {
+    width: 1px;
+    white-space: nowrap;
+    overflow-wrap: normal;
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--muted-foreground);
+  }
+  .level-table strong {
+    color: var(--foreground);
+  }
+  .level-table small,
+  .level-table .m,
+  .level-table .mc,
+  .level-table .ec {
+    color: var(--muted-foreground);
+  }
+  .level-table .w,
+  .level-table .m {
+    display: block;
+  }
+  .level-table .m {
+    font-size: 0.875rem;
+  }
+  .level-table .mc,
+  .level-table .ec {
+    display: none;
+  }
+  /* The German word and the English meaning are LTR text inside RTL Persian pages. */
+  [dir="rtl"] .level-table .w,
+  [dir="rtl"] .level-table .ec {
+    text-align: right;
+  }
+  [dir="rtl"] .level-table .mc {
+    color: var(--foreground);
+  }
+  @media (min-width: 640px) {
+    .level-table th,
+    .level-table td {
+      padding-inline: 1rem;
+    }
+    .level-table .m,
+    .level-table .m-only {
+      display: none;
+    }
+    .level-table .mc {
+      display: table-cell;
+    }
+  }
+  @media (min-width: 768px) {
+    .level-table .ec {
+      display: table-cell;
+    }
+  }
+
+  @media print {
+    @page {
+      margin: 1.5cm 1.2cm;
+    }
+    nav,
+    footer,
+    .wb-box,
+    .no-print,
+    #cookie-consent-banner,
+    .pointer-events-none.fixed {
+      display: none !important;
+    }
+    html,
+    body {
+      background: #fff !important;
+    }
+    body * {
+      color: #000 !important;
+    }
+    main {
+      padding-top: 0 !important;
+    }
+    .level-table {
+      overflow: visible !important;
+      border-color: #ccc !important;
+    }
+    .level-table thead {
+      display: table-header-group;
+    }
+    .level-table thead tr {
+      background: none !important;
+    }
+    .level-table tr {
+      break-inside: avoid;
+      border-color: #ddd !important;
+    }
+    .level-table td,
+    .level-table th {
+      padding-top: 0.2rem !important;
+      padding-bottom: 0.2rem !important;
+      font-size: 10.5pt;
+    }
+    .level-table .art-der {
+      color: #2f6fde !important;
+    }
+    .level-table .art-die {
+      color: #d6457a !important;
+    }
+    .level-table .art-das {
+      color: #b38806 !important;
+    }
+    .level-table .art {
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+  }
+</style>

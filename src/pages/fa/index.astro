@@ -2,6 +2,10 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import DownloadBox from "@/components/DownloadBox.astro";
 import FaFont from "@/components/FaFont.astro";
+import { levelWords, levelTotals } from "@/data/levels";
+import { publishedTopics } from "@/data/topics";
+
+const fmt = (n: number) => n.toLocaleString("fa-IR");
 
 const metadata = {
   title: "Wortaso: اپلیکیشن یادگیری لغات آلمانی با معنی فارسی",
@@ -50,10 +54,32 @@ const features = [
     <h2 class="mt-12 mb-4 text-2xl font-bold tracking-tight">منابع رایگان به فارسی</h2>
     <ul class="mb-8 space-y-3">
       <li>
+        <a href="/fa/loghat-almani-mozooi/" class="font-semibold text-primary hover:underline"
+          >لغات آلمانی موضوعی با معنی فارسی</a
+        >
+        <span class="block text-sm text-muted-foreground"
+          >{fmt(publishedTopics.length)} موضوع از زندگی روزمره در آلمان: سوپرمارکت، دکتر، خانه، کار، ادارات و رانندگی.</span
+        >
+      </li>
+      <li>
         <a href="/fa/loghat-almani-a1/" class="font-semibold text-primary hover:underline"
           >لغات آلمانی سطح A1 با آرتیکل و معنی فارسی</a
         >
-        <span class="block text-sm text-muted-foreground">۳۸۸ اسم پرکاربرد، به ترتیب کاربرد.</span>
+        <span class="block text-sm text-muted-foreground">{fmt(levelWords.a1.length)} اسم پرکاربرد، به ترتیب کاربرد.</span>
+      </li>
+      <li>
+        <a href="/fa/loghat-almani-a2/" class="font-semibold text-primary hover:underline"
+          >لغات آلمانی سطح A2 با آرتیکل و معنی فارسی</a
+        >
+        <span class="block text-sm text-muted-foreground">{fmt(levelWords.a2.length)} اسم، به ترتیب کاربرد.</span>
+      </li>
+      <li>
+        <a href="/fa/loghat-almani-b1/" class="font-semibold text-primary hover:underline"
+          >{fmt(levelWords.b1.length)} لغت پرکاربرد آلمانی سطح B1</a
+        >
+        <span class="block text-sm text-muted-foreground"
+          >پرکاربردترین‌ها از میان {fmt(levelTotals.b1)} اسم سطح B1.</span
+        >
       </li>
       <li>
         <a href="/fa/article-almani/" class="font-semibold text-primary hover:underline"

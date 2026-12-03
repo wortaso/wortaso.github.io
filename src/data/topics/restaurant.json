@@ -12,7 +12,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 122,
-   "en": "place, space, square"
+   "en": "place, space, square",
+   "fa": "مکان"
   },
   {
    "id": 182,
@@ -21,7 +22,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 182,
-   "en": "water"
+   "en": "water",
+   "fa": "آب"
   },
   {
    "id": 653,
@@ -30,7 +32,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 653,
-   "en": "map, card, ticket"
+   "en": "map, card, ticket",
+   "fa": "نقشه"
   },
   {
    "id": 666,
@@ -39,7 +42,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 666,
-   "en": "coffee"
+   "en": "coffee",
+   "fa": "قهوه"
   },
   {
    "id": 687,
@@ -48,7 +52,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 687,
-   "en": "table"
+   "en": "table",
+   "fa": "جدول"
   },
   {
    "id": 694,
@@ -57,7 +62,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 694,
-   "en": "beer"
+   "en": "beer",
+   "fa": "آبجو"
   },
   {
    "id": 1036,
@@ -66,7 +72,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1036,
-   "en": "meat"
+   "en": "meat",
+   "fa": "گوشت"
   },
   {
    "id": 1091,
@@ -75,7 +82,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1091,
-   "en": "wine"
+   "en": "wine",
+   "fa": "شراب"
   },
   {
    "id": 1205,
@@ -84,7 +92,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1205,
-   "en": "ice, ice cream"
+   "en": "ice, ice cream",
+   "fa": "یخ"
   },
   {
    "id": 1373,
@@ -93,7 +102,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 1373,
-   "en": "restaurant"
+   "en": "restaurant",
+   "fa": "رستوران"
   },
   {
    "id": 1535,
@@ -102,7 +112,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1535,
-   "en": "cake"
+   "en": "cake",
+   "fa": "کیک"
   },
   {
    "id": 1632,
@@ -111,7 +122,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1632,
-   "en": "cook (person)"
+   "en": "cook (person)",
+   "fa": "سرآشپز"
   },
   {
    "id": 1643,
@@ -120,7 +132,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 1643,
-   "en": "tea"
+   "en": "tea",
+   "fa": "چای"
   },
   {
    "id": 1791,
@@ -129,7 +142,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 1791,
-   "en": "bottle"
+   "en": "bottle",
+   "fa": "شیشه"
   },
   {
    "id": 2041,
@@ -138,7 +152,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 2041,
-   "en": "fish"
+   "en": "fish",
+   "fa": "ماهی"
   },
   {
    "id": 2209,
@@ -147,7 +162,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 2209,
-   "en": "pizza"
+   "en": "pizza",
+   "fa": "پیتزا"
   },
   {
    "id": 2483,
@@ -156,7 +172,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 2483,
-   "en": "cafe, coffee shop"
+   "en": "cafe, coffee shop",
+   "fa": "کافه"
   },
   {
    "id": 3020,
@@ -165,7 +182,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3020,
-   "en": "toilet, restroom"
+   "en": "toilet, restroom",
+   "fa": "توالت"
   },
   {
    "id": 3193,
@@ -174,7 +192,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 3193,
-   "en": "salad, lettuce"
+   "en": "salad, lettuce",
+   "fa": "سالاد"
   },
   {
    "id": 3241,
@@ -183,7 +202,8 @@
    "gender": "ne",
    "level": "A1",
    "rank": 3241,
-   "en": "drink, beverage"
+   "en": "drink, beverage",
+   "fa": "نوشیدنی"
   },
   {
    "id": 3265,
@@ -192,7 +212,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 3265,
-   "en": "plate"
+   "en": "plate",
+   "fa": "تغزیه"
   },
   {
    "id": 3677,
@@ -201,7 +222,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 3677,
-   "en": "juice"
+   "en": "juice",
+   "fa": "آب‌میوه"
   },
   {
    "id": 3868,
@@ -210,7 +232,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 3868,
-   "en": "soup"
+   "en": "soup",
+   "fa": "سوپ"
   },
   {
    "id": 10073,
@@ -219,7 +242,8 @@
    "gender": "m",
    "level": "A1",
    "rank": 10073,
-   "en": "dessert"
+   "en": "dessert",
+   "fa": "دسر"
   },
   {
    "id": 13253,
@@ -228,7 +252,8 @@
    "gender": "f",
    "level": "A1",
    "rank": 13253,
-   "en": "waitress"
+   "en": "waitress",
+   "fa": "گارسون"
   },
   {
    "id": "x1",
@@ -238,7 +263,8 @@
    "level": "A1",
    "rank": 50001,
    "en": "glass, jar",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "لیوان، شیشه"
   },
   {
    "id": 701,
@@ -247,7 +273,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 701,
-   "en": "dish (food), court (law)"
+   "en": "dish (food), court (law)",
+   "fa": "دادگاه"
   },
   {
    "id": 887,
@@ -256,7 +283,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 887,
-   "en": "guest"
+   "en": "guest",
+   "fa": "مهمان"
   },
   {
    "id": 1167,
@@ -265,7 +293,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 1167,
-   "en": "bill, invoice"
+   "en": "bill, invoice",
+   "fa": "فاکتور"
   },
   {
    "id": 3281,
@@ -274,7 +303,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 3281,
-   "en": "order (e.g., goods), reservation"
+   "en": "order (e.g., goods), reservation",
+   "fa": "سفارش"
   },
   {
    "id": 4621,
@@ -283,7 +313,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4621,
-   "en": "fries, chips"
+   "en": "fries, chips",
+   "fa": "چیپس"
   },
   {
    "id": 4623,
@@ -292,7 +323,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 4623,
-   "en": "portion, serving"
+   "en": "portion, serving",
+   "fa": "خدمت کردن"
   },
   {
    "id": 4776,
@@ -301,7 +333,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 4776,
-   "en": "menu"
+   "en": "menu",
+   "fa": "منو"
   },
   {
    "id": 4931,
@@ -310,7 +343,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 4931,
-   "en": "waiter"
+   "en": "waiter",
+   "fa": "گارسون"
   },
   {
    "id": 5017,
@@ -319,7 +353,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5017,
-   "en": "pub"
+   "en": "pub",
+   "fa": "انتشار"
   },
   {
    "id": 5434,
@@ -328,7 +363,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 5434,
-   "en": "service, operation (of a device), waitress, waiter"
+   "en": "service, operation (of a device), waitress, waiter",
+   "fa": "عملکرد"
   },
   {
    "id": 7079,
@@ -337,7 +373,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 7079,
-   "en": "vegetarian"
+   "en": "vegetarian",
+   "fa": "گیاه‌خوار"
   },
   {
    "id": 7179,
@@ -346,7 +383,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 7179,
-   "en": "tip (gratuity)"
+   "en": "tip (gratuity)",
+   "fa": "نوک"
   },
   {
    "id": 8190,
@@ -355,7 +393,8 @@
    "gender": "m",
    "level": "A2",
    "rank": 8190,
-   "en": "snack, snack bar"
+   "en": "snack, snack bar",
+   "fa": "اسنک‌بار"
   },
   {
    "id": 8547,
@@ -364,7 +403,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 8547,
-   "en": "dessert"
+   "en": "dessert",
+   "fa": "دسر"
   },
   {
    "id": 9109,
@@ -373,7 +413,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 9109,
-   "en": "allergy"
+   "en": "allergy",
+   "fa": "آلرژی"
   },
   {
    "id": 10258,
@@ -382,7 +423,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 10258,
-   "en": "menu"
+   "en": "menu",
+   "fa": "منو"
   },
   {
    "id": 10525,
@@ -391,7 +433,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 10525,
-   "en": "female cook"
+   "en": "female cook",
+   "fa": "پختن"
   },
   {
    "id": 10551,
@@ -400,7 +443,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 10551,
-   "en": "reservation"
+   "en": "reservation",
+   "fa": "رزرو"
   },
   {
    "id": 11690,
@@ -409,7 +453,8 @@
    "gender": "ne",
    "level": "A2",
    "rank": 11690,
-   "en": "cutlery, silverware"
+   "en": "cutlery, silverware",
+   "fa": "قاشق و چنگال"
   },
   {
    "id": 14969,
@@ -418,7 +463,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 14969,
-   "en": "appetizer"
+   "en": "appetizer",
+   "fa": "مخلفه"
   },
   {
    "id": 19397,
@@ -427,7 +473,8 @@
    "gender": "f",
    "level": "A2",
    "rank": 19397,
-   "en": "napkin"
+   "en": "napkin",
+   "fa": "دستمال سفره"
   },
   {
    "id": "x29",
@@ -437,7 +484,8 @@
    "level": "A2",
    "rank": 50029,
    "en": "main course",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "غذای اصلی"
   },
   {
    "id": "x30",
@@ -447,7 +495,8 @@
    "level": "A2",
    "rank": 50030,
    "en": "main course",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "غذای اصلی"
   },
   {
    "id": "x31",
@@ -457,7 +506,8 @@
    "level": "A2",
    "rank": 50031,
    "en": "dessert",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "دسر"
   },
   {
    "id": "x32",
@@ -467,7 +517,8 @@
    "level": "A2",
    "rank": 50032,
    "en": "dish, food",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "غذا"
   },
   {
    "id": "x33",
@@ -477,7 +528,8 @@
    "level": "A2",
    "rank": 50033,
    "en": "drinks menu",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "منوی نوشیدنی"
   },
   {
    "id": "x34",
@@ -487,7 +539,8 @@
    "level": "A2",
    "rank": 50034,
    "en": "bar",
-   "notInApp": true
+   "notInApp": true,
+   "fa": "بار، کافه‌بار"
   },
   {
    "id": 1363,
@@ -496,7 +549,8 @@
    "gender": "m",
    "level": "B1",
    "rank": 1363,
-   "en": "taste, flavor"
+   "en": "taste, flavor",
+   "fa": "طعم"
   },
   {
    "id": 7320,
@@ -505,7 +559,8 @@
    "gender": "f",
    "level": "B1",
    "rank": 7320,
-   "en": "side dish"
+   "en": "side dish",
+   "fa": "پیش‌غذا"
   }
  ]
 }
