@@ -45,14 +45,7 @@ export const TOPIC_ORDER = [
 ] as const;
 
 // Topics that are live. Batch 2 goes live by adding its slugs here.
-export const PUBLISHED_TOPICS: string[] = [
-  "supermarket",
-  "doctor",
-  "apartment",
-  "work",
-  "authorities",
-  "gym",
-];
+export const PUBLISHED_TOPICS: string[] = [...TOPIC_ORDER];
 
 // A short, practical tip for learners living in Germany, shown under the intro.
 export const TOPIC_TIPS: Record<string, string> = {
