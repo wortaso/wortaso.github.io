@@ -10,6 +10,11 @@ export async function getStaticPaths() {
     post.data.tags?.forEach((tag) => {
       tags.add(tag);
       tags.add(tag.toLowerCase());
+      // Links to multi-word tags ("deutscher Artikel") were cut at the space,
+      // so Google also knows the first word alone (/de/blog/tags/deutscher).
+      const first = tag.split(" ")[0];
+      tags.add(first);
+      tags.add(first.toLowerCase());
     }),
   );
   return [{ params: { tag: undefined } }, ...[...tags].map((tag) => ({ params: { tag } }))];
