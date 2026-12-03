@@ -27,3 +27,16 @@ export function getAlternatePath(url: URL): string {
     if (lang === "de") return base;
     return `/de${url.pathname}`;
 }
+
+// Persian pages (/fa/) are a small standalone section: they have their own menu and
+// footer labels, but no translation of the rest of the site.
+export type PageLang = Lang | "fa";
+
+export function getPageLang(url: URL): PageLang {
+    return url.pathname === "/fa" || url.pathname.startsWith("/fa/") ? "fa" : getLangFromUrl(url);
+}
+
+export const fa = {
+    nav: { home: "خانه", a1: "لغات A1", articles: "آرتیکل‌ها", download: "دانلود" },
+    footer: { privacy: "حریم خصوصی", terms: "شرایط استفاده", impressum: "اطلاعات حقوقی", copyright: "تمامی حقوق محفوظ است." },
+};

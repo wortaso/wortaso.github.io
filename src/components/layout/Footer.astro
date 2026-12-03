@@ -1,9 +1,10 @@
 ---
 import { siteConfig } from "@/config/site";
-import { getLangFromUrl, useTranslations, getLocalizedPath } from "@/i18n";
+import { getLangFromUrl, getPageLang, useTranslations, getLocalizedPath, fa } from "@/i18n";
 
 const lang = getLangFromUrl(Astro.url);
-const t = useTranslations(lang);
+// Persian pages link to the English legal pages, with Persian labels.
+const t = getPageLang(Astro.url) === "fa" ? fa : useTranslations(lang);
 ---
 
 <footer class="mt-20 border-t border-border bg-card">

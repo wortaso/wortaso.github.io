@@ -15,6 +15,7 @@ export default defineConfig({
         locales: {
           en: "en-US",
           de: "de-DE",
+          fa: "fa",
         },
       },
       filter: (page) =>

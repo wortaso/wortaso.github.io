@@ -1,35 +1,40 @@
 ---
-import { getLangFromUrl, getAlternatePath, languages, type Lang } from "@/i18n";
+import { getLangFromUrl, getPageLang, getAlternatePath } from "@/i18n";
 
 interface Props {
   alternateHref?: string;
 }
 
 const { alternateHref } = Astro.props;
+const pageLang = getPageLang(Astro.url);
 const lang = getLangFromUrl(Astro.url);
 const computedAlternate = getAlternatePath(Astro.url);
-const langCodes = Object.keys(languages) as Lang[];
+
+// EN and DE link to the page's translation; the Persian section is standalone,
+// so FA always links to its start page (and EN/DE link home from there).
+const otherSite = alternateHref ?? computedAlternate;
+const items = [
+  { code: "en", label: "English", href: pageLang === "fa" ? "/" : lang === "en" ? Astro.url.pathname : otherSite },
+  { code: "de", label: "Deutsch", href: pageLang === "fa" ? "/de/" : lang === "de" ? Astro.url.pathname : otherSite },
+  { code: "fa", label: "فارسی", href: pageLang === "fa" ? Astro.url.pathname : "/fa/" },
+];
 ---
 
-<div class="flex items-center gap-1 text-xs font-semibold">
+<div class="flex items-center gap-1 text-xs font-semibold" dir="ltr">
   {
-    langCodes.map((code) => {
-      const href = code === lang
-        ? Astro.url.pathname
-        : (alternateHref ?? computedAlternate);
-      return (
-        <a
-          href={href}
-          class={`px-2 py-1 rounded transition-colors ${
-            lang === code
-              ? "bg-primary text-white"
-              : "text-muted-foreground hover:text-foreground hover:bg-muted"
-          }`}
-          aria-label={`Switch to ${languages[code]}`}
-        >
-          {code.toUpperCase()}
-        </a>
-      );
-    })
+    items.map(({ code, label, href }) => (
+      <a
+        href={href}
+        lang={code}
+        class={`px-2 py-1 rounded transition-colors ${
+          pageLang === code
+            ? "bg-primary text-white"
+            : "text-muted-foreground hover:text-foreground hover:bg-muted"
+        }`}
+        aria-label={label}
+      >
+        {code.toUpperCase()}
+      </a>
+    ))
   }
 </div>

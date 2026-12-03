@@ -1,0 +1,3106 @@
+[
+ {
+  "word": "Mal",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بار (مثل 'یک بار', 'چند بار')",
+  "en": "time (as in 'one time', 'many times')",
+  "rank": 13
+ },
+ {
+  "word": "Zeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "زمان",
+  "en": "time",
+  "rank": 27
+ },
+ {
+  "word": "Jahr",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سال",
+  "en": "year",
+  "rank": 40
+ },
+ {
+  "word": "Mann",
+  "article": "der",
+  "gender": "m",
+  "fa": "مرد",
+  "en": "man, husband",
+  "rank": 51
+ },
+ {
+  "word": "Tag",
+  "article": "der",
+  "gender": "m",
+  "fa": "روز",
+  "en": "day",
+  "rank": 58
+ },
+ {
+  "word": "Deutsch",
+  "article": "das",
+  "gender": "ne",
+  "fa": "آلمانی",
+  "en": "German (language)",
+  "rank": 64
+ },
+ {
+  "word": "Ende",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پایان",
+  "en": "end",
+  "rank": 65
+ },
+ {
+  "word": "Uhr",
+  "article": "die",
+  "gender": "f",
+  "fa": "ساعت",
+  "en": "clock, o'clock",
+  "rank": 67
+ },
+ {
+  "word": "Frau",
+  "article": "die",
+  "gender": "f",
+  "fa": "زن",
+  "en": "woman, wife, Mrs.",
+  "rank": 69
+ },
+ {
+  "word": "Stadt",
+  "article": "die",
+  "gender": "f",
+  "fa": "شهر",
+  "en": "city, town",
+  "rank": 70
+ },
+ {
+  "word": "Leute",
+  "article": "die",
+  "gender": "pl",
+  "fa": "مردم",
+  "en": "people",
+  "rank": 74
+ },
+ {
+  "word": "Kind",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کودک",
+  "en": "child",
+  "rank": 80
+ },
+ {
+  "word": "Geld",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پول",
+  "en": "money",
+  "rank": 81
+ },
+ {
+  "word": "Teil",
+  "article": "der",
+  "gender": "m",
+  "fa": "بخش",
+  "en": "part",
+  "rank": 84
+ },
+ {
+  "word": "Arbeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "کار",
+  "en": "work, job",
+  "rank": 91
+ },
+ {
+  "word": "Frage",
+  "article": "die",
+  "gender": "f",
+  "fa": "سؤال",
+  "en": "question",
+  "rank": 92
+ },
+ {
+  "word": "Seite",
+  "article": "die",
+  "gender": "f",
+  "fa": "صفحه",
+  "en": "page, side",
+  "rank": 113
+ },
+ {
+  "word": "Spiel",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بازی",
+  "en": "game, play",
+  "rank": 114
+ },
+ {
+  "word": "Land",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کشور",
+  "en": "country, land",
+  "rank": 120
+ },
+ {
+  "word": "Platz",
+  "article": "der",
+  "gender": "m",
+  "fa": "مکان",
+  "en": "place, space, square",
+  "rank": 122
+ },
+ {
+  "word": "Morgen",
+  "article": "der",
+  "gender": "m",
+  "fa": "صبح",
+  "en": "morning",
+  "rank": 130
+ },
+ {
+  "word": "Euro",
+  "article": "der",
+  "gender": "m",
+  "fa": "یورو",
+  "en": "Euro",
+  "rank": 134
+ },
+ {
+  "word": "Familie",
+  "article": "die",
+  "gender": "f",
+  "fa": "خانواده",
+  "en": "family",
+  "rank": 137
+ },
+ {
+  "word": "Haus",
+  "article": "das",
+  "gender": "ne",
+  "fa": "خانه",
+  "en": "house",
+  "rank": 138
+ },
+ {
+  "word": "Bild",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تصویر",
+  "en": "picture",
+  "rank": 140
+ },
+ {
+  "word": "Minute",
+  "article": "die",
+  "gender": "f",
+  "fa": "دقیقه",
+  "en": "minute",
+  "rank": 147
+ },
+ {
+  "word": "Polizei",
+  "article": "die",
+  "gender": "f",
+  "fa": "پلیس",
+  "en": "police",
+  "rank": 148
+ },
+ {
+  "word": "Woche",
+  "article": "die",
+  "gender": "f",
+  "fa": "هفته",
+  "en": "week",
+  "rank": 154
+ },
+ {
+  "word": "Name",
+  "article": "der",
+  "gender": "m",
+  "fa": "نام",
+  "en": "name",
+  "rank": 158
+ },
+ {
+  "word": "Problem",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مشکل",
+  "en": "problem",
+  "rank": 159
+ },
+ {
+  "word": "Nacht",
+  "article": "die",
+  "gender": "f",
+  "fa": "شب",
+  "en": "night",
+  "rank": 161
+ },
+ {
+  "word": "Stunde",
+  "article": "die",
+  "gender": "f",
+  "fa": "ساعت",
+  "en": "hour",
+  "rank": 163
+ },
+ {
+  "word": "Schule",
+  "article": "die",
+  "gender": "f",
+  "fa": "مدرسه",
+  "en": "school",
+  "rank": 171
+ },
+ {
+  "word": "Abend",
+  "article": "der",
+  "gender": "m",
+  "fa": "عصر",
+  "en": "evening",
+  "rank": 177
+ },
+ {
+  "word": "Musik",
+  "article": "die",
+  "gender": "f",
+  "fa": "موسیقی",
+  "en": "music",
+  "rank": 181
+ },
+ {
+  "word": "Wasser",
+  "article": "das",
+  "gender": "ne",
+  "fa": "آب",
+  "en": "water",
+  "rank": 182
+ },
+ {
+  "word": "Auto",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ماشین",
+  "en": "car",
+  "rank": 190
+ },
+ {
+  "word": "Hand",
+  "article": "die",
+  "gender": "f",
+  "fa": "دست",
+  "en": "hand",
+  "rank": 194
+ },
+ {
+  "word": "Kopf",
+  "article": "der",
+  "gender": "m",
+  "fa": "سر",
+  "en": "head",
+  "rank": 195
+ },
+ {
+  "word": "Person",
+  "article": "die",
+  "gender": "f",
+  "fa": "شخص",
+  "en": "person",
+  "rank": 201
+ },
+ {
+  "word": "Alter",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سن",
+  "en": "age",
+  "rank": 208
+ },
+ {
+  "word": "Anfang",
+  "article": "der",
+  "gender": "m",
+  "fa": "آغاز",
+  "en": "beginning",
+  "rank": 209
+ },
+ {
+  "word": "Mutter",
+  "article": "die",
+  "gender": "f",
+  "fa": "مادر",
+  "en": "mother",
+  "rank": 216
+ },
+ {
+  "word": "Auge",
+  "article": "das",
+  "gender": "ne",
+  "fa": "چشم",
+  "en": "eye",
+  "rank": 217
+ },
+ {
+  "word": "Glück",
+  "article": "das",
+  "gender": "ne",
+  "fa": "شادی",
+  "en": "luck, happiness",
+  "rank": 230
+ },
+ {
+  "word": "Herr",
+  "article": "der",
+  "gender": "m",
+  "fa": "آقا",
+  "en": "Mr., sir, gentleman",
+  "rank": 231
+ },
+ {
+  "word": "Hilfe",
+  "article": "die",
+  "gender": "f",
+  "fa": "کمک",
+  "en": "help, aid",
+  "rank": 232
+ },
+ {
+  "word": "Film",
+  "article": "der",
+  "gender": "m",
+  "fa": "فیلم",
+  "en": "film, movie",
+  "rank": 239
+ },
+ {
+  "word": "Buch",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کتاب",
+  "en": "book",
+  "rank": 247
+ },
+ {
+  "word": "Ding",
+  "article": "das",
+  "gender": "ne",
+  "fa": "چیز",
+  "en": "thing",
+  "rank": 248
+ },
+ {
+  "word": "Sohn",
+  "article": "der",
+  "gender": "m",
+  "fa": "پسر",
+  "en": "son",
+  "rank": 251
+ },
+ {
+  "word": "Spass",
+  "article": "der",
+  "gender": "m",
+  "fa": "سرگرم‌کننده",
+  "en": "fun",
+  "rank": 252
+ },
+ {
+  "word": "Wort",
+  "article": "das",
+  "gender": "ne",
+  "fa": "واژه",
+  "en": "word",
+  "rank": 254
+ },
+ {
+  "word": "Mädchen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دختران",
+  "en": "girl",
+  "rank": 258
+ },
+ {
+  "word": "Vater",
+  "article": "der",
+  "gender": "m",
+  "fa": "پدر",
+  "en": "father",
+  "rank": 259
+ },
+ {
+  "word": "Idee",
+  "article": "die",
+  "gender": "f",
+  "fa": "ایده",
+  "en": "idea",
+  "rank": 266
+ },
+ {
+  "word": "Freund",
+  "article": "der",
+  "gender": "m",
+  "fa": "دوست",
+  "en": "friend (male)",
+  "rank": 276
+ },
+ {
+  "word": "Preis",
+  "article": "der",
+  "gender": "m",
+  "fa": "قیمت",
+  "en": "price, prize",
+  "rank": 296
+ },
+ {
+  "word": "März",
+  "article": "der",
+  "gender": "m",
+  "fa": "مارس",
+  "en": "March",
+  "rank": 305
+ },
+ {
+  "word": "Junge",
+  "article": "der",
+  "gender": "m",
+  "fa": "پسر",
+  "en": "boy",
+  "rank": 317
+ },
+ {
+  "word": "Moment",
+  "article": "der",
+  "gender": "m",
+  "fa": "فقط یک لحظه",
+  "en": "moment",
+  "rank": 318
+ },
+ {
+  "word": "April",
+  "article": "der",
+  "gender": "m",
+  "fa": "آوریل",
+  "en": "April",
+  "rank": 325
+ },
+ {
+  "word": "Juli",
+  "article": "der",
+  "gender": "m",
+  "fa": "تیر",
+  "en": "July",
+  "rank": 332
+ },
+ {
+  "word": "Juni",
+  "article": "der",
+  "gender": "m",
+  "fa": "ژوئن",
+  "en": "June",
+  "rank": 333
+ },
+ {
+  "word": "Oktober",
+  "article": "der",
+  "gender": "m",
+  "fa": "اکتبر",
+  "en": "October",
+  "rank": 336
+ },
+ {
+  "word": "Stück",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تکه",
+  "en": "piece, bit, item",
+  "rank": 349
+ },
+ {
+  "word": "Sommer",
+  "article": "der",
+  "gender": "m",
+  "fa": "تابستان",
+  "en": "summer",
+  "rank": 355
+ },
+ {
+  "word": "Tochter",
+  "article": "die",
+  "gender": "f",
+  "fa": "دختر",
+  "en": "daughter",
+  "rank": 357
+ },
+ {
+  "word": "Wohnung",
+  "article": "die",
+  "gender": "f",
+  "fa": "آپارتمان، خانه",
+  "en": "apartment",
+  "rank": 358
+ },
+ {
+  "word": "Sprache",
+  "article": "die",
+  "gender": "f",
+  "fa": "زبان",
+  "en": "language",
+  "rank": 364
+ },
+ {
+  "word": "Bad",
+  "article": "das",
+  "gender": "ne",
+  "fa": "حمام",
+  "en": "bath, bathroom",
+  "rank": 368
+ },
+ {
+  "word": "Fehler",
+  "article": "der",
+  "gender": "m",
+  "fa": "خطا",
+  "en": "mistake, error",
+  "rank": 371
+ },
+ {
+  "word": "Meter",
+  "article": "der",
+  "gender": "m",
+  "fa": "متر",
+  "en": "meter",
+  "rank": 375
+ },
+ {
+  "word": "Km",
+  "article": "der",
+  "gender": "m",
+  "fa": "کیلومتر",
+  "en": "kilometer(s)",
+  "rank": 382
+ },
+ {
+  "word": "Tv",
+  "article": "der",
+  "gender": "m",
+  "fa": "تلویزیون",
+  "en": "TV, television",
+  "rank": 385
+ },
+ {
+  "word": "Antwort",
+  "article": "die",
+  "gender": "f",
+  "fa": "پاسخ",
+  "en": "answer",
+  "rank": 389
+ },
+ {
+  "word": "Bahn",
+  "article": "die",
+  "gender": "f",
+  "fa": "راه‌آهن",
+  "en": "train, railway, path",
+  "rank": 390
+ },
+ {
+  "word": "Dezember",
+  "article": "der",
+  "gender": "m",
+  "fa": "دسامبر",
+  "en": "December",
+  "rank": 392
+ },
+ {
+  "word": "Gesicht",
+  "article": "das",
+  "gender": "ne",
+  "fa": "صورت",
+  "en": "face",
+  "rank": 393
+ },
+ {
+  "word": "Monat",
+  "article": "der",
+  "gender": "m",
+  "fa": "ماه",
+  "en": "month",
+  "rank": 394
+ },
+ {
+  "word": "Januar",
+  "article": "der",
+  "gender": "m",
+  "fa": "ژانویه",
+  "en": "January",
+  "rank": 403
+ },
+ {
+  "word": "Foto",
+  "article": "das",
+  "gender": "ne",
+  "fa": "عکس",
+  "en": "photo",
+  "rank": 413
+ },
+ {
+  "word": "Bruder",
+  "article": "der",
+  "gender": "m",
+  "fa": "برادر",
+  "en": "brother",
+  "rank": 423
+ },
+ {
+  "word": "Februar",
+  "article": "der",
+  "gender": "m",
+  "fa": "فوریه",
+  "en": "February",
+  "rank": 424
+ },
+ {
+  "word": "Fussball",
+  "article": "der",
+  "gender": "m",
+  "fa": "فوتبال",
+  "en": "football, soccer",
+  "rank": 425
+ },
+ {
+  "word": "Sonntag",
+  "article": "der",
+  "gender": "m",
+  "fa": "یکشنبه",
+  "en": "Sunday",
+  "rank": 437
+ },
+ {
+  "word": "Punkt",
+  "article": "der",
+  "gender": "m",
+  "fa": "نقطه",
+  "en": "point, dot, period",
+  "rank": 449
+ },
+ {
+  "word": "Freundin",
+  "article": "die",
+  "gender": "f",
+  "fa": "دوست‌دختر",
+  "en": "girlfriend, female friend",
+  "rank": 459
+ },
+ {
+  "word": "Licht",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سبک",
+  "en": "light",
+  "rank": 461
+ },
+ {
+  "word": "Markt",
+  "article": "der",
+  "gender": "m",
+  "fa": "بازار",
+  "en": "market",
+  "rank": 462
+ },
+ {
+  "word": "Schüler",
+  "article": "der",
+  "gender": "m",
+  "fa": "دانش‌آموزان",
+  "en": "student",
+  "rank": 479
+ },
+ {
+  "word": "Text",
+  "article": "der",
+  "gender": "m",
+  "fa": "متن",
+  "en": "text",
+  "rank": 482
+ },
+ {
+  "word": "Zeitung",
+  "article": "die",
+  "gender": "f",
+  "fa": "روزنامه",
+  "en": "newspaper",
+  "rank": 487
+ },
+ {
+  "word": "Sport",
+  "article": "der",
+  "gender": "m",
+  "fa": "ورزش",
+  "en": "sport",
+  "rank": 500
+ },
+ {
+  "word": "Zimmer",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اتاق",
+  "en": "room",
+  "rank": 501
+ },
+ {
+  "word": "Wochenende",
+  "article": "das",
+  "gender": "ne",
+  "fa": "آخر هفته",
+  "en": "weekend",
+  "rank": 511
+ },
+ {
+  "word": "Bett",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تختخواب",
+  "en": "bed",
+  "rank": 528
+ },
+ {
+  "word": "Samstag",
+  "article": "der",
+  "gender": "m",
+  "fa": "شنبه",
+  "en": "Saturday",
+  "rank": 546
+ },
+ {
+  "word": "Lehrer",
+  "article": "der",
+  "gender": "m",
+  "fa": "معلم",
+  "en": "teacher",
+  "rank": 557
+ },
+ {
+  "word": "Bank",
+  "article": "die",
+  "gender": "f",
+  "fa": "بانک، نیمکت",
+  "en": "bank, bench",
+  "rank": 564
+ },
+ {
+  "word": "Cm",
+  "article": "der",
+  "gender": "m",
+  "fa": "سانتی‌متر",
+  "en": "centimeter",
+  "rank": 566
+ },
+ {
+  "word": "Freitag",
+  "article": "der",
+  "gender": "m",
+  "fa": "جمعه",
+  "en": "Friday",
+  "rank": 569
+ },
+ {
+  "word": "Hotel",
+  "article": "das",
+  "gender": "ne",
+  "fa": "هتل",
+  "en": "hotel",
+  "rank": 572
+ },
+ {
+  "word": "Zug",
+  "article": "der",
+  "gender": "m",
+  "fa": "قطار",
+  "en": "train",
+  "rank": 575
+ },
+ {
+  "word": "Nummer",
+  "article": "die",
+  "gender": "f",
+  "fa": "شماره",
+  "en": "number",
+  "rank": 586
+ },
+ {
+  "word": "Tür",
+  "article": "die",
+  "gender": "f",
+  "fa": "در",
+  "en": "door",
+  "rank": 591
+ },
+ {
+  "word": "Besuch",
+  "article": "der",
+  "gender": "m",
+  "fa": "بازدید",
+  "en": "visit",
+  "rank": 595
+ },
+ {
+  "word": "Post",
+  "article": "die",
+  "gender": "f",
+  "fa": "ارسال",
+  "en": "mail, post office",
+  "rank": 604
+ },
+ {
+  "word": "Fenster",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پنجره",
+  "en": "window",
+  "rank": 612
+ },
+ {
+  "word": "Montag",
+  "article": "der",
+  "gender": "m",
+  "fa": "دوشنبه",
+  "en": "Monday",
+  "rank": 629
+ },
+ {
+  "word": "Arzt",
+  "article": "der",
+  "gender": "m",
+  "fa": "پزشک",
+  "en": "doctor",
+  "rank": 636
+ },
+ {
+  "word": "Hund",
+  "article": "der",
+  "gender": "m",
+  "fa": "سگ",
+  "en": "dog",
+  "rank": 641
+ },
+ {
+  "word": "Karte",
+  "article": "die",
+  "gender": "f",
+  "fa": "نقشه",
+  "en": "map, card, ticket",
+  "rank": 653
+ },
+ {
+  "word": "Sonne",
+  "article": "die",
+  "gender": "f",
+  "fa": "آفتاب",
+  "en": "sun",
+  "rank": 656
+ },
+ {
+  "word": "Tier",
+  "article": "das",
+  "gender": "ne",
+  "fa": "حیوان",
+  "en": "animal",
+  "rank": 657
+ },
+ {
+  "word": "Handy",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تلفن همراه",
+  "en": "mobile phone, cell phone",
+  "rank": 664
+ },
+ {
+  "word": "Kaffee",
+  "article": "der",
+  "gender": "m",
+  "fa": "قهوه",
+  "en": "coffee",
+  "rank": 666
+ },
+ {
+  "word": "Winter",
+  "article": "der",
+  "gender": "m",
+  "fa": "زمستان",
+  "en": "winter",
+  "rank": 677
+ },
+ {
+  "word": "Tisch",
+  "article": "der",
+  "gender": "m",
+  "fa": "جدول",
+  "en": "table",
+  "rank": 687
+ },
+ {
+  "word": "Bier",
+  "article": "das",
+  "gender": "ne",
+  "fa": "آبجو",
+  "en": "beer",
+  "rank": 694
+ },
+ {
+  "word": "Fuss",
+  "article": "der",
+  "gender": "m",
+  "fa": "پا",
+  "en": "foot",
+  "rank": 716
+ },
+ {
+  "word": "Kilometer",
+  "article": "der",
+  "gender": "m",
+  "fa": "کیلومتر",
+  "en": "kilometer",
+  "rank": 720
+ },
+ {
+  "word": "Wald",
+  "article": "der",
+  "gender": "m",
+  "fa": "جنگل",
+  "en": "forest, wood",
+  "rank": 728
+ },
+ {
+  "word": "Sekunde",
+  "article": "die",
+  "gender": "f",
+  "fa": "ثانیه",
+  "en": "second",
+  "rank": 779
+ },
+ {
+  "word": "Geburtstag",
+  "article": "der",
+  "gender": "m",
+  "fa": "تولد",
+  "en": "birthday",
+  "rank": 787
+ },
+ {
+  "word": "Schwester",
+  "article": "die",
+  "gender": "f",
+  "fa": "پرستار",
+  "en": "sister",
+  "rank": 794
+ },
+ {
+  "word": "Telefon",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تلفن",
+  "en": "telephone",
+  "rank": 817
+ },
+ {
+  "word": "Wetter",
+  "article": "das",
+  "gender": "ne",
+  "fa": "آب‌وهوا",
+  "en": "weather",
+  "rank": 821
+ },
+ {
+  "word": "Flughafen",
+  "article": "der",
+  "gender": "m",
+  "fa": "فرودگاه",
+  "en": "airport",
+  "rank": 831
+ },
+ {
+  "word": "Krankenhaus",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بیمارستان",
+  "en": "hospital",
+  "rank": 834
+ },
+ {
+  "word": "Mund",
+  "article": "der",
+  "gender": "m",
+  "fa": "دهان",
+  "en": "mouth",
+  "rank": 836
+ },
+ {
+  "word": "Arm",
+  "article": "der",
+  "gender": "m",
+  "fa": "بازو",
+  "en": "arm",
+  "rank": 847
+ },
+ {
+  "word": "Dorf",
+  "article": "das",
+  "gender": "ne",
+  "fa": "روستا",
+  "en": "village",
+  "rank": 855
+ },
+ {
+  "word": "Min",
+  "article": "die",
+  "gender": "f",
+  "fa": "حداقل",
+  "en": "minute (informal abbreviation)",
+  "rank": 863
+ },
+ {
+  "word": "Büro",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دفتر",
+  "en": "office",
+  "rank": 880
+ },
+ {
+  "word": "Farbe",
+  "article": "die",
+  "gender": "f",
+  "fa": "رنگ",
+  "en": "color",
+  "rank": 883
+ },
+ {
+  "word": "Garten",
+  "article": "der",
+  "gender": "m",
+  "fa": "باغ",
+  "en": "garden",
+  "rank": 885
+ },
+ {
+  "word": "Kg",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کیلوگرم",
+  "en": "kilogram",
+  "rank": 891
+ },
+ {
+  "word": "Lied",
+  "article": "das",
+  "gender": "ne",
+  "fa": "آهنگ",
+  "en": "song",
+  "rank": 893
+ },
+ {
+  "word": "Bus",
+  "article": "der",
+  "gender": "m",
+  "fa": "اتوبوس",
+  "en": "bus",
+  "rank": 905
+ },
+ {
+  "word": "Park",
+  "article": "der",
+  "gender": "m",
+  "fa": "پارک",
+  "en": "park",
+  "rank": 912
+ },
+ {
+  "word": "Baby",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نوزاد",
+  "en": "baby",
+  "rank": 919
+ },
+ {
+  "word": "Brief",
+  "article": "der",
+  "gender": "m",
+  "fa": "نامه",
+  "en": "letter",
+  "rank": 921
+ },
+ {
+  "word": "Museum",
+  "article": "das",
+  "gender": "ne",
+  "fa": "موزه",
+  "en": "museum",
+  "rank": 929
+ },
+ {
+  "word": "Geschäft",
+  "article": "das",
+  "gender": "ne",
+  "fa": "فروشگاه",
+  "en": "shop, business",
+  "rank": 962
+ },
+ {
+  "word": "Mittwoch",
+  "article": "der",
+  "gender": "m",
+  "fa": "چهارشنبه",
+  "en": "Wednesday",
+  "rank": 968
+ },
+ {
+  "word": "Fahrer",
+  "article": "der",
+  "gender": "m",
+  "fa": "راننده",
+  "en": "driver",
+  "rank": 983
+ },
+ {
+  "word": "Französisch",
+  "article": "das",
+  "gender": "ne",
+  "fa": "فرانسوی",
+  "en": "French (language)",
+  "rank": 985
+ },
+ {
+  "word": "Mama",
+  "article": "die",
+  "gender": "f",
+  "fa": "مامان",
+  "en": "Mom",
+  "rank": 991
+ },
+ {
+  "word": "Radio",
+  "article": "das",
+  "gender": "ne",
+  "fa": "رادیو",
+  "en": "radio",
+  "rank": 995
+ },
+ {
+  "word": "Bahnhof",
+  "article": "der",
+  "gender": "m",
+  "fa": "ایستگاه قطار",
+  "en": "train station",
+  "rank": 1006
+ },
+ {
+  "word": "Küche",
+  "article": "die",
+  "gender": "f",
+  "fa": "آشپزخانه",
+  "en": "kitchen",
+  "rank": 1015
+ },
+ {
+  "word": "Beruf",
+  "article": "der",
+  "gender": "m",
+  "fa": "حرفه",
+  "en": "profession, job",
+  "rank": 1031
+ },
+ {
+  "word": "Computer",
+  "article": "der",
+  "gender": "m",
+  "fa": "کامپیوتر",
+  "en": "computer",
+  "rank": 1033
+ },
+ {
+  "word": "Finger",
+  "article": "der",
+  "gender": "m",
+  "fa": "انگشت",
+  "en": "finger",
+  "rank": 1035
+ },
+ {
+  "word": "Fleisch",
+  "article": "das",
+  "gender": "ne",
+  "fa": "گوشت",
+  "en": "meat",
+  "rank": 1036
+ },
+ {
+  "word": "Donnerstag",
+  "article": "der",
+  "gender": "m",
+  "fa": "پنجشنبه",
+  "en": "Thursday",
+  "rank": 1052
+ },
+ {
+  "word": "Student",
+  "article": "der",
+  "gender": "m",
+  "fa": "دانش‌آموز",
+  "en": "student (male)",
+  "rank": 1069
+ },
+ {
+  "word": "Ball",
+  "article": "der",
+  "gender": "m",
+  "fa": "توپ",
+  "en": "ball",
+  "rank": 1072
+ },
+ {
+  "word": "Dienstag",
+  "article": "der",
+  "gender": "m",
+  "fa": "سه‌شنبه",
+  "en": "Tuesday",
+  "rank": 1074
+ },
+ {
+  "word": "Wein",
+  "article": "der",
+  "gender": "m",
+  "fa": "شراب",
+  "en": "wine",
+  "rank": 1091
+ },
+ {
+  "word": "Kino",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سینما",
+  "en": "cinema, movie theater",
+  "rank": 1105
+ },
+ {
+  "word": "Nase",
+  "article": "die",
+  "gender": "f",
+  "fa": "بینی",
+  "en": "nose",
+  "rank": 1107
+ },
+ {
+  "word": "Pause",
+  "article": "die",
+  "gender": "f",
+  "fa": "استراحت، وقفه",
+  "en": "break, pause",
+  "rank": 1109
+ },
+ {
+  "word": "Regen",
+  "article": "der",
+  "gender": "m",
+  "fa": "باران",
+  "en": "rain",
+  "rank": 1112
+ },
+ {
+  "word": "Baum",
+  "article": "der",
+  "gender": "m",
+  "fa": "درخت",
+  "en": "tree",
+  "rank": 1130
+ },
+ {
+  "word": "Berg",
+  "article": "der",
+  "gender": "m",
+  "fa": "کوه",
+  "en": "mountain, hill",
+  "rank": 1132
+ },
+ {
+  "word": "Haar",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مو",
+  "en": "hair",
+  "rank": 1137
+ },
+ {
+  "word": "Schuh",
+  "article": "der",
+  "gender": "m",
+  "fa": "کفش",
+  "en": "shoe",
+  "rank": 1144
+ },
+ {
+  "word": "Konzert",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کنسرت",
+  "en": "concert",
+  "rank": 1162
+ },
+ {
+  "word": "Nachbar",
+  "article": "der",
+  "gender": "m",
+  "fa": "همسایه",
+  "en": "neighbor",
+  "rank": 1163
+ },
+ {
+  "word": "Hamburger",
+  "article": "der",
+  "gender": "m",
+  "fa": "همبرگر",
+  "en": "hamburger",
+  "rank": 1189
+ },
+ {
+  "word": "Eis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "یخ",
+  "en": "ice, ice cream",
+  "rank": 1205
+ },
+ {
+  "word": "Papier",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کاغذ",
+  "en": "paper",
+  "rank": 1219
+ },
+ {
+  "word": "Bein",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پا",
+  "en": "leg",
+  "rank": 1232
+ },
+ {
+  "word": "Rock",
+  "article": "der",
+  "gender": "m",
+  "fa": "دامن",
+  "en": "skirt",
+  "rank": 1243
+ },
+ {
+  "word": "Adresse",
+  "article": "die",
+  "gender": "f",
+  "fa": "آدرس",
+  "en": "address",
+  "rank": 1278
+ },
+ {
+  "word": "Nachmittag",
+  "article": "der",
+  "gender": "m",
+  "fa": "بعد از ظهر",
+  "en": "afternoon",
+  "rank": 1291
+ },
+ {
+  "word": "Geschenk",
+  "article": "das",
+  "gender": "ne",
+  "fa": "هدیه",
+  "en": "gift, present",
+  "rank": 1303
+ },
+ {
+  "word": "Ei",
+  "article": "das",
+  "gender": "ne",
+  "fa": "یک تخم‌مرغ",
+  "en": "egg",
+  "rank": 1359
+ },
+ {
+  "word": "Restaurant",
+  "article": "das",
+  "gender": "ne",
+  "fa": "رستوران",
+  "en": "restaurant",
+  "rank": 1373
+ },
+ {
+  "word": "Tasche",
+  "article": "die",
+  "gender": "f",
+  "fa": "کیف",
+  "en": "bag",
+  "rank": 1407
+ },
+ {
+  "word": "Milch",
+  "article": "die",
+  "gender": "f",
+  "fa": "شیر",
+  "en": "milk",
+  "rank": 1428
+ },
+ {
+  "word": "Brot",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نان",
+  "en": "bread",
+  "rank": 1448
+ },
+ {
+  "word": "Frühstück",
+  "article": "das",
+  "gender": "ne",
+  "fa": "صبحانه",
+  "en": "breakfast",
+  "rank": 1453
+ },
+ {
+  "word": "Stern",
+  "article": "der",
+  "gender": "m",
+  "fa": "ستاره",
+  "en": "star",
+  "rank": 1466
+ },
+ {
+  "word": "Katze",
+  "article": "die",
+  "gender": "f",
+  "fa": "گربه",
+  "en": "cat",
+  "rank": 1494
+ },
+ {
+  "word": "Messer",
+  "article": "das",
+  "gender": "ne",
+  "fa": "چاقو",
+  "en": "knife",
+  "rank": 1496
+ },
+ {
+  "word": "Oma",
+  "article": "die",
+  "gender": "f",
+  "fa": "مادربزرگ",
+  "en": "grandma",
+  "rank": 1498
+ },
+ {
+  "word": "Fahrrad",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دوچرخه",
+  "en": "bicycle",
+  "rank": 1523
+ },
+ {
+  "word": "Kuchen",
+  "article": "der",
+  "gender": "m",
+  "fa": "کیک",
+  "en": "cake",
+  "rank": 1535
+ },
+ {
+  "word": "Ohr",
+  "article": "das",
+  "gender": "ne",
+  "fa": "گوش",
+  "en": "ear",
+  "rank": 1561
+ },
+ {
+  "word": "Flugzeug",
+  "article": "das",
+  "gender": "ne",
+  "fa": "هواپیما",
+  "en": "airplane",
+  "rank": 1588
+ },
+ {
+  "word": "Hunger",
+  "article": "der",
+  "gender": "m",
+  "fa": "گرسنگی",
+  "en": "hunger",
+  "rank": 1593
+ },
+ {
+  "word": "Papa",
+  "article": "der",
+  "gender": "m",
+  "fa": "بابا",
+  "en": "dad, daddy",
+  "rank": 1605
+ },
+ {
+  "word": "Koch",
+  "article": "der",
+  "gender": "m",
+  "fa": "سرآشپز",
+  "en": "cook (person)",
+  "rank": 1632
+ },
+ {
+  "word": "Schnee",
+  "article": "der",
+  "gender": "m",
+  "fa": "برف",
+  "en": "snow",
+  "rank": 1638
+ },
+ {
+  "word": "Tee",
+  "article": "der",
+  "gender": "m",
+  "fa": "چای",
+  "en": "tea",
+  "rank": 1643
+ },
+ {
+  "word": "Fluss",
+  "article": "der",
+  "gender": "m",
+  "fa": "رودخانه",
+  "en": "river",
+  "rank": 1663
+ },
+ {
+  "word": "Hose",
+  "article": "die",
+  "gender": "f",
+  "fa": "شلوار",
+  "en": "trousers, pants",
+  "rank": 1671
+ },
+ {
+  "word": "Kapitel",
+  "article": "das",
+  "gender": "ne",
+  "fa": "فصل",
+  "en": "chapter",
+  "rank": 1674
+ },
+ {
+  "word": "Blume",
+  "article": "die",
+  "gender": "f",
+  "fa": "گل",
+  "en": "flower",
+  "rank": 1708
+ },
+ {
+  "word": "Fuß",
+  "article": "der",
+  "gender": "m",
+  "fa": "پا",
+  "en": "foot",
+  "rank": 1714
+ },
+ {
+  "word": "Pferd",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اسب",
+  "en": "horse",
+  "rank": 1731
+ },
+ {
+  "word": "Zucker",
+  "article": "der",
+  "gender": "m",
+  "fa": "شکر",
+  "en": "sugar",
+  "rank": 1745
+ },
+ {
+  "word": "Liter",
+  "article": "der",
+  "gender": "m",
+  "fa": "لیتر",
+  "en": "liter",
+  "rank": 1765
+ },
+ {
+  "word": "Schlüssel",
+  "article": "der",
+  "gender": "m",
+  "fa": "کلید",
+  "en": "key",
+  "rank": 1771
+ },
+ {
+  "word": "Flasche",
+  "article": "die",
+  "gender": "f",
+  "fa": "شیشه",
+  "en": "bottle",
+  "rank": 1791
+ },
+ {
+  "word": "Bibliothek",
+  "article": "die",
+  "gender": "f",
+  "fa": "کتابخانه",
+  "en": "library",
+  "rank": 1819
+ },
+ {
+  "word": "Eingang",
+  "article": "der",
+  "gender": "m",
+  "fa": "ورودی",
+  "en": "entrance",
+  "rank": 1822
+ },
+ {
+  "word": "Hut",
+  "article": "der",
+  "gender": "m",
+  "fa": "کلاه",
+  "en": "hat",
+  "rank": 1861
+ },
+ {
+  "word": "Freizeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "تفریح",
+  "en": "leisure time, free time",
+  "rank": 1891
+ },
+ {
+  "word": "Cent",
+  "article": "der",
+  "gender": "m",
+  "fa": "سنت",
+  "en": "cent",
+  "rank": 1918
+ },
+ {
+  "word": "Decke",
+  "article": "die",
+  "gender": "f",
+  "fa": "پتو",
+  "en": "blanket",
+  "rank": 1967
+ },
+ {
+  "word": "Rose",
+  "article": "die",
+  "gender": "f",
+  "fa": "رز",
+  "en": "rose",
+  "rank": 2023
+ },
+ {
+  "word": "Fernseher",
+  "article": "der",
+  "gender": "m",
+  "fa": "تلویزیون",
+  "en": "television, TV set",
+  "rank": 2040
+ },
+ {
+  "word": "Fisch",
+  "article": "der",
+  "gender": "m",
+  "fa": "ماهی",
+  "en": "fish",
+  "rank": 2041
+ },
+ {
+  "word": "Gemüse",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سبزیجات",
+  "en": "vegetable(s)",
+  "rank": 2084
+ },
+ {
+  "word": "Heft",
+  "article": "das",
+  "gender": "ne",
+  "fa": "دفتر",
+  "en": "notebook",
+  "rank": 2087
+ },
+ {
+  "word": "Käse",
+  "article": "der",
+  "gender": "m",
+  "fa": "پنیر",
+  "en": "cheese",
+  "rank": 2093
+ },
+ {
+  "word": "Salz",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نمک",
+  "en": "salt",
+  "rank": 2100
+ },
+ {
+  "word": "Shirt",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تی‌شرت",
+  "en": "shirt",
+  "rank": 2102
+ },
+ {
+  "word": "Zahn",
+  "article": "der",
+  "gender": "m",
+  "fa": "دندان",
+  "en": "tooth",
+  "rank": 2145
+ },
+ {
+  "word": "Kleid",
+  "article": "das",
+  "gender": "ne",
+  "fa": "لباس",
+  "en": "dress",
+  "rank": 2203
+ },
+ {
+  "word": "Note",
+  "article": "die",
+  "gender": "f",
+  "fa": "نمره",
+  "en": "note, grade",
+  "rank": 2208
+ },
+ {
+  "word": "Pizza",
+  "article": "die",
+  "gender": "f",
+  "fa": "پیتزا",
+  "en": "pizza",
+  "rank": 2209
+ },
+ {
+  "word": "Buchstabe",
+  "article": "der",
+  "gender": "m",
+  "fa": "نامه",
+  "en": "letter (of the alphabet)",
+  "rank": 2237
+ },
+ {
+  "word": "Mittag",
+  "article": "der",
+  "gender": "m",
+  "fa": "ناهار",
+  "en": "noon, midday",
+  "rank": 2250
+ },
+ {
+  "word": "Entschuldigung",
+  "article": "die",
+  "gender": "f",
+  "fa": "عذرخواهی، غیبت‌نامه",
+  "en": "apology, excuse, note excusing absence",
+  "rank": 2280
+ },
+ {
+  "word": "Kindergarten",
+  "article": "der",
+  "gender": "m",
+  "fa": "مهدکودک",
+  "en": "kindergarten",
+  "rank": 2287
+ },
+ {
+  "word": "Onkel",
+  "article": "der",
+  "gender": "m",
+  "fa": "عمو",
+  "en": "uncle",
+  "rank": 2295
+ },
+ {
+  "word": "Stuhl",
+  "article": "der",
+  "gender": "m",
+  "fa": "صندلی",
+  "en": "chair",
+  "rank": 2305
+ },
+ {
+  "word": "Anruf",
+  "article": "der",
+  "gender": "m",
+  "fa": "تماس تلفنی",
+  "en": "call, phone call",
+  "rank": 2317
+ },
+ {
+  "word": "Frühling",
+  "article": "der",
+  "gender": "m",
+  "fa": "بهار",
+  "en": "spring",
+  "rank": 2402
+ },
+ {
+  "word": "Hobby",
+  "article": "das",
+  "gender": "ne",
+  "fa": "سرگرمی",
+  "en": "hobby",
+  "rank": 2408
+ },
+ {
+  "word": "Jacke",
+  "article": "die",
+  "gender": "f",
+  "fa": "ژاکت",
+  "en": "jacket",
+  "rank": 2447
+ },
+ {
+  "word": "Lehrerin",
+  "article": "die",
+  "gender": "f",
+  "fa": "معلم",
+  "en": "female teacher",
+  "rank": 2451
+ },
+ {
+  "word": "Café",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کافه",
+  "en": "cafe, coffee shop",
+  "rank": 2483
+ },
+ {
+  "word": "Obst",
+  "article": "das",
+  "gender": "ne",
+  "fa": "میوه",
+  "en": "fruit",
+  "rank": 2501
+ },
+ {
+  "word": "Spanisch",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اسپانیایی",
+  "en": "Spanish (language)",
+  "rank": 2511
+ },
+ {
+  "word": "Übung",
+  "article": "die",
+  "gender": "f",
+  "fa": "تمرین",
+  "en": "exercise, practice",
+  "rank": 2525
+ },
+ {
+  "word": "Dusche",
+  "article": "die",
+  "gender": "f",
+  "fa": "دوش",
+  "en": "shower",
+  "rank": 2535
+ },
+ {
+  "word": "Maus",
+  "article": "die",
+  "gender": "f",
+  "fa": "موش",
+  "en": "mouse",
+  "rank": 2550
+ },
+ {
+  "word": "Gitarre",
+  "article": "die",
+  "gender": "f",
+  "fa": "گیتار",
+  "en": "guitar",
+  "rank": 2589
+ },
+ {
+  "word": "Kilo",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کیلو",
+  "en": "kilogram, kilo",
+  "rank": 2594
+ },
+ {
+  "word": "Opa",
+  "article": "der",
+  "gender": "m",
+  "fa": "پدربزرگ",
+  "en": "grandpa",
+  "rank": 2603
+ },
+ {
+  "word": "Burger",
+  "article": "der",
+  "gender": "m",
+  "fa": "برگر",
+  "en": "burger",
+  "rank": 2629
+ },
+ {
+  "word": "Schokolade",
+  "article": "die",
+  "gender": "f",
+  "fa": "شکلات",
+  "en": "chocolate",
+  "rank": 2657
+ },
+ {
+  "word": "Wohnzimmer",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اتاق نشیمن",
+  "en": "living room",
+  "rank": 2667
+ },
+ {
+  "word": "Koffer",
+  "article": "der",
+  "gender": "m",
+  "fa": "چمدان",
+  "en": "suitcase",
+  "rank": 2698
+ },
+ {
+  "word": "Schlafzimmer",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اتاق خواب",
+  "en": "bedroom",
+  "rank": 2710
+ },
+ {
+  "word": "Butter",
+  "article": "die",
+  "gender": "f",
+  "fa": "کره",
+  "en": "butter",
+  "rank": 2730
+ },
+ {
+  "word": "Schreibtisch",
+  "article": "der",
+  "gender": "m",
+  "fa": "میز",
+  "en": "desk",
+  "rank": 2751
+ },
+ {
+  "word": "Tante",
+  "article": "die",
+  "gender": "f",
+  "fa": "خاله‌",
+  "en": "aunt",
+  "rank": 2755
+ },
+ {
+  "word": "Supermarkt",
+  "article": "der",
+  "gender": "m",
+  "fa": "سوپرمارکت",
+  "en": "supermarket",
+  "rank": 2801
+ },
+ {
+  "word": "Tennis",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تنیس",
+  "en": "tennis",
+  "rank": 2803
+ },
+ {
+  "word": "Taxi",
+  "article": "das",
+  "gender": "ne",
+  "fa": "تاکسی",
+  "en": "taxi",
+  "rank": 2910
+ },
+ {
+  "word": "Zoo",
+  "article": "der",
+  "gender": "m",
+  "fa": "باغ‌وحش",
+  "en": "zoo",
+  "rank": 2916
+ },
+ {
+  "word": "Abendessen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "شام",
+  "en": "dinner",
+  "rank": 2917
+ },
+ {
+  "word": "Mittagessen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ناهار",
+  "en": "lunch",
+  "rank": 2946
+ },
+ {
+  "word": "Reis",
+  "article": "der",
+  "gender": "m",
+  "fa": "برنج",
+  "en": "rice",
+  "rank": 2958
+ },
+ {
+  "word": "Schrank",
+  "article": "der",
+  "gender": "m",
+  "fa": "کمد",
+  "en": "cupboard, wardrobe",
+  "rank": 2961
+ },
+ {
+  "word": "Spielzeug",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اسباب‌بازی‌ها",
+  "en": "toy",
+  "rank": 3018
+ },
+ {
+  "word": "Toilette",
+  "article": "die",
+  "gender": "f",
+  "fa": "توالت",
+  "en": "toilet, restroom",
+  "rank": 3020
+ },
+ {
+  "word": "Gramm",
+  "article": "das",
+  "gender": "ne",
+  "fa": "گرم",
+  "en": "gram",
+  "rank": 3050
+ },
+ {
+  "word": "Kartoffel",
+  "article": "die",
+  "gender": "f",
+  "fa": "سیب‌زمینی",
+  "en": "potato",
+  "rank": 3055
+ },
+ {
+  "word": "Mathe",
+  "article": "die",
+  "gender": "f",
+  "fa": "ریاضیات",
+  "en": "math",
+  "rank": 3060
+ },
+ {
+  "word": "Salat",
+  "article": "der",
+  "gender": "m",
+  "fa": "سالاد",
+  "en": "salad, lettuce",
+  "rank": 3193
+ },
+ {
+  "word": "Wurst",
+  "article": "die",
+  "gender": "f",
+  "fa": "کالباس",
+  "en": "sausage",
+  "rank": 3210
+ },
+ {
+  "word": "Cola",
+  "article": "die",
+  "gender": "f",
+  "fa": "کولا",
+  "en": "cola",
+  "rank": 3223
+ },
+ {
+  "word": "Getränk",
+  "article": "das",
+  "gender": "ne",
+  "fa": "نوشیدنی",
+  "en": "drink, beverage",
+  "rank": 3241
+ },
+ {
+  "word": "Teller",
+  "article": "der",
+  "gender": "m",
+  "fa": "تغزیه",
+  "en": "plate",
+  "rank": 3265
+ },
+ {
+  "word": "Stift",
+  "article": "der",
+  "gender": "m",
+  "fa": "خودکار",
+  "en": "pen, pencil",
+  "rank": 3307
+ },
+ {
+  "word": "Telefonnummer",
+  "article": "die",
+  "gender": "f",
+  "fa": "شماره تلفن",
+  "en": "phone number",
+  "rank": 3310
+ },
+ {
+  "word": "Geschwister",
+  "article": "die",
+  "gender": "pl",
+  "fa": "خواهرها و برادرها",
+  "en": "siblings",
+  "rank": 3355
+ },
+ {
+  "word": "Grossvater",
+  "article": "der",
+  "gender": "m",
+  "fa": "پدربزرگ",
+  "en": "grandfather",
+  "rank": 3356
+ },
+ {
+  "word": "Schülerin",
+  "article": "die",
+  "gender": "f",
+  "fa": "دختر دانش‌آموز",
+  "en": "female student",
+  "rank": 3377
+ },
+ {
+  "word": "Socke",
+  "article": "die",
+  "gender": "f",
+  "fa": "جوراب",
+  "en": "sock",
+  "rank": 3438
+ },
+ {
+  "word": "Tasse",
+  "article": "die",
+  "gender": "f",
+  "fa": "فنجان",
+  "en": "cup",
+  "rank": 3444
+ },
+ {
+  "word": "Garage",
+  "article": "die",
+  "gender": "f",
+  "fa": "گاراژ",
+  "en": "garage",
+  "rank": 3475
+ },
+ {
+  "word": "Anfänger",
+  "article": "der",
+  "gender": "m",
+  "fa": "آموزش مقدماتی",
+  "en": "beginner",
+  "rank": 3573
+ },
+ {
+  "word": "Apfel",
+  "article": "der",
+  "gender": "m",
+  "fa": "سیب",
+  "en": "apple",
+  "rank": 3574
+ },
+ {
+  "word": "Hemd",
+  "article": "das",
+  "gender": "ne",
+  "fa": "پیراهن",
+  "en": "shirt",
+  "rank": 3593
+ },
+ {
+  "word": "Vormittag",
+  "article": "der",
+  "gender": "m",
+  "fa": "صبح",
+  "en": "morning (before noon)",
+  "rank": 3625
+ },
+ {
+  "word": "Saft",
+  "article": "der",
+  "gender": "m",
+  "fa": "آب‌میوه، شربت",
+  "en": "juice, syrup",
+  "rank": 3677
+ },
+ {
+  "word": "Brötchen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "رول‌ها",
+  "en": "roll (bread roll)",
+  "rank": 3699
+ },
+ {
+  "word": "Grammatik",
+  "article": "die",
+  "gender": "f",
+  "fa": "دستور زبان",
+  "en": "grammar",
+  "rank": 3836
+ },
+ {
+  "word": "Haltestelle",
+  "article": "die",
+  "gender": "f",
+  "fa": "ایستگاه اتوبوس",
+  "en": "bus stop",
+  "rank": 3837
+ },
+ {
+  "word": "Lampe",
+  "article": "die",
+  "gender": "f",
+  "fa": "لامپ",
+  "en": "lamp",
+  "rank": 3847
+ },
+ {
+  "word": "Suppe",
+  "article": "die",
+  "gender": "f",
+  "fa": "سوپ",
+  "en": "soup",
+  "rank": 3868
+ },
+ {
+  "word": "Grossmutter",
+  "article": "die",
+  "gender": "f",
+  "fa": "مادربزرگ",
+  "en": "grandmother",
+  "rank": 3902
+ },
+ {
+  "word": "Ampel",
+  "article": "die",
+  "gender": "f",
+  "fa": "چراغ‌های راهنمایی",
+  "en": "traffic light",
+  "rank": 3960
+ },
+ {
+  "word": "Hausaufgabe",
+  "article": "die",
+  "gender": "f",
+  "fa": "تکلیف شب",
+  "en": "homework",
+  "rank": 3979
+ },
+ {
+  "word": "Läden",
+  "article": "der",
+  "gender": "m",
+  "fa": "فروشگاه‌ها",
+  "en": "shops, stores",
+  "rank": 3988
+ },
+ {
+  "word": "Uhrzeit",
+  "article": "die",
+  "gender": "f",
+  "fa": "زمان",
+  "en": "time (of day)",
+  "rank": 4004
+ },
+ {
+  "word": "Mutti",
+  "article": "die",
+  "gender": "f",
+  "fa": "مامان",
+  "en": "mommy, mum",
+  "rank": 4061
+ },
+ {
+  "word": "Kissen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کوسن",
+  "en": "pillow",
+  "rank": 4120
+ },
+ {
+  "word": "Tomate",
+  "article": "die",
+  "gender": "f",
+  "fa": "گوجه‌فرنگی",
+  "en": "tomato",
+  "rank": 4143
+ },
+ {
+  "word": "Nudel",
+  "article": "die",
+  "gender": "f",
+  "fa": "پاستا",
+  "en": "noodle",
+  "rank": 4205
+ },
+ {
+  "word": "Becher",
+  "article": "der",
+  "gender": "m",
+  "fa": "فنجان",
+  "en": "cup, mug",
+  "rank": 4230
+ },
+ {
+  "word": "Großeltern",
+  "article": "die",
+  "gender": "pl",
+  "fa": "پدربزرگ‌ها و مادربزرگ‌ها",
+  "en": "grandparents",
+  "rank": 4247
+ },
+ {
+  "word": "Bäcker",
+  "article": "der",
+  "gender": "m",
+  "fa": "بیکر",
+  "en": "baker",
+  "rank": 4302
+ },
+ {
+  "word": "Badezimmer",
+  "article": "das",
+  "gender": "ne",
+  "fa": "حمام",
+  "en": "bathroom",
+  "rank": 4454
+ },
+ {
+  "word": "Kilogramm",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کیلوگرم",
+  "en": "kilogram",
+  "rank": 4482
+ },
+ {
+  "word": "Wörterbuch",
+  "article": "das",
+  "gender": "ne",
+  "fa": "فرهنگ لغت",
+  "en": "dictionary",
+  "rank": 4515
+ },
+ {
+  "word": "Regal",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کِشوی",
+  "en": "shelf, bookcase",
+  "rank": 4627
+ },
+ {
+  "word": "Stopp",
+  "article": "der",
+  "gender": "m",
+  "fa": "ایست",
+  "en": "stop",
+  "rank": 4708
+ },
+ {
+  "word": "Mütze",
+  "article": "die",
+  "gender": "f",
+  "fa": "کلاه",
+  "en": "cap",
+  "rank": 4778
+ },
+ {
+  "word": "Vorname",
+  "article": "der",
+  "gender": "m",
+  "fa": "نام",
+  "en": "first name, given name",
+  "rank": 5144
+ },
+ {
+  "word": "Huhn",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مرغ",
+  "en": "chicken, hen",
+  "rank": 5192
+ },
+ {
+  "word": "Löffel",
+  "article": "der",
+  "gender": "m",
+  "fa": "قاشق",
+  "en": "spoon",
+  "rank": 5294
+ },
+ {
+  "word": "Studentin",
+  "article": "die",
+  "gender": "f",
+  "fa": "دانش‌آموز",
+  "en": "female student",
+  "rank": 5318
+ },
+ {
+  "word": "Abc",
+  "article": "das",
+  "gender": "ne",
+  "fa": "الف با ب",
+  "en": "alphabet",
+  "rank": 5333
+ },
+ {
+  "word": "Bäckerei",
+  "article": "die",
+  "gender": "f",
+  "fa": "نانوایی",
+  "en": "bakery",
+  "rank": 5345
+ },
+ {
+  "word": "Mom",
+  "article": "die",
+  "gender": "f",
+  "fa": "مامان",
+  "en": "Mom",
+  "rank": 5477
+ },
+ {
+  "word": "Puppe",
+  "article": "die",
+  "gender": "f",
+  "fa": "عروسک",
+  "en": "doll",
+  "rank": 5487
+ },
+ {
+  "word": "Durst",
+  "article": "der",
+  "gender": "m",
+  "fa": "تشنگی",
+  "en": "thirst",
+  "rank": 5709
+ },
+ {
+  "word": "Handtuch",
+  "article": "das",
+  "gender": "ne",
+  "fa": "حوله",
+  "en": "towel",
+  "rank": 5723
+ },
+ {
+  "word": "Banane",
+  "article": "die",
+  "gender": "f",
+  "fa": "موز",
+  "en": "banana",
+  "rank": 5901
+ },
+ {
+  "word": "Pullover",
+  "article": "der",
+  "gender": "m",
+  "fa": "ژاکت بافتنی",
+  "en": "sweater, pullover",
+  "rank": 5961
+ },
+ {
+  "word": "Würstchen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کالباس‌ها",
+  "en": "sausage (small)",
+  "rank": 6161
+ },
+ {
+  "word": "Joghurt",
+  "article": "der",
+  "gender": "m",
+  "fa": "ماست",
+  "en": "yogurt",
+  "rank": 6323
+ },
+ {
+  "word": "Hotelzimmer",
+  "article": "das",
+  "gender": "ne",
+  "fa": "اتاق هتل",
+  "en": "hotel room",
+  "rank": 6629
+ },
+ {
+  "word": "Gabel",
+  "article": "die",
+  "gender": "f",
+  "fa": "چنگال",
+  "en": "fork",
+  "rank": 6828
+ },
+ {
+  "word": "Lektion",
+  "article": "die",
+  "gender": "f",
+  "fa": "درس",
+  "en": "lesson",
+  "rank": 6844
+ },
+ {
+  "word": "Haustier",
+  "article": "das",
+  "gender": "ne",
+  "fa": "حیوان خانگی",
+  "en": "pet",
+  "rank": 6928
+ },
+ {
+  "word": "Photo",
+  "article": "das",
+  "gender": "ne",
+  "fa": "عکس",
+  "en": "photo",
+  "rank": 6950
+ },
+ {
+  "word": "Samstagabend",
+  "article": "der",
+  "gender": "m",
+  "fa": "شنبه عصر",
+  "en": "Saturday evening",
+  "rank": 6961
+ },
+ {
+  "word": "Erdbeere",
+  "article": "die",
+  "gender": "f",
+  "fa": "توت‌فرنگی",
+  "en": "strawberry",
+  "rank": 7114
+ },
+ {
+  "word": "Mami",
+  "article": "die",
+  "gender": "f",
+  "fa": "مامان",
+  "en": "mommy",
+  "rank": 7141
+ },
+ {
+  "word": "Birne",
+  "article": "die",
+  "gender": "f",
+  "fa": "گلابی",
+  "en": "pear, light bulb",
+  "rank": 7226
+ },
+ {
+  "word": "Bushaltestelle",
+  "article": "die",
+  "gender": "f",
+  "fa": "ایستگاه اتوبوس",
+  "en": "bus stop",
+  "rank": 7229
+ },
+ {
+  "word": "Wortschatz",
+  "article": "der",
+  "gender": "m",
+  "fa": "واژگان",
+  "en": "vocabulary",
+  "rank": 7302
+ },
+ {
+  "word": "Sonnabend",
+  "article": "der",
+  "gender": "m",
+  "fa": "شنبه",
+  "en": "Saturday",
+  "rank": 7512
+ },
+ {
+  "word": "Toast",
+  "article": "der",
+  "gender": "m",
+  "fa": "تست",
+  "en": "toast",
+  "rank": 7652
+ },
+ {
+  "word": "Alphabet",
+  "article": "das",
+  "gender": "ne",
+  "fa": "الفبا",
+  "en": "alphabet",
+  "rank": 7684
+ },
+ {
+  "word": "Zitrone",
+  "article": "die",
+  "gender": "f",
+  "fa": "لیمو",
+  "en": "lemon",
+  "rank": 7798
+ },
+ {
+  "word": "Bluse",
+  "article": "die",
+  "gender": "f",
+  "fa": "بلوز",
+  "en": "blouse",
+  "rank": 8041
+ },
+ {
+  "word": "Bratwurst",
+  "article": "die",
+  "gender": "f",
+  "fa": "کالباس",
+  "en": "fried sausage, bratwurst",
+  "rank": 8042
+ },
+ {
+  "word": "Bleistift",
+  "article": "der",
+  "gender": "m",
+  "fa": "مداد",
+  "en": "pencil",
+  "rank": 8160
+ },
+ {
+  "word": "Pasta",
+  "article": "die",
+  "gender": "f",
+  "fa": "پاستا",
+  "en": "pasta",
+  "rank": 8343
+ },
+ {
+  "word": "Sandwich",
+  "article": "das",
+  "gender": "ne",
+  "fa": "ساندویچ",
+  "en": "sandwich",
+  "rank": 8467
+ },
+ {
+  "word": "Ketchup",
+  "article": "das",
+  "gender": "ne",
+  "fa": "کچاپ",
+  "en": "ketchup",
+  "rank": 8710
+ },
+ {
+  "word": "Verkäuferin",
+  "article": "die",
+  "gender": "f",
+  "fa": "فروشنده",
+  "en": "saleswoman",
+  "rank": 8787
+ },
+ {
+  "word": "Postkarte",
+  "article": "die",
+  "gender": "f",
+  "fa": "کارت‌پستال",
+  "en": "postcard",
+  "rank": 9047
+ },
+ {
+  "word": "Zahnbürste",
+  "article": "die",
+  "gender": "f",
+  "fa": "مسواک",
+  "en": "toothbrush",
+  "rank": 9535
+ },
+ {
+  "word": "Hähnchen",
+  "article": "das",
+  "gender": "ne",
+  "fa": "مرغ",
+  "en": "chicken (food)",
+  "rank": 9602
+ },
+ {
+  "word": "Amerikanerin",
+  "article": "die",
+  "gender": "f",
+  "fa": "زن آمریکایی",
+  "en": "American woman",
+  "rank": 9703
+ },
+ {
+  "word": "Kugelschreiber",
+  "article": "der",
+  "gender": "m",
+  "fa": "خودکار",
+  "en": "ballpoint pen",
+  "rank": 9769
+ },
+ {
+  "word": "Nachtisch",
+  "article": "der",
+  "gender": "m",
+  "fa": "دسر",
+  "en": "dessert",
+  "rank": 10073
+ },
+ {
+  "word": "Vokabel",
+  "article": "die",
+  "gender": "f",
+  "fa": "واژگان",
+  "en": "vocabulary word",
+  "rank": 10434
+ },
+ {
+  "word": "Feb",
+  "article": "der",
+  "gender": "m",
+  "fa": "فوریه",
+  "en": "Feb (February)",
+  "rank": 10647
+ },
+ {
+  "word": "Zahnpasta",
+  "article": "die",
+  "gender": "f",
+  "fa": "خمیردندان",
+  "en": "toothpaste",
+  "rank": 11513
+ },
+ {
+  "word": "Möhre",
+  "article": "die",
+  "gender": "f",
+  "fa": "هویج",
+  "en": "carrot",
+  "rank": 11771
+ },
+ {
+  "word": "Dienstagabend",
+  "article": "der",
+  "gender": "m",
+  "fa": "عصر سه‌شنبه",
+  "en": "Tuesday evening",
+  "rank": 12074
+ },
+ {
+  "word": "Papi",
+  "article": "der",
+  "gender": "m",
+  "fa": "بابا",
+  "en": "daddy",
+  "rank": 12145
+ },
+ {
+  "word": "Regenschirm",
+  "article": "der",
+  "gender": "m",
+  "fa": "چتر",
+  "en": "umbrella",
+  "rank": 12338
+ },
+ {
+  "word": "Abendbrot",
+  "article": "das",
+  "gender": "ne",
+  "fa": "شام",
+  "en": "supper, dinner (evening meal, often cold)",
+  "rank": 12777
+ },
+ {
+  "word": "Cappuccino",
+  "article": "der",
+  "gender": "m",
+  "fa": "کاپوچینو",
+  "en": "cappuccino",
+  "rank": 12809
+ },
+ {
+  "word": "Pipi",
+  "article": "das",
+  "gender": "ne",
+  "fa": "بچه‌گانه",
+  "en": "pee-pee, urine (childish)",
+  "rank": 12901
+ },
+ {
+  "word": "Orangensaft",
+  "article": "der",
+  "gender": "m",
+  "fa": "آب پرتقال",
+  "en": "orange juice",
+  "rank": 13083
+ },
+ {
+  "word": "Kellnerin",
+  "article": "die",
+  "gender": "f",
+  "fa": "گارسون",
+  "en": "waitress",
+  "rank": 13253
+ },
+ {
+  "word": "Bürste",
+  "article": "die",
+  "gender": "f",
+  "fa": "برس",
+  "en": "brush",
+  "rank": 13396
+ },
+ {
+  "word": "Apfelsaft",
+  "article": "der",
+  "gender": "m",
+  "fa": "آب سیب",
+  "en": "apple juice",
+  "rank": 13580
+ },
+ {
+  "word": "Sprachkurs",
+  "article": "der",
+  "gender": "m",
+  "fa": "دوره زبان",
+  "en": "language course",
+  "rank": 14308
+ },
+ {
+  "word": "Sportunterricht",
+  "article": "der",
+  "gender": "m",
+  "fa": "آموزش تربیت بدنی",
+  "en": "physical education",
+  "rank": 14496
+ },
+ {
+  "word": "Wochentag",
+  "article": "der",
+  "gender": "m",
+  "fa": "روز هفته",
+  "en": "weekday",
+  "rank": 14766
+ },
+ {
+  "word": "Limonade",
+  "article": "die",
+  "gender": "f",
+  "fa": "آب‌لیمو",
+  "en": "lemonade, soda",
+  "rank": 15534
+ },
+ {
+  "word": "Schneemann",
+  "article": "der",
+  "gender": "m",
+  "fa": "آدم‌برفی",
+  "en": "snowman",
+  "rank": 15781
+ },
+ {
+  "word": "Schulbus",
+  "article": "der",
+  "gender": "m",
+  "fa": "اتوبوس مدرسه",
+  "en": "school bus",
+  "rank": 15782
+ },
+ {
+  "word": "Cornflakes",
+  "article": "die",
+  "gender": "pl",
+  "fa": "کورن‌فلکس",
+  "en": "cornflakes",
+  "rank": 17370
+ },
+ {
+  "word": "Apfelkuchen",
+  "article": "der",
+  "gender": "m",
+  "fa": "پای سیب",
+  "en": "apple pie",
+  "rank": 17621
+ },
+ {
+  "word": "Italienerin",
+  "article": "die",
+  "gender": "f",
+  "fa": "زن ایتالیایی",
+  "en": "Italian woman",
+  "rank": 17954
+ },
+ {
+  "word": "Autoschlüssel",
+  "article": "der",
+  "gender": "m",
+  "fa": "کلید ماشین",
+  "en": "car key",
+  "rank": 18371
+ },
+ {
+  "word": "Lieblingsfarbe",
+  "article": "die",
+  "gender": "f",
+  "fa": "رنگ مورد علاقه",
+  "en": "favorite color",
+  "rank": 19039
+ },
+ {
+  "word": "Vati",
+  "article": "der",
+  "gender": "m",
+  "fa": "بابا",
+  "en": "daddy, dad",
+  "rank": 19439
+ },
+ {
+  "word": "Spaß",
+  "article": "der",
+  "gender": "m",
+  "fa": "سرگرم‌کننده",
+  "en": "fun",
+  "rank": 19984
+ },
+ {
+  "word": "Freitagnachmittag",
+  "article": "der",
+  "gender": "m",
+  "fa": "جمعه بعدازظهر",
+  "en": "Friday afternoon",
+  "rank": 20139
+ },
+ {
+  "word": "Straßenbahn",
+  "article": "die",
+  "gender": "f",
+  "fa": "تراموا",
+  "en": "tram",
+  "rank": 20351
+ },
+ {
+  "word": "Keller",
+  "article": "der",
+  "gender": "m",
+  "fa": "زیرزمین",
+  "en": "basement, cellar",
+  "rank": 20374
+ },
+ {
+  "word": "Ärztin",
+  "article": "die",
+  "gender": "f",
+  "fa": "پزشک (زن)",
+  "en": "(female) doctor",
+  "rank": 20407
+ },
+ {
+  "word": "Husten",
+  "article": "der",
+  "gender": "m",
+  "fa": "سرفه",
+  "en": "cough",
+  "rank": 20419
+ },
+ {
+  "word": "Größe",
+  "article": "die",
+  "gender": "f",
+  "fa": "اندازه، سایز",
+  "en": "size",
+  "rank": 20460
+ },
+ {
+  "word": "Unterricht",
+  "article": "der",
+  "gender": "m",
+  "fa": "کلاس درس، تدریس",
+  "en": "lessons, class, teaching",
+  "rank": 20461
+ },
+ {
+  "word": "Klasse",
+  "article": "die",
+  "gender": "f",
+  "fa": "کلاس",
+  "en": "class, grade",
+  "rank": 20463
+ },
+ {
+  "word": "Eltern",
+  "article": "die",
+  "gender": "pl",
+  "fa": "والدین",
+  "en": "parents",
+  "rank": 20464
+ },
+ {
+  "word": "Fest",
+  "article": "das",
+  "gender": "ne",
+  "fa": "جشن",
+  "en": "festival, celebration, party",
+  "rank": 20467
+ },
+ {
+  "word": "Ferien",
+  "article": "die",
+  "gender": "pl",
+  "fa": "تعطیلات",
+  "en": "holidays (school holidays)",
+  "rank": 20486
+ }
+]

@@ -29,11 +29,11 @@ import SpeedInsights from "@vercel/speed-insights/astro";
 import Analytics from "@vercel/analytics/astro";
 
 import { siteConfig } from "@/config/site";
-import { getLangFromUrl } from "@/i18n";
+import { getPageLang } from "@/i18n";
 
 const { title, description, ogImage, canonical, metadata, alternateHref } = Astro.props;
 
-const pageLang = getLangFromUrl(Astro.url);
+const pageLang = getPageLang(Astro.url);
 const finalAlternateHref = metadata?.alternateHref || alternateHref;
 const finalSwitcherHref = metadata?.switcherHref;
 
@@ -47,7 +47,7 @@ const isProd = import.meta.env.PROD;
 ---
 
 <!doctype html>
-<html lang={pageLang} class="scroll-smooth">
+<html lang={pageLang} dir={pageLang === "fa" ? "rtl" : "ltr"} class="scroll-smooth">
   <head>
     <Seo
       title={finalTitle}

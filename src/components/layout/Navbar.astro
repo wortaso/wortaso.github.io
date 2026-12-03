@@ -2,7 +2,7 @@
 import { siteConfig } from "@/config/site";
 import ThemeToggle from "@/components/ui/ThemeToggle.astro";
 import LanguageSwitcher from "@/components/layout/LanguageSwitcher.astro";
-import { getLangFromUrl, useTranslations, getLocalizedPath } from "@/i18n";
+import { getLangFromUrl, getPageLang, useTranslations, getLocalizedPath, fa } from "@/i18n";
 
 interface Props {
   alternateHref?: string;
@@ -13,7 +13,15 @@ const { alternateHref, switcherHref } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-const navLinks = [
+const isFa = getPageLang(Astro.url) === "fa";
+const homeHref = isFa ? "/fa/" : getLocalizedPath("/", lang);
+const downloadText = isFa ? fa.nav.download : t.nav.download;
+
+const navLinks = isFa ? [
+  { text: fa.nav.home, href: "/fa/", desktopClass: "" },
+  { text: fa.nav.a1, href: "/fa/loghat-almani-a1/" },
+  { text: fa.nav.articles, href: "/fa/article-almani/" },
+] : [
   // Hidden in the desktop menu below lg (the logo links home) to make room.
   { text: t.nav.home, href: getLocalizedPath("/", lang), desktopClass: "hidden lg:inline" },
   { text: t.nav.vocabulary, href: lang === "de" ? "/de/wortschatz/" : "/german-vocabulary/" },
@@ -34,7 +42,7 @@ const navLinks = [
   >
     <div class="flex items-center gap-2">
       <a
-        href={getLocalizedPath("/", lang)}
+        href={homeHref}
         class="text-xl font-bold tracking-tight text-foreground transition-colors hover:text-primary"
       >
         {siteConfig.name}
@@ -62,10 +70,10 @@ const navLinks = [
 
     <div class="hidden md:flex items-center gap-4">
       <a
-        href={getLocalizedPath("/", lang)}
+        href={homeHref}
         class="inline-flex items-center justify-center rounded-lg bg-foreground px-4 py-1.5 text-sm font-semibold text-background transition-colors hover:bg-foreground/90"
       >
-        {t.nav.download}
+        {downloadText}
       </a>
       <LanguageSwitcher alternateHref={alternateHref ?? switcherHref} />
       <ThemeToggle />
@@ -74,10 +82,10 @@ const navLinks = [
     <!-- Mobile Menu Button -->
     <div class="md:hidden flex items-center gap-2">
       <a
-        href={getLocalizedPath("/", lang)}
+        href={homeHref}
         class="inline-flex items-center justify-center rounded-lg bg-foreground px-3 py-1.5 text-sm font-semibold text-background transition-colors hover:bg-foreground/90"
       >
-        {t.nav.download}
+        {downloadText}
       </a>
       <button
         id="mobile-menu-button"

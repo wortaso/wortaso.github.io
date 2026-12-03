@@ -1,0 +1,137 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
+
+const title = "آرتیکل در زبان آلمانی: قوانین der، die و das (با جدول)";
+const metadata = {
+  title,
+  description:
+    "آرتیکل در زبان آلمانی چیست و چطور حدسش بزنیم؟ جدول پسوندها از ۱۳٬۰۲۴ اسم آلمانی: ‎-ung در ۹۹٫۳٪ موارد die است و ‎-er در ۸۳٪ موارد der. با استثناها و نکته‌ها.",
+  switcherHref: "/",
+};
+
+// Counted from the 13,024 nouns in the Wortaso word list (same data as the English chart).
+const rows: [string, string, string, string, string][] = [
+  ["-heit, -keit", "die", "۱۰۰٪", "۲۸۶", "—"],
+  ["-schaft", "die", "۱۰۰٪", "۱۱۶", "—"],
+  ["-tät", "die", "۱۰۰٪", "۸۵", "—"],
+  ["-ung", "die", "۹۹٫۳٪", "۱٬۳۹۱", "der Sprung, der Schwung"],
+  ["-ion", "die", "۹۸٫۲٪", "۳۲۷", "das Stadion, der Spion"],
+  ["-ik", "die", "۹۵٫۷٪", "۱۳۸", "der Streik, das Mosaik"],
+  ["-ie", "die", "۹۳٫۲٪", "۲۳۴", "das Knie, das Genie"],
+  ["-e", "die", "۸۴٫۵٪", "۲٬۲۲۰", "das Ende, der Name, das Auge"],
+  ["-ismus", "der", "۱۰۰٪", "۵۶", "—"],
+  ["-ist", "der", "۹۵٫۵٪", "۶۶", "die Frist"],
+  ["-or", "der", "۹۱٫۲٪", "۹۱", "das Labor, das Tor"],
+  ["-er", "der", "۸۳٫۱٪", "۱٬۴۶۴", "das Wasser, die Mutter, das Zimmer"],
+  ["-tum", "das", "۹۳٫۱٪", "۲۹", "der Reichtum, der Irrtum"],
+  ["-chen", "das", "۹۱٫۷٪", "۱۰۹", "der Kuchen"],
+  ["-ment", "das", "۹۱٫۷٪", "۴۸", "der Moment"],
+  ["-um", "das", "۷۵٫۸٪", "۱۸۶", "der Raum, der Baum"],
+];
+const cls = (a: string) => `art art-${a}`;
+---
+
+<BaseLayout metadata={metadata}>
+  <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
+    <p class="mb-4 text-sm text-muted-foreground">
+      <a href="/fa/" class="hover:text-foreground hover:underline">Wortaso به فارسی</a>
+      <span aria-hidden="true"> › </span>آرتیکل‌ها
+    </p>
+
+    <h1 class="text-3xl font-bold leading-tight tracking-tight mb-6 sm:text-4xl">{title}</h1>
+
+    <p class="text-lg text-muted-foreground mb-4">
+      هر اسم در زبان آلمانی یک جنس دستوری دارد و آرتیکلش همین جنس را نشان می‌دهد:
+      <span class="art art-der" lang="de">der</span> برای مذکر،
+      <span class="art art-die" lang="de">die</span> برای مؤنث و
+      <span class="art art-das" lang="de">das</span> برای خنثی. اسم‌های جمع همیشه
+      <span class="art art-die" lang="de">die</span> می‌گیرند. فارسی جنس دستوری ندارد، برای همین
+      آرتیکل برای فارسی‌زبان‌ها یکی از سخت‌ترین بخش‌های آلمانی است.
+    </p>
+
+    <p class="mb-6 rounded-xl border border-border bg-muted/50 px-5 py-4 text-base text-muted-foreground">
+      <strong class="text-foreground">جواب کوتاه:</strong> آرتیکل هر اسم را باید همراه خود اسم حفظ
+      کنی، ولی برای خیلی از اسم‌ها پسوند لغت آرتیکل را لو می‌دهد. مثلاً اسم‌هایی که به
+      <span lang="de" dir="ltr">-ung</span> ختم می‌شوند تقریباً همیشه
+      <span class="art art-die" lang="de">die</span> هستند
+      (<span lang="de" dir="ltr">die Wohnung</span>).
+    </p>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold tracking-tight">جدول پسوندها: هر قانون چقدر درست است؟</h2>
+    <p class="text-muted-foreground mb-4">
+      ما جنس ۱۳٬۰۲۴ اسمِ فهرست لغات Wortaso (سطح A1 تا C1) را شمردیم. جدول نشان می‌دهد هر پسوند
+      در چند اسم آمده و قانونش در چند درصد موارد درست است.
+    </p>
+    <div class="overflow-x-auto rounded-xl border border-border mb-4">
+      <table class="w-full border-collapse text-start">
+        <thead>
+          <tr class="border-b border-border bg-muted/50 text-sm text-muted-foreground">
+            <th scope="col" class="px-3 py-3 text-start font-semibold">پسوند</th>
+            <th scope="col" class="px-3 py-3 text-start font-semibold">آرتیکل</th>
+            <th scope="col" class="px-3 py-3 text-start font-semibold">درستی قانون</th>
+            <th scope="col" class="px-3 py-3 text-start font-semibold">تعداد اسم</th>
+            <th scope="col" class="px-3 py-3 text-start font-semibold">استثناهای رایج</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            rows.map(([ending, article, pct, n, exc]) => (
+              <tr class="border-b border-border last:border-b-0 align-top">
+                <td class="px-3 py-2.5 font-semibold text-foreground" lang="de" dir="ltr" style="text-align: right">{ending}</td>
+                <td class="px-3 py-2.5"><span class={cls(article)} lang="de">{article}</span></td>
+                <td class="px-3 py-2.5 text-foreground">{pct}</td>
+                <td class="px-3 py-2.5 text-muted-foreground">{n}</td>
+                <td class="px-3 py-2.5 text-sm text-muted-foreground" lang="de" dir="ltr" style="text-align: right">{exc}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="text-muted-foreground mb-4">
+      <strong class="text-foreground">اگر مجبوری حدس بزنی، die بگو.</strong> از کل ۱۳٬۰۲۴ اسم،
+      ۴۳٫۱٪ مؤنث، ۳۸٫۲٪ مذکر و ۱۸٫۷٪ خنثی هستند. ولی بین ۳۸۲ اسم سطح A1 که اول یاد می‌گیری،
+      <span class="art art-der" lang="de">der</span> با ۴۲٫۱٪ بیشتر است.
+    </p>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold tracking-tight">قانون‌های دیگری که کمک می‌کنند</h2>
+    <ul class="mb-4 list-disc space-y-2 ps-6 text-muted-foreground">
+      <li>
+        <strong class="text-foreground">اسم‌های مرکب</strong> آرتیکلِ آخرین بخش را می‌گیرند:
+        <span lang="de" dir="ltr">das Haus → das Krankenhaus</span>،
+        <span lang="de" dir="ltr">die Karte → die Fahrkarte</span>.
+      </li>
+      <li>
+        <strong class="text-foreground">روزها، ماه‌ها و فصل‌ها</strong> مذکرند:
+        <span lang="de" dir="ltr">der Montag, der Januar, der Sommer</span>.
+      </li>
+      <li>
+        <strong class="text-foreground">مصدرهایی که اسم شده‌اند</strong> خنثی هستند:
+        <span lang="de" dir="ltr">das Essen, das Schwimmen</span>.
+      </li>
+      <li>
+        <strong class="text-foreground">پسوندهای کوچک‌کننده ‎-chen و ‎-lein</strong> همیشه اسم را خنثی
+        می‌کنند، حتی برای آدم‌ها: <span lang="de" dir="ltr">das Mädchen</span>.
+      </li>
+      <li>
+        <strong class="text-foreground">بعضی اسم‌ها با آرتیکل دیگر معنی دیگری دارند:</strong>
+        <span lang="de" dir="ltr">der See</span> (دریاچه) و <span lang="de" dir="ltr">die See</span>
+        (دریا)، <span lang="de" dir="ltr">der Leiter</span> (مدیر) و
+        <span lang="de" dir="ltr">die Leiter</span> (نردبان).
+      </li>
+    </ul>
+
+    <h2 class="mt-10 mb-3 text-2xl font-bold tracking-tight">بهترین روش حفظ کردن آرتیکل</h2>
+    <p class="text-muted-foreground mb-4">
+      اسم را هیچ‌وقت بدون آرتیکل یاد نگیر. یک روش ساده این است که برای هر آرتیکل یک رنگ در نظر
+      بگیری، مثلاً آبی برای der، صورتی برای die و زرد برای das، و لغت را همیشه با همان رنگ ببینی.
+      اپلیکیشن Wortaso دقیقاً همین کار را می‌کند و هر لغت را با معنی فارسی و در فاصله‌های مناسب
+      دوباره مرورش می‌کند. برای شروع، <a href="/fa/loghat-almani-a1/" class="text-primary hover:underline"
+        >۳۸۸ لغت سطح A1 با آرتیکل و معنی فارسی</a
+      > را ببین.
+    </p>
+
+    <DownloadBox lang="fa" campaign="fa-articles" />
+  </div>
+</BaseLayout>

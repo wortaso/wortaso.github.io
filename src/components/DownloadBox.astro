@@ -11,7 +11,7 @@
  * Play Console > Acquisition reports with utm_source=website.
  */
 interface Props {
-  lang?: 'en' | 'de';
+  lang?: 'en' | 'de' | 'fa';
   campaign?: string;          // e.g. "blog", "cheatsheet", "wordlist-a1"
   variant?: 'full' | 'compact';
 }
@@ -23,7 +23,8 @@ const referrer = encodeURIComponent(
 const playUrl = `https://play.google.com/store/apps/details?id=com.wortaso.app&referrer=${referrer}`;
 // The iOS app is live only in the German App Store (the EN homepage shows a waitlist),
 // so the App Store button appears on German pages only.
-const appStoreUrl = lang === 'de' ? 'https://apps.apple.com/app/wortaso/id6473643421' : '';
+// Persian pages target Persian speakers living in Germany, so they get it too.
+const appStoreUrl = lang === 'de' || lang === 'fa' ? 'https://apps.apple.com/app/wortaso/id6473643421' : '';
 
 const copy = {
   en: {
@@ -41,6 +42,14 @@ const copy = {
     compact: 'Übe deutschen Wortschatz jeden Tag mit Wortaso. Über 12.000 Wörter, A1 bis C1.',
     play: 'Jetzt bei Google Play',
     ios: 'Laden im App Store',
+  },
+  fa: {
+    eyebrow: 'اپلیکیشن رایگان لغات آلمانی',
+    title: 'این لغات را با Wortaso برای همیشه یاد بگیر',
+    body: 'بیش از ۱۲٬۰۰۰ لغت آلمانی از سطح A1 تا C1 با معنی فارسی، آرتیکل‌های رنگی، جمله‌های نمونه و مرور هوشمند که هر لغت را درست قبل از فراموش شدن دوباره نشانت می‌دهد. شروع رایگان، بدون تبلیغات.',
+    compact: 'هر روز لغات آلمانی را با معنی فارسی در Wortaso تمرین کن. بیش از ۱۲٬۰۰۰ لغت، از A1 تا C1.',
+    play: 'دانلود از Google Play',
+    ios: 'دانلود از App Store',
   },
 }[lang];
 ---

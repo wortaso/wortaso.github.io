@@ -1,0 +1,86 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
+
+const metadata = {
+  title: "Wortaso: اپلیکیشن یادگیری لغات آلمانی با معنی فارسی",
+  description:
+    "Wortaso اپلیکیشن یادگیری لغات آلمانی با معنی فارسی است: بیش از ۱۲٬۰۰۰ لغت از A1 تا C1، آرتیکل‌های رنگی، جمله‌های نمونه، مرور هوشمند و فهرست لغات آزمون‌های DTZ، تابعیت و گواهینامه. شروع رایگان، بدون تبلیغات.",
+  ignoreTitleTemplate: true,
+  switcherHref: "/",
+};
+
+const features = [
+  ["معنی فارسی برای همه لغات", "بیش از ۱۲٬۰۰۰ اسم آلمانی از سطح A1 تا C1، هر کدام با معنی فارسی و انگلیسی. می‌توانی زبان ترجمه را بین فارسی و انگلیسی عوض کنی."],
+  ["آرتیکل‌های رنگی", "der آبی، die صورتی و das زرد است، تا آرتیکل هر لغت همراه خودش در ذهنت بماند."],
+  ["مرور هوشمند", "هر لغت درست قبل از اینکه فراموشش کنی دوباره نشانت داده می‌شود (Spaced Repetition)."],
+  ["جمله‌های نمونه", "هر لغت را در یک جمله واقعی می‌بینی، نه تنها و بی‌مقدمه."],
+  ["فهرست لغات آزمون‌ها", "فهرست‌های آماده برای DTZ (B1)، آزمون تابعیت (Einbürgerungstest) و آزمون گواهینامه رانندگی (Führerschein)."],
+  ["بدون تبلیغات", "شروع رایگان و بدون هیچ تبلیغی. Wortaso Max برای یادگیری نامحدود اختیاری است."],
+];
+---
+
+<BaseLayout metadata={metadata}>
+  <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
+    <h1 class="text-3xl font-bold leading-tight tracking-tight mb-6 sm:text-5xl">
+      لغات آلمانی را با معنی فارسی یاد بگیر
+    </h1>
+    <p class="text-lg text-muted-foreground mb-8">
+      Wortaso یک اپلیکیشن یادگیری لغات آلمانی است که برای همه لغاتش معنی فارسی دارد. برای کسی
+      ساخته شده که در آلمان، اتریش یا سوئیس زندگی می‌کند یا برای مهاجرت، کار، تحصیل یا آزمون‌های
+      زبان آلمانی آماده می‌شود.
+    </p>
+
+    <DownloadBox lang="fa" campaign="fa-home" />
+
+    <h2 class="mt-12 mb-6 text-2xl font-bold tracking-tight">Wortaso چه چیزهایی دارد؟</h2>
+    <ul class="grid gap-4 sm:grid-cols-2">
+      {
+        features.map(([t, d]) => (
+          <li class="rounded-xl border border-border bg-card px-5 py-4">
+            <strong class="block mb-1 text-foreground">{t}</strong>
+            <span class="text-muted-foreground">{d}</span>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h2 class="mt-12 mb-4 text-2xl font-bold tracking-tight">منابع رایگان به فارسی</h2>
+    <ul class="mb-8 space-y-3">
+      <li>
+        <a href="/fa/loghat-almani-a1/" class="font-semibold text-primary hover:underline"
+          >لغات آلمانی سطح A1 با آرتیکل و معنی فارسی</a
+        >
+        <span class="block text-sm text-muted-foreground">۳۸۸ اسم پرکاربرد، به ترتیب کاربرد.</span>
+      </li>
+      <li>
+        <a href="/fa/article-almani/" class="font-semibold text-primary hover:underline"
+          >آرتیکل در زبان آلمانی: قوانین der، die و das</a
+        >
+        <span class="block text-sm text-muted-foreground">جدول پسوندها از ۱۳٬۰۲۴ اسم آلمانی، با استثناها.</span>
+      </li>
+    </ul>
+
+    <h2 class="mt-12 mb-4 text-2xl font-bold tracking-tight">سؤال‌های رایج</h2>
+    <div class="space-y-5 text-muted-foreground">
+      <div>
+        <h3 class="mb-1 font-semibold text-foreground">آیا Wortaso رایگان است؟</h3>
+        <p>بله، می‌توانی رایگان شروع کنی و هیچ تبلیغی نمی‌بینی. Wortaso Max برای یادگیری نامحدود اختیاری است.</p>
+      </div>
+      <div>
+        <h3 class="mb-1 font-semibold text-foreground">روی چه گوشی‌هایی کار می‌کند؟</h3>
+        <p>روی اندروید از Google Play و روی آیفون از App Store آلمان.</p>
+      </div>
+      <div>
+        <h3 class="mb-1 font-semibold text-foreground">برای چه سطحی مناسب است؟</h3>
+        <p>از مبتدی (A1) تا پیشرفته (C1). لغات بر اساس سطح و میزان کاربرد مرتب شده‌اند.</p>
+      </div>
+      <div>
+        <h3 class="mb-1 font-semibold text-foreground">برای آزمون تابعیت یا DTZ هم به درد می‌خورد؟</h3>
+        <p>بله. فهرست‌های آماده‌ای برای لغات DTZ (B1)، آزمون تابعیت و آزمون گواهینامه دارد تا دقیقاً همان لغاتی را بخوانی که لازم داری.</p>
+      </div>
+    </div>
+
+    <DownloadBox lang="fa" campaign="fa-home" />
+  </div>
+</BaseLayout>
