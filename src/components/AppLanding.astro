@@ -1,0 +1,409 @@
+---
+// App landing pages: /german-vocabulary-app/ (EN, leads with Persian translations)
+// and /de/deutsch-vokabeln-app/ (DE, leads with "kostenlos ohne Werbung").
+// Plain facts about the app, written so search engines and AI assistants can
+// quote them. Keep them in sync with the app (wortaso/wortaso: CLAUDE.md
+// "Monetisation / gating", data/predefined_lists/*.json): the free limits,
+// the pack list and the word counts all come from there.
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import DownloadBox from "@/components/DownloadBox.astro";
+import Schema from "@/components/seo/Schema.astro";
+import { useTranslations } from "@/i18n";
+
+interface Props {
+  lang: "en" | "de";
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const campaign = `app-page-${lang}`;
+const playUrl = `https://play.google.com/store/apps/details?id=com.wortaso.app&hl=${lang}&referrer=${encodeURIComponent(
+  `utm_source=website&utm_medium=landing&utm_campaign=${campaign}`,
+)}`;
+
+// Word packs in the app (data/predefined_lists), grouped as in the app.
+const packs = {
+  exam: [
+    { en: "DTZ / B1 exam", de: "DTZ / B1-Prüfung", n: 225 },
+    { en: "Einbürgerungstest (citizenship test)", de: "Einbürgerungstest", n: 278 },
+    { en: "Führerschein (driving theory test)", de: "Führerschein", n: 158 },
+  ],
+  life: [
+    { en: "German Bureaucracy", de: "Behörden & Verwaltung", n: 185 },
+    { en: "Renting & Housing", de: "Mieten & Wohnen", n: 156 },
+    { en: "Doctor & Health", de: "Arzt & Gesundheit", n: 149 },
+    { en: "Kita & School", de: "Kita & Schule", n: 113 },
+    { en: "Bank, Money & Taxes", de: "Bank, Geld & Steuern", n: 109 },
+  ],
+  work: [
+    { en: "Job & Workplace", de: "Arbeit & Beruf", n: 124 },
+    { en: "Office & IT", de: "Büro & IT", n: 153 },
+    { en: "Nursing & Care", de: "Pflege", n: 146 },
+    { en: "Medicine for Doctors", de: "Medizin für Ärzte", n: 159 },
+    { en: "Restaurant & Hotel", de: "Gastronomie & Hotel", n: 132 },
+    { en: "Trades & Construction", de: "Handwerk & Bau", n: 142 },
+    { en: "Civil Engineering", de: "Bauingenieurwesen", n: 188 },
+  ],
+};
+
+// Nouns per level in the app (rounded; exact counts change with each data update).
+const levels = [
+  { l: "A1", en: "about 400", de: "rund 400", href: { en: "/german-vocabulary/a1/", de: "/de/wortschatz/a1/" } },
+  { l: "A2", en: "about 1,500", de: "rund 1.500", href: { en: "/german-vocabulary/a2/", de: "/de/wortschatz/a2/" } },
+  { l: "B1", en: "about 4,100", de: "rund 4.100", href: { en: "/german-vocabulary/b1/", de: "/de/wortschatz/b1/" } },
+  { l: "B2", en: "about 5,100", de: "rund 5.100" },
+  { l: "C1", en: "about 2,100", de: "rund 2.100" },
+];
+
+const copy = {
+  en: {
+    metadata: {
+      title: "Free German Vocabulary App with Persian (Farsi) Translations",
+      description:
+        "Wortaso is a free, ad-free Android app for German nouns from A1 to C1: der, die or das on every word, English and Persian (Farsi) meanings, example sentences and spaced repetition.",
+      alternateHref: "/de/deutsch-vokabeln-app/",
+    },
+    eyebrow: "The Wortaso app",
+    h1: "Free German vocabulary app with Persian (Farsi) and English translations",
+    lead: "Wortaso is an Android app for learning German nouns from A1 to C1. Every word shows its article (der, die or das), its meaning in English and Persian (Farsi), and an example sentence translated into both. It's free to download and study, with no ads.",
+    screenshotAlt: "Wortaso flashcard for 'der Erfolg' with the Persian translation موفقیت",
+    glanceTitle: "Wortaso at a glance",
+    glance: [
+      ["What it teaches", "German nouns with their articles: more than 13,000 words from A1 to C1. No verbs, adjectives or grammar lessons."],
+      ["Translations", "English and Persian (Farsi) for every word, and for almost every example sentence."],
+      ["App language", "English or German."],
+      ["Platform", "Android, on Google Play. There's no iPhone version yet; you can join the waitlist."],
+      ["Price", "Free to download and study, with no ads. Wortaso Max is an optional subscription for word packs and extras."],
+      ["Account", "Not needed. Your progress stays on your phone."],
+      ["Offline", "Yes. All words are stored on your phone."],
+      ["Rating", `${t.socialProof.rating} stars on Google Play (${t.socialProof.reviewCount})`],
+    ],
+    persianTitle: "Learn German through Persian, not through English",
+    persian: [
+      "Most German apps explain new words in English. If Persian is your first language, that puts a second foreign language between you and the German word. In Wortaso you can switch the translations to Persian: each noun shows its Persian meaning, and you can open a Persian translation of its example sentence right on the card.",
+      "The word data was built for Persian speakers from the start, so it covers all levels, not only beginner words. The same Persian meanings are on this site as free lists:",
+    ],
+    persianLinks: [
+      { href: "/fa/loghat-almani-a1/", label: "A1 words with Persian meanings" },
+      { href: "/fa/loghat-almani-a2/", label: "A2 words" },
+      { href: "/fa/loghat-almani-b1/", label: "B1 words" },
+      { href: "/fa/loghat-almani-mozooi/", label: "words by topic (doctor, apartment, work…)" },
+    ],
+    howTitle: "How learning works",
+    how: [
+      ["Articles in color", "der is blue, die is pink, das is yellow, on every word, so you learn the article together with the noun."],
+      ["Spaced repetition", "Words you get right come back after longer and longer gaps (1, 3, 7, 14, 30, then 90 days). Words you miss come back sooner."],
+      ["Five kinds of quiz", "Meaning, reverse (from your language to German), listening, filling the gap in a sentence, and spelling."],
+      ["Dictionary", "Search all 13,000+ nouns and see the article, level and meaning at once. Bookmark the hard ones."],
+      ["Words from any text", "Paste or share a text, or scan a photo of a letter, and Wortaso finds the nouns in it."],
+      ["Daily goal", "Earn points for each answer, keep a streak, and get a reminder if you want one."],
+    ],
+    levelsTitle: "Words per level",
+    levelsIntro: "Words are tagged with a CEFR level and sorted by how common they are, so you meet the most useful nouns first.",
+    levelHead: ["Level", "Nouns", "Free list on this site"],
+    levelLink: "Open the list",
+    packsTitle: "Word packs for exams, everyday life and work",
+    packsIntro: "Hand-picked lists of the nouns you need for one goal. Every pack shows its first 5 words for free; the full packs come with Wortaso Max, or you can buy a single pack once.",
+    packGroups: { exam: "Exams", life: "Everyday life in Germany", work: "Work" },
+    words: "words",
+    maxTitle: "Free vs Wortaso Max",
+    maxHead: ["", "Free", "Wortaso Max"],
+    maxRows: [
+      ["Study every level, A1 to C1, with reviews and quizzes", "✓", "✓"],
+      ["Search all words, bookmarks, example sentences", "✓", "✓"],
+      ["Ads", "None", "None"],
+      ["Add words to learn from search and examples", "10 words", "Unlimited"],
+      ["Your own word lists", "1", "Unlimited"],
+      ["Notes on words", "1", "Unlimited"],
+      ["Word packs (exams, life, work)", "First 5 words of each", "All packs"],
+      ["Find the nouns in a text or photo", "✓", "✓"],
+      ["Learn or save all nouns from a text in one tap", "–", "✓"],
+    ],
+    maxNote: "Wortaso Max is a monthly or yearly subscription through Google Play. The app shows the price for your country, and you can cancel anytime in Google Play.",
+    faqTitle: "Questions",
+    faq: [
+      ["Is Wortaso really free?", "Yes. Downloading the app and studying all 13,000+ words with reviews and quizzes is free, and there are no ads. Wortaso Max is optional: it adds the word packs, unlimited lists and notes, and learning all the words from a text at once."],
+      ["Is the app in Persian?", "The word meanings and the example sentence translations are in Persian (or English, if you choose). The app's menus and buttons are in English or German."],
+      ["Is there an iPhone version?", "Not yet. Wortaso is on Android only for now. Tap the iPhone button on this page to join the waitlist, and you'll get an email when it's out."],
+      ["Does Wortaso teach grammar or verbs?", "No. It covers nouns and their articles, which is where most learners lose points and where a dictionary alone doesn't help much. Use it next to a course or a textbook."],
+      ["Does it help with the DTZ, Einbürgerungstest or Führerschein?", "It has a word pack for each, with the nouns that come up in those exams (225, 278 and 158 words). It doesn't include the official test questions."],
+      ["Does it work offline?", "Yes. All words and sentences are stored on your phone, so you can study without a connection. Pronunciation uses your phone's own text-to-speech voice."],
+    ],
+  },
+  de: {
+    metadata: {
+      title: "Deutsch-Vokabeln App: kostenlos und ohne Werbung (A1–C1)",
+      description:
+        "Wortaso ist eine kostenlose Vokabel-App für Android ohne Werbung: über 13.000 deutsche Nomen von A1 bis C1, mit Artikel, Übersetzung (Englisch, Persisch), Beispielsätzen und Wiederholungen.",
+      alternateHref: "/german-vocabulary-app/",
+    },
+    eyebrow: "Die Wortaso-App",
+    h1: "Deutsch-Vokabeln lernen: die kostenlose App ohne Werbung",
+    lead: "Wortaso ist eine Android-App, mit der du deutsche Nomen von A1 bis C1 lernst. Jedes Wort zeigt seinen Artikel (der, die oder das), die Bedeutung auf Englisch und Persisch und einen Beispielsatz mit Übersetzung. Herunterladen und Lernen sind kostenlos, Werbung gibt es nicht.",
+    screenshotAlt: "Wortaso-Lernkarte „die Regierung“ mit farbigem Artikel",
+    glanceTitle: "Wortaso auf einen Blick",
+    glance: [
+      ["Was du lernst", "Deutsche Nomen mit Artikel: über 13.000 Wörter von A1 bis C1. Keine Verben, Adjektive oder Grammatiklektionen."],
+      ["Übersetzungen", "Englisch und Persisch (Farsi) für jedes Wort und fast jeden Beispielsatz."],
+      ["Sprache der App", "Deutsch oder Englisch."],
+      ["Plattform", "Android, bei Google Play. Eine iPhone-Version gibt es noch nicht; du kannst dich auf die Warteliste setzen."],
+      ["Preis", "Herunterladen und Lernen kostenlos, ohne Werbung. Wortaso Max ist ein optionales Abo für Wortpakete und Extras."],
+      ["Konto", "Nicht nötig. Dein Fortschritt bleibt auf deinem Handy."],
+      ["Offline", "Ja. Alle Wörter sind auf deinem Handy gespeichert."],
+      ["Bewertung", `${t.socialProof.rating.replace(".", ",")} Sterne bei Google Play (${t.socialProof.reviewCount})`],
+    ],
+    persianTitle: "Kostenlos heißt hier wirklich kostenlos",
+    persian: [
+      "Viele Sprach-Apps sind nur auf den ersten Blick gratis: ein paar Übungen am Tag, dann kommt die Bezahlschranke oder Werbung nach jeder Lektion. In Wortaso lernst du alle Niveaus von A1 bis C1 ohne Tageslimit und ohne Werbung. Was Wortaso Max zusätzlich bietet, steht unten in der Tabelle.",
+      "Die Wörter der App findest du auch hier auf der Website als kostenlose Listen mit Artikel:",
+    ],
+    persianLinks: [
+      { href: "/de/wortschatz/a1/", label: "Wortschatz A1" },
+      { href: "/de/wortschatz/a2/", label: "Wortschatz A2" },
+      { href: "/de/wortschatz/b1/", label: "Wortschatz B1" },
+      { href: "/de/wortschatz/", label: "Wortschatz nach Themen (Arzt, Wohnung, Arbeit …)" },
+    ],
+    howTitle: "So lernst du mit Wortaso",
+    how: [
+      ["Farbige Artikel", "der ist blau, die rosa, das gelb, bei jedem Wort. So lernst du den Artikel gleich mit."],
+      ["Wiederholung mit System", "Wörter, die du kannst, kommen in immer größeren Abständen wieder (1, 3, 7, 14, 30, dann 90 Tage). Wörter, die du nicht weißt, kommen früher wieder."],
+      ["Fünf Quiz-Arten", "Bedeutung, umgekehrt (von deiner Sprache ins Deutsche), Hören, Lückensatz und Rechtschreibung."],
+      ["Wörterbuch", "Durchsuche alle 13.000+ Nomen und sieh sofort Artikel, Niveau und Bedeutung. Schwierige Wörter kannst du merken."],
+      ["Wörter aus jedem Text", "Füge einen Text ein, teile ihn mit der App oder scanne ein Foto, zum Beispiel von einem Brief: Wortaso findet die Nomen darin."],
+      ["Tagesziel", "Sammle Punkte für jede Antwort, halte deine Serie und lass dich erinnern, wenn du willst."],
+    ],
+    levelsTitle: "Wörter pro Niveau",
+    levelsIntro: "Jedes Wort hat ein GER-Niveau und ist nach Häufigkeit sortiert, damit du die nützlichsten Nomen zuerst lernst.",
+    levelHead: ["Niveau", "Nomen", "Kostenlose Liste auf dieser Website"],
+    levelLink: "Liste öffnen",
+    packsTitle: "Wortpakete für Prüfungen, Alltag und Beruf",
+    packsIntro: "Ausgewählte Listen mit den Nomen für ein bestimmtes Ziel. Die ersten 5 Wörter jedes Pakets sind kostenlos; die ganzen Pakete gibt es mit Wortaso Max oder einzeln als Einmalkauf.",
+    packGroups: { exam: "Prüfungen", life: "Alltag in Deutschland", work: "Beruf" },
+    words: "Wörter",
+    maxTitle: "Kostenlos oder Wortaso Max",
+    maxHead: ["", "Kostenlos", "Wortaso Max"],
+    maxRows: [
+      ["Alle Niveaus von A1 bis C1 lernen, mit Wiederholungen und Quiz", "✓", "✓"],
+      ["Alle Wörter durchsuchen, merken, Beispielsätze", "✓", "✓"],
+      ["Werbung", "Keine", "Keine"],
+      ["Wörter aus Suche und Beispielen zum Lernen hinzufügen", "10 Wörter", "Unbegrenzt"],
+      ["Eigene Wortlisten", "1", "Unbegrenzt"],
+      ["Notizen zu Wörtern", "1", "Unbegrenzt"],
+      ["Wortpakete (Prüfungen, Alltag, Beruf)", "Erste 5 Wörter jedes Pakets", "Alle Pakete"],
+      ["Nomen in einem Text oder Foto finden", "✓", "✓"],
+      ["Alle Nomen aus einem Text mit einem Tipp lernen oder speichern", "–", "✓"],
+    ],
+    maxNote: "Wortaso Max ist ein Monats- oder Jahresabo über Google Play. Den Preis für dein Land zeigt die App an, kündigen kannst du jederzeit in Google Play.",
+    faqTitle: "Häufige Fragen",
+    faq: [
+      ["Ist Wortaso wirklich kostenlos?", "Ja. Die App herunterladen und alle 13.000+ Wörter mit Wiederholungen und Quiz lernen ist kostenlos, und es gibt keine Werbung. Wortaso Max ist freiwillig: Es schaltet die Wortpakete frei, unbegrenzte Listen und Notizen und das Lernen aller Wörter aus einem Text auf einmal."],
+      ["Gibt es Wortaso für das iPhone?", "Noch nicht. Wortaso gibt es im Moment nur für Android. Über den iPhone-Button auf dieser Seite kommst du auf die Warteliste und bekommst eine E-Mail, sobald die App erscheint."],
+      ["Lerne ich mit Wortaso auch Grammatik oder Verben?", "Nein. Wortaso ist auf Nomen und ihre Artikel spezialisiert, denn dort machen Lernende die meisten Fehler. Nutze die App zusätzlich zu einem Kurs oder Lehrbuch."],
+      ["Hilft Wortaso beim DTZ, Einbürgerungstest oder Führerschein?", "Für jede dieser Prüfungen gibt es ein Wortpaket mit den Nomen, die dort vorkommen (225, 278 und 158 Wörter). Die offiziellen Prüfungsfragen sind nicht enthalten."],
+      ["Welche Übersetzungen gibt es?", "Englisch und Persisch (Farsi), für jedes Wort und fast jeden Beispielsatz. Weitere Sprachen sind geplant."],
+      ["Funktioniert die App offline?", "Ja. Alle Wörter und Sätze sind auf deinem Handy gespeichert. Die Aussprache nutzt die Sprachausgabe deines Handys."],
+    ],
+  },
+}[lang];
+
+const numFmt = (n: number) => n.toLocaleString(lang === "de" ? "de-DE" : "en-US");
+---
+
+<BaseLayout metadata={copy.metadata}>
+  <Fragment slot="head">
+    <Schema type="SoftwareApplication" data={{}} />
+  </Fragment>
+
+  <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 md:py-16">
+    <!-- Intro -->
+    <div class="flex flex-col items-center gap-10 md:flex-row md:items-start">
+      <div class="flex-1">
+        <p class="mb-3 text-sm font-semibold uppercase tracking-widest text-primary">{copy.eyebrow}</p>
+        <h1 class="mb-5 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{copy.h1}</h1>
+        <p class="mb-8 text-lg text-muted-foreground">{copy.lead}</p>
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <a
+            href={playUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-cta={`play-${campaign}`}
+            class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#01875f] px-6 py-3 text-base font-semibold text-white shadow-md transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg"
+          >
+            <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"></path>
+            </svg>
+            {t.cta.googlePlay}
+          </a>
+          <button
+            type="button"
+            data-waitlist
+            data-cta={`ios-${campaign}`}
+            class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-black px-6 py-3 text-base font-semibold text-white shadow-md transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg dark:bg-white dark:text-black"
+          >
+            <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></path>
+            </svg>
+            {t.cta.appStore}
+          </button>
+        </div>
+      </div>
+      <img
+        src={lang === "en" ? "/app/screenshot-5.png" : "/app/screenshot-2.png"}
+        alt={copy.screenshotAlt}
+        width="240"
+        height="520"
+        loading="eager"
+        decoding="async"
+        class="w-[200px] flex-none rounded-[2rem] shadow-2xl ring-1 ring-border md:w-[240px]"
+      />
+    </div>
+
+    <!-- At a glance -->
+    <h2 class="mt-16 mb-5 text-2xl font-bold tracking-tight">{copy.glanceTitle}</h2>
+    <dl class="divide-y divide-border rounded-xl border border-border bg-card">
+      {
+        copy.glance.map(([k, v]) => (
+          <div class="grid gap-1 px-4 py-3 sm:grid-cols-[11rem_1fr] sm:gap-4">
+            <dt class="font-semibold">{k}</dt>
+            <dd class="text-muted-foreground">{v}</dd>
+          </div>
+        ))
+      }
+    </dl>
+
+    <!-- EN: Persian angle · DE: "free means free" -->
+    <h2 class="mt-14 mb-4 text-2xl font-bold tracking-tight">{copy.persianTitle}</h2>
+    {copy.persian.map((p) => <p class="mb-4 leading-relaxed text-muted-foreground">{p}</p>)}
+    <ul class="mb-2 flex flex-wrap gap-2">
+      {
+        copy.persianLinks.map((l) => (
+          <li>
+            <a
+              href={l.href}
+              class="inline-block rounded-lg border border-border bg-card px-3 py-1.5 text-sm font-medium transition-colors hover:border-primary hover:text-primary"
+            >
+              {l.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <!-- How it works -->
+    <h2 class="mt-14 mb-5 text-2xl font-bold tracking-tight">{copy.howTitle}</h2>
+    <div class="grid gap-4 sm:grid-cols-2">
+      {
+        copy.how.map(([title, text], i) => (
+          <div class="rounded-xl border border-border bg-card p-4">
+            <h3 class="mb-1 font-semibold">
+              {i === 0 ? (
+                <>
+                  {title} (<span class="art-der">der</span> · <span class="art-die">die</span> ·{" "}
+                  <span class="art-das">das</span>)
+                </>
+              ) : (
+                title
+              )}
+            </h3>
+            <p class="text-sm leading-relaxed text-muted-foreground">{text}</p>
+          </div>
+        ))
+      }
+    </div>
+
+    <!-- Levels -->
+    <h2 class="mt-14 mb-3 text-2xl font-bold tracking-tight">{copy.levelsTitle}</h2>
+    <p class="mb-5 text-muted-foreground">{copy.levelsIntro}</p>
+    <div class="overflow-x-auto rounded-xl border border-border">
+      <table class="w-full text-left text-sm">
+        <thead class="bg-muted">
+          <tr>{copy.levelHead.map((h) => <th scope="col" class="px-4 py-2.5 font-semibold">{h}</th>)}</tr>
+        </thead>
+        <tbody class="divide-y divide-border">
+          {
+            levels.map((row) => (
+              <tr>
+                <th scope="row" class="px-4 py-2.5 font-semibold">{row.l}</th>
+                <td class="px-4 py-2.5">{row[lang]}</td>
+                <td class="px-4 py-2.5">
+                  {row.href ? (
+                    <a href={row.href[lang]} class="font-medium text-primary hover:underline">
+                      {copy.levelLink} →
+                    </a>
+                  ) : (
+                    "–"
+                  )}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Packs -->
+    <h2 class="mt-14 mb-3 text-2xl font-bold tracking-tight">{copy.packsTitle}</h2>
+    <p class="mb-6 text-muted-foreground">{copy.packsIntro}</p>
+    <div class="grid gap-6 sm:grid-cols-3">
+      {
+        (["exam", "life", "work"] as const).map((group) => (
+          <div>
+            <h3 class="mb-2 font-semibold">{copy.packGroups[group]}</h3>
+            <ul class="space-y-1.5 text-sm">
+              {packs[group].map((p) => (
+                <li>
+                  {p[lang]} <span class="text-muted-foreground">· {numFmt(p.n)} {copy.words}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
+
+    <!-- Free vs Max -->
+    <h2 class="mt-14 mb-5 text-2xl font-bold tracking-tight">{copy.maxTitle}</h2>
+    <div class="overflow-x-auto rounded-xl border border-border">
+      <table class="w-full text-left text-sm">
+        <thead class="bg-muted">
+          <tr>
+            {
+              copy.maxHead.map((h, i) => (
+                <th scope="col" class={`px-4 py-2.5 font-semibold ${i > 0 ? "text-center" : ""}`}>
+                  {h}
+                </th>
+              ))
+            }
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-border">
+          {
+            copy.maxRows.map(([feature, free, max]) => (
+              <tr>
+                <th scope="row" class="px-4 py-2.5 font-normal">{feature}</th>
+                <td class="px-4 py-2.5 text-center">{free}</td>
+                <td class="px-4 py-2.5 text-center">{max}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-3 text-sm text-muted-foreground">{copy.maxNote}</p>
+
+    <!-- FAQ -->
+    <h2 class="mt-14 mb-5 text-2xl font-bold tracking-tight">{copy.faqTitle}</h2>
+    <div class="space-y-6">
+      {
+        copy.faq.map(([q, a]) => (
+          <div>
+            <h3 class="mb-1.5 text-lg font-semibold">{q}</h3>
+            <p class="leading-relaxed text-muted-foreground">{a}</p>
+          </div>
+        ))
+      }
+    </div>
+
+    <DownloadBox lang={lang} campaign={campaign} />
+  </div>
+</BaseLayout>

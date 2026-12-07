@@ -101,7 +101,7 @@ export const en = {
         appStore: "iPhone: join the waitlist",
         googlePlay: "Get on Google Play",
     },
-    footer: { privacy: "Privacy Policy", terms: "Terms of Use", impressum: "Legal Notice", copyright: "All rights reserved." },
+    footer: { app: "The Wortaso app", privacy: "Privacy Policy", terms: "Terms of Use", impressum: "Legal Notice", copyright: "All rights reserved." },
     blog: {
         tagline: "Blog",
         title: "Our Publications",

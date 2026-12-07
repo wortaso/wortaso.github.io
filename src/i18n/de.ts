@@ -104,6 +104,7 @@ export const de: Translations = {
         googlePlay: "Bei Google Play laden",
     },
     footer: {
+        app: "Die Wortaso-App",
         privacy: "Datenschutzerklärung",
         terms: "Nutzungsbedingungen",
         impressum: "Impressum",
