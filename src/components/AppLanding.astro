@@ -1,6 +1,7 @@
 ---
 // App landing pages: /german-vocabulary-app/ (EN, leads with Persian translations)
-// and /de/deutsch-vokabeln-app/ (DE, leads with "kostenlos ohne Werbung").
+// /de/deutsch-vokabeln-app/ (DE, leads with "kostenlos ohne Werbung") and
+// /fa/app-loghat-almani/ (FA, same angle as EN).
 // Plain facts about the app, written so search engines and AI assistants can
 // quote them. Keep them in sync with the app (wortaso/wortaso: CLAUDE.md
 // "Monetisation / gating", data/predefined_lists/*.json): the free limits,
@@ -8,13 +9,16 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import DownloadBox from "@/components/DownloadBox.astro";
 import Schema from "@/components/seo/Schema.astro";
+import FaFont from "@/components/FaFont.astro";
 import { useTranslations } from "@/i18n";
 
 interface Props {
-  lang: "en" | "de";
+  lang: "en" | "de" | "fa";
 }
 const { lang } = Astro.props;
-const t = useTranslations(lang);
+// Persian pages have no full translation set; the rating figures come from the English one.
+const t = useTranslations(lang === "fa" ? "en" : lang);
+const isFa = lang === "fa";
 
 const campaign = `app-page-${lang}`;
 const playUrl = `https://play.google.com/store/apps/details?id=com.wortaso.app&hl=${lang}&referrer=${encodeURIComponent(
@@ -24,35 +28,35 @@ const playUrl = `https://play.google.com/store/apps/details?id=com.wortaso.app&h
 // Word packs in the app (data/predefined_lists), grouped as in the app.
 const packs = {
   exam: [
-    { en: "DTZ / B1 exam", de: "DTZ / B1-Prüfung", n: 225 },
-    { en: "Einbürgerungstest (citizenship test)", de: "Einbürgerungstest", n: 278 },
-    { en: "Führerschein (driving theory test)", de: "Führerschein", n: 158 },
+    { en: "DTZ / B1 exam", de: "DTZ / B1-Prüfung", fa: "آزمون DTZ / B1", n: 225 },
+    { en: "Einbürgerungstest (citizenship test)", de: "Einbürgerungstest", fa: "آزمون تابعیت (Einbürgerungstest)", n: 278 },
+    { en: "Führerschein (driving theory test)", de: "Führerschein", fa: "آزمون تئوری گواهینامه (Führerschein)", n: 158 },
   ],
   life: [
-    { en: "German Bureaucracy", de: "Behörden & Verwaltung", n: 185 },
-    { en: "Renting & Housing", de: "Mieten & Wohnen", n: 156 },
-    { en: "Doctor & Health", de: "Arzt & Gesundheit", n: 149 },
-    { en: "Kita & School", de: "Kita & Schule", n: 113 },
-    { en: "Bank, Money & Taxes", de: "Bank, Geld & Steuern", n: 109 },
+    { en: "German Bureaucracy", de: "Behörden & Verwaltung", fa: "اداره‌ها و کارهای اداری", n: 185 },
+    { en: "Renting & Housing", de: "Mieten & Wohnen", fa: "اجاره و خانه", n: 156 },
+    { en: "Doctor & Health", de: "Arzt & Gesundheit", fa: "دکتر و سلامت", n: 149 },
+    { en: "Kita & School", de: "Kita & Schule", fa: "مهدکودک و مدرسه", n: 113 },
+    { en: "Bank, Money & Taxes", de: "Bank, Geld & Steuern", fa: "بانک، پول و مالیات", n: 109 },
   ],
   work: [
-    { en: "Job & Workplace", de: "Arbeit & Beruf", n: 124 },
-    { en: "Office & IT", de: "Büro & IT", n: 153 },
-    { en: "Nursing & Care", de: "Pflege", n: 146 },
-    { en: "Medicine for Doctors", de: "Medizin für Ärzte", n: 159 },
-    { en: "Restaurant & Hotel", de: "Gastronomie & Hotel", n: 132 },
-    { en: "Trades & Construction", de: "Handwerk & Bau", n: 142 },
-    { en: "Civil Engineering", de: "Bauingenieurwesen", n: 188 },
+    { en: "Job & Workplace", de: "Arbeit & Beruf", fa: "کار و محل کار", n: 124 },
+    { en: "Office & IT", de: "Büro & IT", fa: "کار اداری و IT", n: 153 },
+    { en: "Nursing & Care", de: "Pflege", fa: "پرستاری و مراقبت", n: 146 },
+    { en: "Medicine for Doctors", de: "Medizin für Ärzte", fa: "پزشکی برای پزشکان", n: 159 },
+    { en: "Restaurant & Hotel", de: "Gastronomie & Hotel", fa: "رستوران و هتل", n: 132 },
+    { en: "Trades & Construction", de: "Handwerk & Bau", fa: "فنی و ساختمانی", n: 142 },
+    { en: "Civil Engineering", de: "Bauingenieurwesen", fa: "مهندسی عمران", n: 188 },
   ],
 };
 
 // Nouns per level in the app (rounded; exact counts change with each data update).
 const levels = [
-  { l: "A1", en: "about 400", de: "rund 400", href: { en: "/german-vocabulary/a1/", de: "/de/wortschatz/a1/" } },
-  { l: "A2", en: "about 1,500", de: "rund 1.500", href: { en: "/german-vocabulary/a2/", de: "/de/wortschatz/a2/" } },
-  { l: "B1", en: "about 4,100", de: "rund 4.100", href: { en: "/german-vocabulary/b1/", de: "/de/wortschatz/b1/" } },
-  { l: "B2", en: "about 5,100", de: "rund 5.100" },
-  { l: "C1", en: "about 2,100", de: "rund 2.100" },
+  { l: "A1", en: "about 400", de: "rund 400", fa: "حدود ۴۰۰", href: { en: "/german-vocabulary/a1/", de: "/de/wortschatz/a1/", fa: "/fa/loghat-almani-a1/" } },
+  { l: "A2", en: "about 1,500", de: "rund 1.500", fa: "حدود ۱٬۵۰۰", href: { en: "/german-vocabulary/a2/", de: "/de/wortschatz/a2/", fa: "/fa/loghat-almani-a2/" } },
+  { l: "B1", en: "about 4,100", de: "rund 4.100", fa: "حدود ۴٬۱۰۰", href: { en: "/german-vocabulary/b1/", de: "/de/wortschatz/b1/", fa: "/fa/loghat-almani-b1/" } },
+  { l: "B2", en: "about 5,100", de: "rund 5.100", fa: "حدود ۵٬۱۰۰" },
+  { l: "C1", en: "about 2,100", de: "rund 2.100", fa: "حدود ۲٬۱۰۰" },
 ];
 
 const copy = {
@@ -63,6 +67,8 @@ const copy = {
         "Wortaso is a free, ad-free Android app for German nouns from A1 to C1: der, die or das on every word, English and Persian (Farsi) meanings, example sentences and spaced repetition.",
       alternateHref: "/de/deutsch-vokabeln-app/",
     },
+    play: t.cta.googlePlay,
+    ios: t.cta.appStore,
     eyebrow: "The Wortaso app",
     h1: "Free German vocabulary app with Persian (Farsi) and English translations",
     lead: "Wortaso is an Android app for learning German nouns from A1 to C1. Every word shows its article (der, die or das), its meaning in English and Persian (Farsi), and an example sentence translated into both. It's free to download and study, with no ads.",
@@ -81,7 +87,7 @@ const copy = {
     persianTitle: "Learn German through Persian, not through English",
     persian: [
       "Most German apps explain new words in English. If Persian is your first language, that puts a second foreign language between you and the German word. In Wortaso you can switch the translations to Persian: each noun shows its Persian meaning, and you can open a Persian translation of its example sentence right on the card.",
-      "The word data was built for Persian speakers from the start, so it covers all levels, not only beginner words. The same Persian meanings are on this site as free lists:",
+      "The Persian meanings cover every level, not only beginner words. The same meanings are on this site as free lists:",
     ],
     persianLinks: [
       { href: "/fa/loghat-almani-a1/", label: "A1 words with Persian meanings" },
@@ -137,6 +143,8 @@ const copy = {
         "Wortaso ist eine kostenlose Vokabel-App für Android ohne Werbung: über 13.000 deutsche Nomen von A1 bis C1, mit Artikel, Übersetzung (Englisch, Persisch), Beispielsätzen und Wiederholungen.",
       alternateHref: "/german-vocabulary-app/",
     },
+    play: t.cta.googlePlay,
+    ios: t.cta.appStore,
     eyebrow: "Die Wortaso-App",
     h1: "Deutsch-Vokabeln lernen: die kostenlose App ohne Werbung",
     lead: "Wortaso ist eine Android-App, mit der du deutsche Nomen von A1 bis C1 lernst. Jedes Wort zeigt seinen Artikel (der, die oder das), die Bedeutung auf Englisch und Persisch und einen Beispielsatz mit Übersetzung. Herunterladen und Lernen sind kostenlos, Werbung gibt es nicht.",
@@ -204,12 +212,90 @@ const copy = {
       ["Funktioniert die App offline?", "Ja. Alle Wörter und Sätze sind auf deinem Handy gespeichert. Die Aussprache nutzt die Sprachausgabe deines Handys."],
     ],
   },
+  fa: {
+    metadata: {
+      title: "اپلیکیشن یادگیری لغات آلمانی با معنی فارسی (رایگان، بدون تبلیغات)",
+      description:
+        "Wortaso اپلیکیشن رایگان و بدون تبلیغ اندروید برای یادگیری اسم‌های آلمانی از A1 تا C1 است: آرتیکل der، die یا das برای هر لغت، معنی فارسی و انگلیسی، جمله‌های نمونه و مرور هوشمند.",
+    },
+    play: "دانلود از Google Play",
+    ios: "آیفون: ثبت در لیست انتظار",
+    eyebrow: "اپلیکیشن Wortaso",
+    h1: "اپلیکیشن رایگان یادگیری لغات آلمانی با معنی فارسی",
+    lead: "Wortaso یک اپلیکیشن اندروید برای یادگیری اسم‌های آلمانی از سطح A1 تا C1 است. هر لغت آرتیکلش (der، die یا das)، معنی فارسی و انگلیسی و یک جمله نمونه با ترجمه فارسی و انگلیسی دارد. دانلود و یادگیری رایگان است و هیچ تبلیغی ندارد.",
+    screenshotAlt: "کارت لغت der Erfolg در Wortaso با معنی فارسی موفقیت",
+    glanceTitle: "Wortaso در یک نگاه",
+    glance: [
+      ["چه چیزی یاد می‌گیری", "اسم‌های آلمانی همراه با آرتیکل: بیش از ۱۳٬۰۰۰ لغت از سطح A1 تا C1. فعل، صفت و درس گرامر ندارد."],
+      ["ترجمه‌ها", "فارسی و انگلیسی، برای همه لغات و تقریباً همه جمله‌های نمونه."],
+      ["زبان منوهای اپ", "انگلیسی یا آلمانی."],
+      ["گوشی", "اندروید، از Google Play. نسخه آیفون هنوز منتشر نشده؛ می‌توانی در لیست انتظار ثبت‌نام کنی."],
+      ["قیمت", "دانلود و یادگیری رایگان و بدون تبلیغات. Wortaso Max اشتراکی اختیاری برای بسته‌های لغت و امکانات بیشتر است."],
+      ["حساب کاربری", "لازم نیست. پیشرفتت روی گوشی خودت می‌ماند."],
+      ["بدون اینترنت", "کار می‌کند. همه لغات روی گوشی ذخیره می‌شوند."],
+      ["امتیاز", `${Number(t.socialProof.rating).toLocaleString("fa-IR")} ستاره در Google Play (${Number(t.socialProof.reviewCount.split(" ")[0]).toLocaleString("fa-IR")} نظر)`],
+    ],
+    persianTitle: "آلمانی را از راه فارسی یاد بگیر، نه از راه انگلیسی",
+    persian: [
+      "بیشتر اپلیکیشن‌های آموزش آلمانی معنی لغات را به انگلیسی می‌گویند. اگر زبان اولت فارسی است، یعنی بین تو و لغت آلمانی یک زبان خارجی دیگر هم قرار می‌گیرد. در Wortaso می‌توانی زبان ترجمه را فارسی کنی: هر اسم معنی فارسی‌اش را نشان می‌دهد و ترجمه فارسی جمله نمونه‌اش را هم همان‌جا روی کارت می‌توانی باز کنی.",
+      "معنی فارسی برای همه سطح‌ها هست، نه فقط برای لغات مبتدی. همین لغات با معنی فارسی به صورت فهرست رایگان در این سایت هم هستند:",
+    ],
+    persianLinks: [
+      { href: "/fa/loghat-almani-a1/", label: "لغات A1 با معنی فارسی" },
+      { href: "/fa/loghat-almani-a2/", label: "لغات A2" },
+      { href: "/fa/loghat-almani-b1/", label: "لغات B1" },
+      { href: "/fa/loghat-almani-mozooi/", label: "لغات موضوعی (دکتر، خانه، کار…)" },
+      { href: "/fa/article-almani/", label: "قوانین آرتیکل der، die و das" },
+    ],
+    howTitle: "یادگیری با Wortaso چطور است؟",
+    how: [
+      ["آرتیکل‌های رنگی", "der آبی، die صورتی و das زرد است، روی همه لغات. پس آرتیکل را همراه خود اسم یاد می‌گیری."],
+      ["مرور هوشمند", "لغاتی که درست جواب می‌دهی با فاصله‌های بیشتر و بیشتر دوباره می‌آیند (۱، ۳، ۷، ۱۴، ۳۰ و بعد ۹۰ روز). لغاتی که بلد نیستی زودتر برمی‌گردند."],
+      ["پنج نوع تمرین", "معنی، برعکس (از زبان خودت به آلمانی)، شنیداری، پر کردن جای خالی در جمله، و املا."],
+      ["دیکشنری", "بین همه بیش از ۱۳٬۰۰۰ اسم جستجو کن و آرتیکل، سطح و معنی را یک‌جا ببین. لغات سخت را نشانه‌گذاری کن."],
+      ["لغات هر متنی", "متنی را کپی یا با اپ به اشتراک بگذار، یا از یک نامه عکس بگیر؛ Wortaso اسم‌های داخلش را پیدا می‌کند."],
+      ["هدف روزانه", "برای هر جواب امتیاز بگیر، روزهای پشت‌سرهمت را حفظ کن و اگر خواستی یادآور بگذار."],
+    ],
+    levelsTitle: "تعداد لغات در هر سطح",
+    levelsIntro: "هر لغت سطح CEFR دارد و بر اساس میزان کاربرد مرتب شده است، تا اول مفیدترین اسم‌ها را یاد بگیری.",
+    levelHead: ["سطح", "تعداد اسم", "فهرست رایگان در این سایت"],
+    levelLink: "دیدن فهرست",
+    packsTitle: "بسته‌های لغت برای آزمون، زندگی روزمره و کار",
+    packsIntro: "فهرست‌های انتخاب‌شده از اسم‌هایی که برای یک هدف مشخص لازم داری. ۵ لغت اول هر بسته رایگان است؛ بسته‌های کامل با Wortaso Max باز می‌شوند، یا می‌توانی یک بسته را جداگانه و یک‌بار برای همیشه بخری.",
+    packGroups: { exam: "آزمون‌ها", life: "زندگی روزمره در آلمان", work: "کار" },
+    words: "لغت",
+    maxTitle: "رایگان یا Wortaso Max",
+    maxHead: ["", "رایگان", "Wortaso Max"],
+    maxRows: [
+      ["یادگیری همه سطح‌ها از A1 تا C1، با مرور و تمرین", "✓", "✓"],
+      ["جستجو در همه لغات، نشانه‌گذاری، جمله‌های نمونه", "✓", "✓"],
+      ["تبلیغات", "ندارد", "ندارد"],
+      ["اضافه کردن لغت از جستجو و جمله‌های نمونه برای یادگیری", "۱۰ لغت", "نامحدود"],
+      ["فهرست‌های شخصی", "۱", "نامحدود"],
+      ["یادداشت روی لغات", "۱", "نامحدود"],
+      ["بسته‌های لغت (آزمون، زندگی، کار)", "۵ لغت اول هر بسته", "همه بسته‌ها"],
+      ["پیدا کردن اسم‌های یک متن یا عکس", "✓", "✓"],
+      ["یادگیری یا ذخیره همه اسم‌های یک متن با یک لمس", "–", "✓"],
+    ],
+    maxNote: "Wortaso Max اشتراک ماهانه یا سالانه از طریق Google Play است. قیمت برای کشور تو در خود اپ نشان داده می‌شود و هر وقت بخواهی می‌توانی آن را در Google Play لغو کنی.",
+    faqTitle: "سؤال‌های رایج",
+    faq: [
+      ["آیا Wortaso واقعاً رایگان است؟", "بله. دانلود اپ و یادگیری همه بیش از ۱۳٬۰۰۰ لغت با مرور و تمرین رایگان است و هیچ تبلیغی ندارد. Wortaso Max اختیاری است: بسته‌های لغت، فهرست‌ها و یادداشت‌های نامحدود و یادگیری همه لغات یک متن با یک لمس را اضافه می‌کند."],
+      ["آیا اپ فارسی است؟", "معنی لغات و ترجمه جمله‌های نمونه فارسی است (یا انگلیسی، اگر بخواهی). منوها و دکمه‌های اپ فعلاً انگلیسی یا آلمانی هستند."],
+      ["نسخه آیفون دارد؟", "هنوز نه. Wortaso فعلاً فقط برای اندروید است. با دکمه آیفون در همین صفحه در لیست انتظار ثبت‌نام کن تا وقتی منتشر شد برایت ایمیل بفرستیم."],
+      ["گرامر یا فعل هم یاد می‌دهد؟", "نه. Wortaso روی اسم‌ها و آرتیکل‌شان تمرکز دارد، همان جایی که بیشتر زبان‌آموزها اشتباه می‌کنند. آن را کنار کلاس یا کتاب درسی استفاده کن."],
+      ["برای DTZ، آزمون تابعیت یا گواهینامه کمک می‌کند؟", "برای هر کدام یک بسته لغت دارد، با اسم‌هایی که در آن آزمون می‌آیند (۲۲۵، ۲۷۸ و ۱۵۸ لغت). سؤال‌های رسمی آزمون در آن نیست."],
+      ["بدون اینترنت کار می‌کند؟", "بله. همه لغات و جمله‌ها روی گوشی ذخیره می‌شوند و بدون اینترنت هم می‌توانی تمرین کنی. تلفظ با صدای خواندن متن (Text-to-Speech) خود گوشی پخش می‌شود."],
+    ],
+  },
 }[lang];
 
-const numFmt = (n: number) => n.toLocaleString(lang === "de" ? "de-DE" : "en-US");
+const numFmt = (n: number) => n.toLocaleString({ en: "en-US", de: "de-DE", fa: "fa-IR" }[lang]);
+const arrow = isFa ? "←" : "→";
 ---
 
 <BaseLayout metadata={copy.metadata}>
+  {isFa && <FaFont />}
   <Fragment slot="head">
     <Schema type="SoftwareApplication" data={{}} />
   </Fragment>
@@ -232,7 +318,7 @@ const numFmt = (n: number) => n.toLocaleString(lang === "de" ? "de-DE" : "en-US"
             <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"></path>
             </svg>
-            {t.cta.googlePlay}
+            {copy.play}
           </a>
           <button
             type="button"
@@ -243,12 +329,12 @@ const numFmt = (n: number) => n.toLocaleString(lang === "de" ? "de-DE" : "en-US"
             <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></path>
             </svg>
-            {t.cta.appStore}
+            {copy.ios}
           </button>
         </div>
       </div>
       <img
-        src={lang === "en" ? "/app/screenshot-5.png" : "/app/screenshot-2.png"}
+        src={lang === "de" ? "/app/screenshot-2.png" : "/app/screenshot-5.png"}
         alt={copy.screenshotAlt}
         width="240"
         height="520"
@@ -298,8 +384,10 @@ const numFmt = (n: number) => n.toLocaleString(lang === "de" ? "de-DE" : "en-US"
             <h3 class="mb-1 font-semibold">
               {i === 0 ? (
                 <>
-                  {title} (<span class="art-der">der</span> · <span class="art-die">die</span> ·{" "}
-                  <span class="art-das">das</span>)
+                  {title} (<span lang="de" dir="ltr">
+                    <span class="art-der">der</span> · <span class="art-die">die</span> ·{" "}
+                    <span class="art-das">das</span>
+                  </span>)
                 </>
               ) : (
                 title
@@ -315,7 +403,7 @@ const numFmt = (n: number) => n.toLocaleString(lang === "de" ? "de-DE" : "en-US"
     <h2 class="mt-14 mb-3 text-2xl font-bold tracking-tight">{copy.levelsTitle}</h2>
     <p class="mb-5 text-muted-foreground">{copy.levelsIntro}</p>
     <div class="overflow-x-auto rounded-xl border border-border">
-      <table class="w-full text-left text-sm">
+      <table class="w-full text-start text-sm">
         <thead class="bg-muted">
           <tr>{copy.levelHead.map((h) => <th scope="col" class="px-4 py-2.5 font-semibold">{h}</th>)}</tr>
         </thead>
@@ -328,7 +416,7 @@ const numFmt = (n: number) => n.toLocaleString(lang === "de" ? "de-DE" : "en-US"
                 <td class="px-4 py-2.5">
                   {row.href ? (
                     <a href={row.href[lang]} class="font-medium text-primary hover:underline">
-                      {copy.levelLink} →
+                      {copy.levelLink} {arrow}
                     </a>
                   ) : (
                     "–"
@@ -364,7 +452,7 @@ const numFmt = (n: number) => n.toLocaleString(lang === "de" ? "de-DE" : "en-US"
     <!-- Free vs Max -->
     <h2 class="mt-14 mb-5 text-2xl font-bold tracking-tight">{copy.maxTitle}</h2>
     <div class="overflow-x-auto rounded-xl border border-border">
-      <table class="w-full text-left text-sm">
+      <table class="w-full text-start text-sm">
         <thead class="bg-muted">
           <tr>
             {
